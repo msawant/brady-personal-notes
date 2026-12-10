@@ -1,0 +1,3772 @@
+,Apply Filter,Table S1,,,
+,,,,,
+,Job Title 1,,,,
+,,,,,
+,,,,,
+,Table Title 1,S1: In which country do you currently work?,,,
+,,,,,
+,,,,,
+,Banner Text, ," 
+",Type of Laboratory,
+,Banner Text, ,Total,Life Sciences Lab,Industrial Lab
+,Banner Text, ,(A),(B),(C)
+,Banner Text, ,,,
+,Filter Frequency Row,Base: Total Respondents,108,88,20
+,Frequency Row,United States,102,84,18
+,Vertical % Row,,94%,95%,90%
+,Frequency Row,Canada,6,4,2
+,Vertical % Row,,6%,5%,10%
+,Sig-Testing Footnote,Comparison Groups: BC,,,
+,Sig-Testing Footnote,"Independent T-Test for Means (unequal variances), Independent Z-Test for Percentages (unpooled proportions)",,,
+,Sig-Testing Footnote,Uppercase letters indicate significance at the 95% level.,,,
+,Sig-Testing Footnote,Lowercase letters indicate significance at the 90% level.,,,
+,Footnote 1,                                                   ,,,
+,Table Name,Table S2,,,
+,,,,,
+,Job Title 1,,,,
+,,,,,
+,,,,,
+,Table Title 1,S2: Which of the following best describes the primary laboratory where you work or that your role supports?,,,
+,,,,,
+,,,,,
+,Banner Text, ," 
+",Type of Laboratory,
+,Banner Text, ,Total,Life Sciences Lab,Industrial Lab
+,Banner Text, ,(A),(B),(C)
+,Banner Text, ,,,
+,Filter Frequency Row,Base: Total Respondents,108,88,20
+,Frequency Row,Pharmaceutical / Biotechnology Laboratory,42,42,0
+,Vertical % Row,,39%,48%,0%
+,Sig-Testing Results,,,C,
+,Frequency Row,Biorepository / Biobank or Academic / Research Laboratory (including genomics and animal genetics labs),22,22,0
+,Vertical % Row,,20%,25%,0%
+,Sig-Testing Results,,,C,
+,Frequency Row,Clinical / Diagnostic Laboratory,13,13,0
+,Vertical % Row,,12%,15%,0%
+,Sig-Testing Results,,,C,
+,Frequency Row,Hospital / Health System Laboratory,11,11,0
+,Vertical % Row,,10%,13%,0%
+,Sig-Testing Results,,,C,
+,Frequency Row,Food & Beverage Laboratory,7,0,7
+,Vertical % Row,,6%,0%,35%
+,Sig-Testing Results,,,,B
+,Frequency Row,Manufacturing Quality Control Laboratory (including AgriTech),5,0,5
+,Vertical % Row,,5%,0%,25%
+,Sig-Testing Results,,,,B
+,Frequency Row,Environmental Testing Laboratory,5,0,5
+,Vertical % Row,,5%,0%,25%
+,Sig-Testing Results,,,,B
+,Frequency Row,Chemical / Materials Laboratory (including chemical testing/analysis),3,0,3
+,Vertical % Row,,3%,0%,15%
+,Sig-Testing Results,,,,b
+,Sig-Testing Footnote,Comparison Groups: BC,,,
+,Sig-Testing Footnote,"Independent T-Test for Means (unequal variances), Independent Z-Test for Percentages (unpooled proportions)",,,
+,Sig-Testing Footnote,Uppercase letters indicate significance at the 95% level.,,,
+,Sig-Testing Footnote,Lowercase letters indicate significance at the 90% level.,,,
+,Footnote 1,                                                   ,,,
+,Table Name,Table hS2,,,
+,,,,,
+,Job Title 1,,,,
+,,,,,
+,,,,,
+,Table Title 1,hS2: Hidden S2 lab classification,,,
+,,,,,
+,,,,,
+,Banner Text, ," 
+",Type of Laboratory,
+,Banner Text, ,Total,Life Sciences Lab,Industrial Lab
+,Banner Text, ,(A),(B),(C)
+,Banner Text, ,,,
+,Filter Frequency Row,Base: Total Respondents,108,88,20
+,Frequency Row,Life Sciences Lab,88,88,0
+,Vertical % Row,,81%,100%,0%
+,Frequency Row,Industrial Lab,20,0,20
+,Vertical % Row,,19%,0%,100%
+,Sig-Testing Footnote,Comparison Groups: BC,,,
+,Sig-Testing Footnote,"Independent T-Test for Means (unequal variances), Independent Z-Test for Percentages (unpooled proportions)",,,
+,Sig-Testing Footnote,Uppercase letters indicate significance at the 95% level.,,,
+,Sig-Testing Footnote,Lowercase letters indicate significance at the 90% level.,,,
+,Footnote 1,                                                   ,,,
+,Table Name,Table S4,,,
+,,,,,
+,Job Title 1,,,,
+,,,,,
+,,,,,
+,Table Title 1,S4: Which of the following best describes your current role? Select the one that fits best.,,,
+,,,,,
+,,,,,
+,Banner Text, ," 
+",Type of Laboratory,
+,Banner Text, ,Total,Life Sciences Lab,Industrial Lab
+,Banner Text, ,(A),(B),(C)
+,Banner Text, ,,,
+,Filter Frequency Row,Base: Total Respondents,108,88,20
+,Frequency Row,"Laboratory leadership (e.g., Lab Director, Principal Investigator, Laboratory Head)",35,28,7
+,Vertical % Row,,32%,32%,35%
+,Frequency Row,"Laboratory management or operations (e.g., Lab Manager, Operations Manager, Operations Supervisor)",30,22,8
+,Vertical % Row,,28%,25%,40%
+,Frequency Row,"IT, lab automation, or engineering (e.g., CIO/CTO, VP/Director of IT, IT Manager, IT Analyst/Specialist, LIS/LIMS Manager or Analyst, Systems Administrator/Engineer, Automation Engineer)",22,18,4
+,Vertical % Row,,20%,20%,20%
+,Frequency Row,"Laboratory scientist or technical staff (e.g., Bench Scientist, Research Scientist, Laboratory Technician, Technologist)",21,20,1
+,Vertical % Row,,19%,23%,5%
+,Sig-Testing Results,,,C,
+,Sig-Testing Footnote,Comparison Groups: BC,,,
+,Sig-Testing Footnote,"Independent T-Test for Means (unequal variances), Independent Z-Test for Percentages (unpooled proportions)",,,
+,Sig-Testing Footnote,Uppercase letters indicate significance at the 95% level.,,,
+,Sig-Testing Footnote,Lowercase letters indicate significance at the 90% level.,,,
+,Footnote 1,                                                   ,,,
+,Table Name,Table S6,,,
+,,,,,
+,Job Title 1,,,,
+,,,,,
+,,,,,
+,Table Title 1,"S6 : On a typical workday, what percentage of total staff labor hours is dedicated specifically to sample labeling, re-labeling, or correcting application errors?",,,
+,,,,,
+,,,,,
+,Banner Text, ," 
+",Type of Laboratory,
+,Banner Text, ,Total,Life Sciences Lab,Industrial Lab
+,Banner Text, ,(A),(B),(C)
+,Banner Text, ,,,
+,Filter Frequency Row,Base: Total Respondents,108,88,20
+,Frequency Row,1,1,1,0
+,Vertical % Row,,1%,1%,0%
+,Frequency Row,2,2,1,1
+,Vertical % Row,,2%,1%,5%
+,Frequency Row,3,1,1,0
+,Vertical % Row,,1%,1%,0%
+,Frequency Row,4,2,2,0
+,Vertical % Row,,2%,2%,0%
+,Frequency Row,5,11,9,2
+,Vertical % Row,,10%,10%,10%
+,Frequency Row,6,2,2,0
+,Vertical % Row,,2%,2%,0%
+,Frequency Row,7,1,1,0
+,Vertical % Row,,1%,1%,0%
+,Frequency Row,8,5,4,1
+,Vertical % Row,,5%,5%,5%
+,Frequency Row,9,1,1,0
+,Vertical % Row,,1%,1%,0%
+,Frequency Row,10,24,20,4
+,Vertical % Row,,22%,23%,20%
+,Frequency Row,12,1,0,1
+,Vertical % Row,,1%,0%,5%
+,Frequency Row,15,9,8,1
+,Vertical % Row,,8%,9%,5%
+,Frequency Row,20,15,13,2
+,Vertical % Row,,14%,15%,10%
+,Frequency Row,25,5,1,4
+,Vertical % Row,,5%,1%,20%
+,Sig-Testing Results,,,,B
+,Frequency Row,30,11,11,0
+,Vertical % Row,,10%,13%,0%
+,Sig-Testing Results,,,C,
+,Frequency Row,35,1,1,0
+,Vertical % Row,,1%,1%,0%
+,Frequency Row,37,1,1,0
+,Vertical % Row,,1%,1%,0%
+,Frequency Row,40,1,1,0
+,Vertical % Row,,1%,1%,0%
+,Frequency Row,45,2,1,1
+,Vertical % Row,,2%,1%,5%
+,Frequency Row,50,2,2,0
+,Vertical % Row,,2%,2%,0%
+,Frequency Row,55,1,0,1
+,Vertical % Row,,1%,0%,5%
+,Frequency Row,60,2,2,0
+,Vertical % Row,,2%,2%,0%
+,Frequency Row,65,1,0,1
+,Vertical % Row,,1%,0%,5%
+,Frequency Row,72,1,1,0
+,Vertical % Row,,1%,1%,0%
+,Frequency Row,75,1,0,1
+,Vertical % Row,,1%,0%,5%
+,Frequency Row,80,1,1,0
+,Vertical % Row,,1%,1%,0%
+,Frequency Row,100,3,3,0
+,Vertical % Row,,3%,3%,0%
+,Sig-Testing Results,,,c,
+,Mean Row, Mean,21.76,21.40,23.35
+,Median Row, Median,15.00,15.00,17.50
+,Sig-Testing Footnote,Comparison Groups: BC,,,
+,Sig-Testing Footnote,"Independent T-Test for Means (unequal variances), Independent Z-Test for Percentages (unpooled proportions)",,,
+,Sig-Testing Footnote,Uppercase letters indicate significance at the 95% level.,,,
+,Sig-Testing Footnote,Lowercase letters indicate significance at the 90% level.,,,
+,Footnote 1,                                                   ,,,
+,Table Name,Table S7,,,
+,,,,,
+,Job Title 1,,,,
+,,,,,
+,,,,,
+,Table Title 1,"S7: Over the past 12 months, approximately what was the highest number of containers your laboratory labeled in a single day?",,,
+,,,,,
+,,,,,
+,Banner Text, ," 
+",Type of Laboratory,
+,Banner Text, ,Total,Life Sciences Lab,Industrial Lab
+,Banner Text, ,(A),(B),(C)
+,Banner Text, ,,,
+,Filter Frequency Row,Base: Total Respondents,108,88,20
+,Frequency Row,151 - 500 containers,42,36,6
+,Vertical % Row,,39%,41%,30%
+,Frequency Row,501 - 1000 containers,33,25,8
+,Vertical % Row,,31%,28%,40%
+,Frequency Row,"More than 1,000 containers",33,27,6
+,Vertical % Row,,31%,31%,30%
+,Sig-Testing Footnote,Comparison Groups: BC,,,
+,Sig-Testing Footnote,"Independent T-Test for Means (unequal variances), Independent Z-Test for Percentages (unpooled proportions)",,,
+,Sig-Testing Footnote,Uppercase letters indicate significance at the 95% level.,,,
+,Sig-Testing Footnote,Lowercase letters indicate significance at the 90% level.,,,
+,Footnote 1,                                                   ,,,
+,Table Name,Table S8,,,
+,,,,,
+,Job Title 1,,,,
+,,,,,
+,,,,,
+,Table Title 1,S8: Approximately how many containers per hour would your laboratory need to label to keep pace with its workflow?,,,
+,,,,,
+,,,,,
+,Banner Text, ," 
+",Type of Laboratory,
+,Banner Text, ,Total,Life Sciences Lab,Industrial Lab
+,Banner Text, ,(A),(B),(C)
+,Banner Text, ,,,
+,Filter Frequency Row,Base: Total Respondents,108,88,20
+,Frequency Row,Fewer than 25 containers per hour,12,11,1
+,Vertical % Row,,11%,13%,5%
+,Frequency Row,25 - 49 containers per hour,36,28,8
+,Vertical % Row,,33%,32%,40%
+,Frequency Row,50 - 99 containers per hour,23,18,5
+,Vertical % Row,,21%,20%,25%
+,Frequency Row,100 - 249 containers per hour,24,21,3
+,Vertical % Row,,22%,24%,15%
+,Frequency Row,250 - 499 containers per hour,7,6,1
+,Vertical % Row,,6%,7%,5%
+,Frequency Row,500 or more containers per hour,6,4,2
+,Vertical % Row,,6%,5%,10%
+,Sig-Testing Footnote,Comparison Groups: BC,,,
+,Sig-Testing Footnote,"Independent T-Test for Means (unequal variances), Independent Z-Test for Percentages (unpooled proportions)",,,
+,Sig-Testing Footnote,Uppercase letters indicate significance at the 95% level.,,,
+,Sig-Testing Footnote,Lowercase letters indicate significance at the 90% level.,,,
+,Footnote 1,                                                   ,,,
+,Table Name,Table Q1,,,
+,,,,,
+,Job Title 1,,,,
+,,,,,
+,,,,,
+,Table Title 1,Q1: Which of the following container types does your laboratory routinely use for sample labeling?,,,
+,,,,,
+,,,,,
+,Banner Text, ," 
+",Type of Laboratory,
+,Banner Text, ,Total,Life Sciences Lab,Industrial Lab
+,Banner Text, ,(A),(B),(C)
+,Banner Text, ,,,
+,Filter Frequency Row,Base: Total Respondents,108,88,20
+,Frequency Row,Centrifuge / conical tubes,70,61,9
+,Vertical % Row,,65%,69%,45%
+,Sig-Testing Results,,,C,
+,Frequency Row,Vials,70,61,9
+,Vertical % Row,,65%,69%,45%
+,Sig-Testing Results,,,C,
+,Frequency Row,Bottles,64,48,16
+,Vertical % Row,,59%,55%,80%
+,Sig-Testing Results,,,,B
+,Frequency Row,Test tubes / culture tubes,63,52,11
+,Vertical % Row,,58%,59%,55%
+,Frequency Row,Microcentrifuge tubes,62,55,7
+,Vertical % Row,,57%,63%,35%
+,Sig-Testing Results,,,C,
+,Frequency Row,Well plates / microplates,54,47,7
+,Vertical % Row,,50%,53%,35%
+,Frequency Row,Blood collection / specimen tubes,53,51,2
+,Vertical % Row,,49%,58%,10%
+,Sig-Testing Results,,,C,
+,Frequency Row,Cryogenic tubes / cryovials,53,50,3
+,Vertical % Row,,49%,57%,15%
+,Sig-Testing Results,,,C,
+,Frequency Row,Slides,52,45,7
+,Vertical % Row,,48%,51%,35%
+,Frequency Row,Jars / specimen containers,43,32,11
+,Vertical % Row,,40%,36%,55%
+,Frequency Row,Other,3,3,0
+,Vertical % Row,,3%,3%,0%
+,Sig-Testing Results,,,c,
+,Sig-Testing Footnote,Comparison Groups: BC,,,
+,Sig-Testing Footnote,"Independent T-Test for Means (unequal variances), Independent Z-Test for Percentages (unpooled proportions)",,,
+,Sig-Testing Footnote,Uppercase letters indicate significance at the 95% level.,,,
+,Sig-Testing Footnote,Lowercase letters indicate significance at the 90% level.,,,
+,Footnote 1,                                                   ,,,
+,Table Name,Table Q2[Mean],,,
+,,,,,
+,Job Title 1,,,,
+,,,,,
+,,,,,
+,Table Title 1,Q2[Mean Summary]:  Approximately what percentage of your laboratory’s annual labeling volume does each of the following container types represent?,,,
+,,,,,
+,,,,,
+,Banner Text, ," 
+",Type of Laboratory,
+,Banner Text, ,Total,Life Sciences Lab,Industrial Lab
+,Banner Text, ,(A),(B),(C)
+,Banner Text, ,,,
+,Filter Frequency Row,Base: Respondents who routinely use the following container type for sample labeling,108,88,20
+,Mean Row,Blood collection / specimen tubes,35.40,35.25,39.00
+,Mean Row,Bottles,20.34,14.56,37.69
+,Sig-Testing Results,,,,B
+,Mean Row,Cryogenic tubes / cryovials,19.81,20.30,11.67
+,Mean Row,Vials,19.46,19.21,21.11
+,Mean Row,Jars / specimen containers,17.77,13.53,30.09
+,Sig-Testing Results,,,,B
+,Mean Row,Well plates / microplates,16.93,17.60,12.43
+,Mean Row,Microcentrifuge tubes,16.74,16.82,16.14
+,Mean Row,Test tubes / culture tubes,15.49,13.88,23.09
+,Sig-Testing Results,,,,b
+,Mean Row,Centrifuge / conical tubes,12.31,10.77,22.78
+,Mean Row,Slides,11.23,10.67,14.86
+,Mean Row,[Q1_11_Other],24.00,24.00,0.00
+,Sig-Testing Footnote,Comparison Groups: BC,,,
+,Sig-Testing Footnote,"Independent T-Test for Means (unequal variances), Independent Z-Test for Percentages (unpooled proportions)",,,
+,Sig-Testing Footnote,Uppercase letters indicate significance at the 95% level.,,,
+,Sig-Testing Footnote,Lowercase letters indicate significance at the 90% level.,,,
+,Footnote 1,                                                   ,,,
+,Table Name,Table Q2[Median],,,
+,,,,,
+,Job Title 1,,,,
+,,,,,
+,,,,,
+,Table Title 1,Q2[Median Summary]:  Approximately what percentage of your laboratory’s annual labeling volume does each of the following container types represent?,,,
+,,,,,
+,,,,,
+,Banner Text, ," 
+",Type of Laboratory,
+,Banner Text, ,Total,Life Sciences Lab,Industrial Lab
+,Banner Text, ,(A),(B),(C)
+,Banner Text, ,,,
+,Filter Frequency Row,Base: Respondents who routinely use the following container type for sample labeling,108,88,20
+,Median Row,Blood collection / specimen tubes,30.00,30.00,39.00
+,Median Row,Cryogenic tubes / cryovials,15.00,15.00,10.00
+,Median Row,Microcentrifuge tubes,10.00,10.00,8.00
+,Median Row,Centrifuge / conical tubes,10.00,10.00,10.00
+,Median Row,Test tubes / culture tubes,10.00,10.00,20.00
+,Median Row,Vials,10.00,10.00,15.00
+,Median Row,Bottles,10.00,10.00,30.00
+,Median Row,Jars / specimen containers,10.00,5.50,25.00
+,Median Row,Well plates / microplates,10.00,10.00,10.00
+,Median Row,Slides,10.00,8.00,20.00
+,Median Row,[Q1_11_Other],10.00,10.00,0.00
+,Sig-Testing Footnote,Comparison Groups: BC,,,
+,Sig-Testing Footnote,"Independent T-Test for Means (unequal variances), Independent Z-Test for Percentages (unpooled proportions)",,,
+,Sig-Testing Footnote,Uppercase letters indicate significance at the 95% level.,,,
+,Sig-Testing Footnote,Lowercase letters indicate significance at the 90% level.,,,
+,Footnote 1,                                                   ,,,
+,Table Name,Table Q2_1,,,
+,,,,,
+,Job Title 1,,,,
+,,,,,
+,,,,,
+,Table Title 1,Q2_1: Microcentrifuge tubes - Approximately what percentage of your laboratory’s annual labeling volume does each of the following container types represent?,,,
+,,,,,
+,,,,,
+,Banner Text, ," 
+",Type of Laboratory,
+,Banner Text, ,Total,Life Sciences Lab,Industrial Lab
+,Banner Text, ,(A),(B),(C)
+,Banner Text, ,,,
+,Filter Frequency Row,Base: Respondents who routinely use the respective container type for sample labeling,62,55,7
+,Frequency Row,1,2,2,0
+,Vertical % Row,,3%,4%,0%
+,Frequency Row,2,2,2,0
+,Vertical % Row,,3%,4%,0%
+,Frequency Row,3,1,1,0
+,Vertical % Row,,2%,2%,0%
+,Frequency Row,5,11,8,3
+,Vertical % Row,,18%,15%,43%
+,Frequency Row,8,1,0,1
+,Vertical % Row,,2%,0%,14%
+,Frequency Row,10,18,17,1
+,Vertical % Row,,29%,31%,14%
+,Frequency Row,15,4,4,0
+,Vertical % Row,,6%,7%,0%
+,Sig-Testing Results,,,C,
+,Frequency Row,20,11,10,1
+,Vertical % Row,,18%,18%,14%
+,Frequency Row,25,2,2,0
+,Vertical % Row,,3%,4%,0%
+,Frequency Row,30,2,2,0
+,Vertical % Row,,3%,4%,0%
+,Frequency Row,40,3,3,0
+,Vertical % Row,,5%,5%,0%
+,Sig-Testing Results,,,c,
+,Frequency Row,45,1,1,0
+,Vertical % Row,,2%,2%,0%
+,Frequency Row,50,1,1,0
+,Vertical % Row,,2%,2%,0%
+,Frequency Row,60,2,1,1
+,Vertical % Row,,3%,2%,14%
+,Frequency Row,61,1,1,0
+,Vertical % Row,,2%,2%,0%
+,Mean Row,Mean,16.74,16.82,16.14
+,Median Row,Median,10.00,10.00,8.00
+,Sig-Testing Footnote,Comparison Groups: BC,,,
+,Sig-Testing Footnote,"Independent T-Test for Means (unequal variances), Independent Z-Test for Percentages (unpooled proportions)",,,
+,Sig-Testing Footnote,Uppercase letters indicate significance at the 95% level.,,,
+,Sig-Testing Footnote,Lowercase letters indicate significance at the 90% level.,,,
+,Footnote 1,                                                   ,,,
+,Table Name,Table Q2_2,,,
+,,,,,
+,Job Title 1,,,,
+,,,,,
+,,,,,
+,Table Title 1,Q2_2: Centrifuge / conical tubes - Approximately what percentage of your laboratory’s annual labeling volume does each of the following container types represent?,,,
+,,,,,
+,,,,,
+,Banner Text, ," 
+",Type of Laboratory,
+,Banner Text, ,Total,Life Sciences Lab,Industrial Lab
+,Banner Text, ,(A),(B),(C)
+,Banner Text, ,,,
+,Filter Frequency Row,Base: Respondents who routinely use the respective container type for sample labeling,70,61,9
+,Frequency Row,1,1,1,0
+,Vertical % Row,,1%,2%,0%
+,Frequency Row,2,1,1,0
+,Vertical % Row,,1%,2%,0%
+,Frequency Row,3,1,1,0
+,Vertical % Row,,1%,2%,0%
+,Frequency Row,4,1,1,0
+,Vertical % Row,,1%,2%,0%
+,Frequency Row,5,19,17,2
+,Vertical % Row,,27%,28%,22%
+,Frequency Row,7,1,1,0
+,Vertical % Row,,1%,2%,0%
+,Frequency Row,10,24,21,3
+,Vertical % Row,,34%,34%,33%
+,Frequency Row,15,9,8,1
+,Vertical % Row,,13%,13%,11%
+,Frequency Row,20,9,8,1
+,Vertical % Row,,13%,13%,11%
+,Frequency Row,30,2,1,1
+,Vertical % Row,,3%,2%,11%
+,Frequency Row,35,1,1,0
+,Vertical % Row,,1%,2%,0%
+,Frequency Row,100,1,0,1
+,Vertical % Row,,1%,0%,11%
+,Mean Row,Mean,12.31,10.77,22.78
+,Median Row,Median,10.00,10.00,10.00
+,Sig-Testing Footnote,Comparison Groups: BC,,,
+,Sig-Testing Footnote,"Independent T-Test for Means (unequal variances), Independent Z-Test for Percentages (unpooled proportions)",,,
+,Sig-Testing Footnote,Uppercase letters indicate significance at the 95% level.,,,
+,Sig-Testing Footnote,Lowercase letters indicate significance at the 90% level.,,,
+,Footnote 1,                                                   ,,,
+,Table Name,Table Q2_3,,,
+,,,,,
+,Job Title 1,,,,
+,,,,,
+,,,,,
+,Table Title 1,Q2_3: Blood collection / specimen tubes - Approximately what percentage of your laboratory’s annual labeling volume does each of the following container types represent?,,,
+,,,,,
+,,,,,
+,Banner Text, ," 
+",Type of Laboratory,
+,Banner Text, ,Total,Life Sciences Lab,Industrial Lab
+,Banner Text, ,(A),(B),(C)
+,Banner Text, ,,,
+,Filter Frequency Row,Base: Respondents who routinely use the respective container type for sample labeling,53,51,2
+,Frequency Row,1,1,1,0
+,Vertical % Row,,2%,2%,0%
+,Frequency Row,5,6,6,0
+,Vertical % Row,,11%,12%,0%
+,Sig-Testing Results,,,C,
+,Frequency Row,10,9,9,0
+,Vertical % Row,,17%,18%,0%
+,Sig-Testing Results,,,C,
+,Frequency Row,15,5,5,0
+,Vertical % Row,,9%,10%,0%
+,Sig-Testing Results,,,C,
+,Frequency Row,18,2,1,1
+,Vertical % Row,,4%,2%,50%
+,Frequency Row,20,2,2,0
+,Vertical % Row,,4%,4%,0%
+,Frequency Row,30,2,2,0
+,Vertical % Row,,4%,4%,0%
+,Frequency Row,35,4,4,0
+,Vertical % Row,,8%,8%,0%
+,Sig-Testing Results,,,C,
+,Frequency Row,40,4,4,0
+,Vertical % Row,,8%,8%,0%
+,Sig-Testing Results,,,C,
+,Frequency Row,44,1,1,0
+,Vertical % Row,,2%,2%,0%
+,Frequency Row,50,3,3,0
+,Vertical % Row,,6%,6%,0%
+,Sig-Testing Results,,,c,
+,Frequency Row,60,3,2,1
+,Vertical % Row,,6%,4%,50%
+,Frequency Row,65,2,2,0
+,Vertical % Row,,4%,4%,0%
+,Frequency Row,70,3,3,0
+,Vertical % Row,,6%,6%,0%
+,Sig-Testing Results,,,c,
+,Frequency Row,80,3,3,0
+,Vertical % Row,,6%,6%,0%
+,Sig-Testing Results,,,c,
+,Frequency Row,90,1,1,0
+,Vertical % Row,,2%,2%,0%
+,Frequency Row,100,2,2,0
+,Vertical % Row,,4%,4%,0%
+,Mean Row,Mean,35.40,35.25,39.00
+,Median Row,Median,30.00,30.00,39.00
+,Sig-Testing Footnote,Comparison Groups: BC,,,
+,Sig-Testing Footnote,"Independent T-Test for Means (unequal variances), Independent Z-Test for Percentages (unpooled proportions)",,,
+,Sig-Testing Footnote,Uppercase letters indicate significance at the 95% level.,,,
+,Sig-Testing Footnote,Lowercase letters indicate significance at the 90% level.,,,
+,Footnote 1,                                                   ,,,
+,Table Name,Table Q2_4,,,
+,,,,,
+,Job Title 1,,,,
+,,,,,
+,,,,,
+,Table Title 1,Q2_4: Cryogenic tubes / cryovials - Approximately what percentage of your laboratory’s annual labeling volume does each of the following container types represent?,,,
+,,,,,
+,,,,,
+,Banner Text, ," 
+",Type of Laboratory,
+,Banner Text, ,Total,Life Sciences Lab,Industrial Lab
+,Banner Text, ,(A),(B),(C)
+,Banner Text, ,,,
+,Filter Frequency Row,Base: Respondents who routinely use the respective container type for sample labeling,53,50,3
+,Frequency Row,1,1,1,0
+,Vertical % Row,,2%,2%,0%
+,Frequency Row,2,2,2,0
+,Vertical % Row,,4%,4%,0%
+,Frequency Row,5,12,11,1
+,Vertical % Row,,23%,22%,33%
+,Frequency Row,10,11,10,1
+,Vertical % Row,,21%,20%,33%
+,Frequency Row,15,3,3,0
+,Vertical % Row,,6%,6%,0%
+,Sig-Testing Results,,,c,
+,Frequency Row,20,7,6,1
+,Vertical % Row,,13%,12%,33%
+,Frequency Row,25,4,4,0
+,Vertical % Row,,8%,8%,0%
+,Sig-Testing Results,,,C,
+,Frequency Row,30,2,2,0
+,Vertical % Row,,4%,4%,0%
+,Frequency Row,35,4,4,0
+,Vertical % Row,,8%,8%,0%
+,Sig-Testing Results,,,C,
+,Frequency Row,45,1,1,0
+,Vertical % Row,,2%,2%,0%
+,Frequency Row,50,4,4,0
+,Vertical % Row,,8%,8%,0%
+,Sig-Testing Results,,,C,
+,Frequency Row,70,1,1,0
+,Vertical % Row,,2%,2%,0%
+,Frequency Row,75,1,1,0
+,Vertical % Row,,2%,2%,0%
+,Mean Row,Mean,19.81,20.30,11.67
+,Median Row,Median,15.00,15.00,10.00
+,Sig-Testing Footnote,Comparison Groups: BC,,,
+,Sig-Testing Footnote,"Independent T-Test for Means (unequal variances), Independent Z-Test for Percentages (unpooled proportions)",,,
+,Sig-Testing Footnote,Uppercase letters indicate significance at the 95% level.,,,
+,Sig-Testing Footnote,Lowercase letters indicate significance at the 90% level.,,,
+,Footnote 1,                                                   ,,,
+,Table Name,Table Q2_5,,,
+,,,,,
+,Job Title 1,,,,
+,,,,,
+,,,,,
+,Table Title 1,Q2_5: Test tubes / culture tubes - Approximately what percentage of your laboratory’s annual labeling volume does each of the following container types represent?,,,
+,,,,,
+,,,,,
+,Banner Text, ," 
+",Type of Laboratory,
+,Banner Text, ,Total,Life Sciences Lab,Industrial Lab
+,Banner Text, ,(A),(B),(C)
+,Banner Text, ,,,
+,Filter Frequency Row,Base: Respondents who routinely use the respective container type for sample labeling,63,52,11
+,Frequency Row,1,3,3,0
+,Vertical % Row,,5%,6%,0%
+,Sig-Testing Results,,,c,
+,Frequency Row,2,1,1,0
+,Vertical % Row,,2%,2%,0%
+,Frequency Row,3,1,1,0
+,Vertical % Row,,2%,2%,0%
+,Frequency Row,4,1,1,0
+,Vertical % Row,,2%,2%,0%
+,Frequency Row,5,15,14,1
+,Vertical % Row,,24%,27%,9%
+,Sig-Testing Results,,,c,
+,Frequency Row,10,16,14,2
+,Vertical % Row,,25%,27%,18%
+,Frequency Row,15,6,5,1
+,Vertical % Row,,10%,10%,9%
+,Frequency Row,19,1,0,1
+,Vertical % Row,,2%,0%,9%
+,Frequency Row,20,6,5,1
+,Vertical % Row,,10%,10%,9%
+,Frequency Row,25,2,1,1
+,Vertical % Row,,3%,2%,9%
+,Frequency Row,30,4,3,1
+,Vertical % Row,,6%,6%,9%
+,Frequency Row,35,1,0,1
+,Vertical % Row,,2%,0%,9%
+,Frequency Row,40,2,1,1
+,Vertical % Row,,3%,2%,9%
+,Frequency Row,45,1,0,1
+,Vertical % Row,,2%,0%,9%
+,Frequency Row,50,2,2,0
+,Vertical % Row,,3%,4%,0%
+,Frequency Row,70,1,1,0
+,Vertical % Row,,2%,2%,0%
+,Mean Row,Mean,15.49,13.88,23.09
+,Sig-Testing Results,,,,b
+,Median Row,Median,10.00,10.00,20.00
+,Sig-Testing Footnote,Comparison Groups: BC,,,
+,Sig-Testing Footnote,"Independent T-Test for Means (unequal variances), Independent Z-Test for Percentages (unpooled proportions)",,,
+,Sig-Testing Footnote,Uppercase letters indicate significance at the 95% level.,,,
+,Sig-Testing Footnote,Lowercase letters indicate significance at the 90% level.,,,
+,Footnote 1,                                                   ,,,
+,Table Name,Table Q2_6,,,
+,,,,,
+,Job Title 1,,,,
+,,,,,
+,,,,,
+,Table Title 1,Q2_6: Vials - Approximately what percentage of your laboratory’s annual labeling volume does each of the following container types represent?,,,
+,,,,,
+,,,,,
+,Banner Text, ," 
+",Type of Laboratory,
+,Banner Text, ,Total,Life Sciences Lab,Industrial Lab
+,Banner Text, ,(A),(B),(C)
+,Banner Text, ,,,
+,Filter Frequency Row,Base: Respondents who routinely use the respective container type for sample labeling,70,61,9
+,Frequency Row,1,1,1,0
+,Vertical % Row,,1%,2%,0%
+,Frequency Row,3,4,4,0
+,Vertical % Row,,6%,7%,0%
+,Sig-Testing Results,,,C,
+,Frequency Row,5,15,13,2
+,Vertical % Row,,21%,21%,22%
+,Frequency Row,9,1,1,0
+,Vertical % Row,,1%,2%,0%
+,Frequency Row,10,17,16,1
+,Vertical % Row,,24%,26%,11%
+,Frequency Row,15,7,5,2
+,Vertical % Row,,10%,8%,22%
+,Frequency Row,20,9,7,2
+,Vertical % Row,,13%,11%,22%
+,Frequency Row,25,2,2,0
+,Vertical % Row,,3%,3%,0%
+,Frequency Row,30,3,3,0
+,Vertical % Row,,4%,5%,0%
+,Sig-Testing Results,,,c,
+,Frequency Row,40,1,1,0
+,Vertical % Row,,1%,2%,0%
+,Frequency Row,50,4,2,2
+,Vertical % Row,,6%,3%,22%
+,Frequency Row,60,2,2,0
+,Vertical % Row,,3%,3%,0%
+,Frequency Row,65,1,1,0
+,Vertical % Row,,1%,2%,0%
+,Frequency Row,70,1,1,0
+,Vertical % Row,,1%,2%,0%
+,Frequency Row,75,1,1,0
+,Vertical % Row,,1%,2%,0%
+,Frequency Row,100,1,1,0
+,Vertical % Row,,1%,2%,0%
+,Mean Row,Mean,19.46,19.21,21.11
+,Median Row,Median,10.00,10.00,15.00
+,Sig-Testing Footnote,Comparison Groups: BC,,,
+,Sig-Testing Footnote,"Independent T-Test for Means (unequal variances), Independent Z-Test for Percentages (unpooled proportions)",,,
+,Sig-Testing Footnote,Uppercase letters indicate significance at the 95% level.,,,
+,Sig-Testing Footnote,Lowercase letters indicate significance at the 90% level.,,,
+,Footnote 1,                                                   ,,,
+,Table Name,Table Q2_7,,,
+,,,,,
+,Job Title 1,,,,
+,,,,,
+,,,,,
+,Table Title 1,Q2_7: Bottles - Approximately what percentage of your laboratory’s annual labeling volume does each of the following container types represent?,,,
+,,,,,
+,,,,,
+,Banner Text, ," 
+",Type of Laboratory,
+,Banner Text, ,Total,Life Sciences Lab,Industrial Lab
+,Banner Text, ,(A),(B),(C)
+,Banner Text, ,,,
+,Filter Frequency Row,Base: Respondents who routinely use the respective container type for sample labeling,64,48,16
+,Frequency Row,2,1,1,0
+,Vertical % Row,,2%,2%,0%
+,Frequency Row,3,1,1,0
+,Vertical % Row,,2%,2%,0%
+,Frequency Row,4,1,1,0
+,Vertical % Row,,2%,2%,0%
+,Frequency Row,5,18,17,1
+,Vertical % Row,,28%,35%,6%
+,Sig-Testing Results,,,C,
+,Frequency Row,10,12,11,1
+,Vertical % Row,,19%,23%,6%
+,Sig-Testing Results,,,c,
+,Frequency Row,15,5,3,2
+,Vertical % Row,,8%,6%,13%
+,Frequency Row,20,9,7,2
+,Vertical % Row,,14%,15%,13%
+,Frequency Row,25,1,0,1
+,Vertical % Row,,2%,0%,6%
+,Frequency Row,30,3,1,2
+,Vertical % Row,,5%,2%,13%
+,Frequency Row,38,1,0,1
+,Vertical % Row,,2%,0%,6%
+,Frequency Row,40,3,2,1
+,Vertical % Row,,5%,4%,6%
+,Frequency Row,50,5,4,1
+,Vertical % Row,,8%,8%,6%
+,Frequency Row,60,1,0,1
+,Vertical % Row,,2%,0%,6%
+,Frequency Row,70,1,0,1
+,Vertical % Row,,2%,0%,6%
+,Frequency Row,75,1,0,1
+,Vertical % Row,,2%,0%,6%
+,Frequency Row,100,1,0,1
+,Vertical % Row,,2%,0%,6%
+,Mean Row,Mean,20.34,14.56,37.69
+,Sig-Testing Results,,,,B
+,Median Row,Median,10.00,10.00,30.00
+,Sig-Testing Footnote,Comparison Groups: BC,,,
+,Sig-Testing Footnote,"Independent T-Test for Means (unequal variances), Independent Z-Test for Percentages (unpooled proportions)",,,
+,Sig-Testing Footnote,Uppercase letters indicate significance at the 95% level.,,,
+,Sig-Testing Footnote,Lowercase letters indicate significance at the 90% level.,,,
+,Footnote 1,                                                   ,,,
+,Table Name,Table Q2_8,,,
+,,,,,
+,Job Title 1,,,,
+,,,,,
+,,,,,
+,Table Title 1,Q2_8: Jars / specimen containers - Approximately what percentage of your laboratory’s annual labeling volume does each of the following container types represent?,,,
+,,,,,
+,,,,,
+,Banner Text, ," 
+",Type of Laboratory,
+,Banner Text, ,Total,Life Sciences Lab,Industrial Lab
+,Banner Text, ,(A),(B),(C)
+,Banner Text, ,,,
+,Filter Frequency Row,Base: Respondents who routinely use the respective container type for sample labeling,43,32,11
+,Frequency Row,2,2,2,0
+,Vertical % Row,,5%,6%,0%
+,Frequency Row,3,1,1,0
+,Vertical % Row,,2%,3%,0%
+,Frequency Row,5,14,13,1
+,Vertical % Row,,33%,41%,9%
+,Sig-Testing Results,,,C,
+,Frequency Row,6,2,1,1
+,Vertical % Row,,5%,3%,9%
+,Frequency Row,10,9,7,2
+,Vertical % Row,,21%,22%,18%
+,Frequency Row,20,2,1,1
+,Vertical % Row,,5%,3%,9%
+,Frequency Row,25,4,3,1
+,Vertical % Row,,9%,9%,9%
+,Frequency Row,40,3,2,1
+,Vertical % Row,,7%,6%,9%
+,Frequency Row,45,1,0,1
+,Vertical % Row,,2%,0%,9%
+,Frequency Row,50,2,1,1
+,Vertical % Row,,5%,3%,9%
+,Frequency Row,60,3,1,2
+,Vertical % Row,,7%,3%,18%
+,Mean Row,Mean,17.77,13.53,30.09
+,Sig-Testing Results,,,,B
+,Median Row,Median,10.00,5.50,25.00
+,Sig-Testing Footnote,Comparison Groups: BC,,,
+,Sig-Testing Footnote,"Independent T-Test for Means (unequal variances), Independent Z-Test for Percentages (unpooled proportions)",,,
+,Sig-Testing Footnote,Uppercase letters indicate significance at the 95% level.,,,
+,Sig-Testing Footnote,Lowercase letters indicate significance at the 90% level.,,,
+,Footnote 1,                                                   ,,,
+,Table Name,Table Q2_9,,,
+,,,,,
+,Job Title 1,,,,
+,,,,,
+,,,,,
+,Table Title 1,Q2_9: Well plates / microplates - Approximately what percentage of your laboratory’s annual labeling volume does each of the following container types represent?,,,
+,,,,,
+,,,,,
+,Banner Text, ," 
+",Type of Laboratory,
+,Banner Text, ,Total,Life Sciences Lab,Industrial Lab
+,Banner Text, ,(A),(B),(C)
+,Banner Text, ,,,
+,Filter Frequency Row,Base: Respondents who routinely use the respective container type for sample labeling,54,47,7
+,Frequency Row,2,3,1,2
+,Vertical % Row,,6%,2%,29%
+,Frequency Row,3,2,1,1
+,Vertical % Row,,4%,2%,14%
+,Frequency Row,4,2,2,0
+,Vertical % Row,,4%,4%,0%
+,Frequency Row,5,15,15,0
+,Vertical % Row,,28%,32%,0%
+,Sig-Testing Results,,,C,
+,Frequency Row,10,8,7,1
+,Vertical % Row,,15%,15%,14%
+,Frequency Row,15,6,5,1
+,Vertical % Row,,11%,11%,14%
+,Frequency Row,20,5,5,0
+,Vertical % Row,,9%,11%,0%
+,Sig-Testing Results,,,C,
+,Frequency Row,25,5,4,1
+,Vertical % Row,,9%,9%,14%
+,Frequency Row,30,2,1,1
+,Vertical % Row,,4%,2%,14%
+,Frequency Row,35,1,1,0
+,Vertical % Row,,2%,2%,0%
+,Frequency Row,45,1,1,0
+,Vertical % Row,,2%,2%,0%
+,Frequency Row,50,2,2,0
+,Vertical % Row,,4%,4%,0%
+,Frequency Row,84,1,1,0
+,Vertical % Row,,2%,2%,0%
+,Frequency Row,100,1,1,0
+,Vertical % Row,,2%,2%,0%
+,Mean Row,Mean,16.93,17.60,12.43
+,Median Row,Median,10.00,10.00,10.00
+,Sig-Testing Footnote,Comparison Groups: BC,,,
+,Sig-Testing Footnote,"Independent T-Test for Means (unequal variances), Independent Z-Test for Percentages (unpooled proportions)",,,
+,Sig-Testing Footnote,Uppercase letters indicate significance at the 95% level.,,,
+,Sig-Testing Footnote,Lowercase letters indicate significance at the 90% level.,,,
+,Footnote 1,                                                   ,,,
+,Table Name,Table Q2_10,,,
+,,,,,
+,Job Title 1,,,,
+,,,,,
+,,,,,
+,Table Title 1,Q2_10: Slides - Approximately what percentage of your laboratory’s annual labeling volume does each of the following container types represent?,,,
+,,,,,
+,,,,,
+,Banner Text, ," 
+",Type of Laboratory,
+,Banner Text, ,Total,Life Sciences Lab,Industrial Lab
+,Banner Text, ,(A),(B),(C)
+,Banner Text, ,,,
+,Filter Frequency Row,Base: Respondents who routinely use the respective container type for sample labeling,52,45,7
+,Frequency Row,1,2,2,0
+,Vertical % Row,,4%,4%,0%
+,Frequency Row,2,2,1,1
+,Vertical % Row,,4%,2%,14%
+,Frequency Row,3,1,1,0
+,Vertical % Row,,2%,2%,0%
+,Frequency Row,5,19,18,1
+,Vertical % Row,,37%,40%,14%
+,Sig-Testing Results,,,c,
+,Frequency Row,8,1,1,0
+,Vertical % Row,,2%,2%,0%
+,Frequency Row,10,7,7,0
+,Vertical % Row,,13%,16%,0%
+,Sig-Testing Results,,,C,
+,Frequency Row,12,1,0,1
+,Vertical % Row,,2%,0%,14%
+,Frequency Row,15,6,6,0
+,Vertical % Row,,12%,13%,0%
+,Sig-Testing Results,,,C,
+,Frequency Row,20,9,6,3
+,Vertical % Row,,17%,13%,43%
+,Frequency Row,25,2,1,1
+,Vertical % Row,,4%,2%,14%
+,Frequency Row,30,1,1,0
+,Vertical % Row,,2%,2%,0%
+,Frequency Row,40,1,1,0
+,Vertical % Row,,2%,2%,0%
+,Mean Row,Mean,11.23,10.67,14.86
+,Median Row,Median,10.00,8.00,20.00
+,Sig-Testing Footnote,Comparison Groups: BC,,,
+,Sig-Testing Footnote,"Independent T-Test for Means (unequal variances), Independent Z-Test for Percentages (unpooled proportions)",,,
+,Sig-Testing Footnote,Uppercase letters indicate significance at the 95% level.,,,
+,Sig-Testing Footnote,Lowercase letters indicate significance at the 90% level.,,,
+,Footnote 1,                                                   ,,,
+,Table Name,Table Q2_11,,,
+,,,,,
+,Job Title 1,,,,
+,,,,,
+,,,,,
+,Table Title 1,Q2_11: [Q1_11_Other] - Approximately what percentage of your laboratory’s annual labeling volume does each of the following container types represent?,,,
+,,,,,
+,,,,,
+,Banner Text, ," 
+",Type of Laboratory,
+,Banner Text, ,Total,Life Sciences Lab,Industrial Lab
+,Banner Text, ,(A),(B),(C)
+,Banner Text, ,,,
+,Filter Frequency Row,Base: Respondents who routinely use the respective container type for sample labeling,3,3,-
+,Frequency Row,2,1,1,-
+,Vertical % Row,,33%,33%,-
+,Frequency Row,10,1,1,-
+,Vertical % Row,,33%,33%,-
+,Frequency Row,60,1,1,-
+,Vertical % Row,,33%,33%,-
+,Mean Row,Mean,24.00,24.00,-
+,Median Row,Median,10.00,10.00,-
+,Sig-Testing Footnote,Comparison Groups: BC,,,
+,Sig-Testing Footnote,"Independent T-Test for Means (unequal variances), Independent Z-Test for Percentages (unpooled proportions)",,,
+,Sig-Testing Footnote,Uppercase letters indicate significance at the 95% level.,,,
+,Sig-Testing Footnote,Lowercase letters indicate significance at the 90% level.,,,
+,Footnote 1,                                                   ,,,
+,Table Name,Table Q2a,,,
+,,,,,
+,Job Title 1,,,,
+,,,,,
+,,,,,
+,Table Title 1,Q2a: Which material best describes the majority of containers labeled by your laboratory?,,,
+,,,,,
+,,,,,
+,Banner Text, ," 
+",Type of Laboratory,
+,Banner Text, ,Total,Life Sciences Lab,Industrial Lab
+,Banner Text, ,(A),(B),(C)
+,Banner Text, ,,,
+,Filter Frequency Row,Base: Total Respondents,108,88,20
+,Frequency Row,Polypropylene (PP),40,37,3
+,Vertical % Row,,37%,42%,15%
+,Sig-Testing Results,,,C,
+,Frequency Row,Plastic – unsure of specific type,27,21,6
+,Vertical % Row,,25%,24%,30%
+,Frequency Row,Glass,18,14,4
+,Vertical % Row,,17%,16%,20%
+,Frequency Row,High-density polyethylene (HDPE),12,6,6
+,Vertical % Row,,11%,7%,30%
+,Sig-Testing Results,,,,B
+,Frequency Row,Polyethylene (PE),9,8,1
+,Vertical % Row,,8%,9%,5%
+,Frequency Row,Other,1,1,0
+,Vertical % Row,,1%,1%,0%
+,Frequency Row,Not sure / Don’t know,1,1,0
+,Vertical % Row,,1%,1%,0%
+,Sig-Testing Footnote,Comparison Groups: BC,,,
+,Sig-Testing Footnote,"Independent T-Test for Means (unequal variances), Independent Z-Test for Percentages (unpooled proportions)",,,
+,Sig-Testing Footnote,Uppercase letters indicate significance at the 95% level.,,,
+,Sig-Testing Footnote,Lowercase letters indicate significance at the 90% level.,,,
+,Footnote 1,                                                   ,,,
+,Table Name,Table Q3,,,
+,,,,,
+,Job Title 1,,,,
+,,,,,
+,,,,,
+,Table Title 1,Q3: Which of the following software or database systems acts as the primary source for sample identifiers in your laboratory?,,,
+,,,,,
+,,,,,
+,Banner Text, ," 
+",Type of Laboratory,
+,Banner Text, ,Total,Life Sciences Lab,Industrial Lab
+,Banner Text, ,(A),(B),(C)
+,Banner Text, ,,,
+,Filter Frequency Row,Base: Total Respondents,108,88,20
+,Frequency Row,Microsoft Excel / CSV-based workflows,18,15,3
+,Vertical % Row,,17%,17%,15%
+,Frequency Row,LabWare LIMS,13,7,6
+,Vertical % Row,,12%,8%,30%
+,Sig-Testing Results,,,,B
+,Frequency Row,Thermo Scientific SampleManager LIMS,11,8,3
+,Vertical % Row,,10%,9%,15%
+,Frequency Row,Custom / internally developed LIMS or laboratory software,11,9,2
+,Vertical % Row,,10%,10%,10%
+,Frequency Row,Benchling,10,10,0
+,Vertical % Row,,9%,11%,0%
+,Sig-Testing Results,,,C,
+,Frequency Row,LabVantage LIMS,9,8,1
+,Vertical % Row,,8%,9%,5%
+,Frequency Row,Clinisys,7,6,1
+,Vertical % Row,,6%,7%,5%
+,Frequency Row,STARLIMS,4,3,1
+,Vertical % Row,,4%,3%,5%
+,Frequency Row,"ERP or other enterprise system (e.g., SAP, Oracle)",4,4,0
+,Vertical % Row,,4%,5%,0%
+,Sig-Testing Results,,,C,
+,Frequency Row,Sapio Sciences / Sapio LIMS,2,1,1
+,Vertical % Row,,2%,1%,5%
+,Frequency Row,Labguru,1,1,0
+,Vertical % Row,,1%,1%,0%
+,Frequency Row,Other commercial LIMS or laboratory software,10,8,2
+,Vertical % Row,,9%,9%,10%
+,Frequency Row,Other software or database system,5,5,0
+,Vertical % Row,,5%,6%,0%
+,Sig-Testing Results,,,C,
+,Frequency Row,None / no software or database system used,3,3,0
+,Vertical % Row,,3%,3%,0%
+,Sig-Testing Results,,,c,
+,Sig-Testing Footnote,Comparison Groups: BC,,,
+,Sig-Testing Footnote,"Independent T-Test for Means (unequal variances), Independent Z-Test for Percentages (unpooled proportions)",,,
+,Sig-Testing Footnote,Uppercase letters indicate significance at the 95% level.,,,
+,Sig-Testing Footnote,Lowercase letters indicate significance at the 90% level.,,,
+,Footnote 1,                                                   ,,,
+,Table Name,Table Q3a,,,
+,,,,,
+,Job Title 1,,,,
+,,,,,
+,,,,,
+,Table Title 1,Q3a: Which of the following methods does your laboratory currently use to transfer or provide data for label production?,,,
+,,,,,
+,,,,,
+,Banner Text, ," 
+",Type of Laboratory,
+,Banner Text, ,Total,Life Sciences Lab,Industrial Lab
+,Banner Text, ,(A),(B),(C)
+,Banner Text, ,,,
+,Filter Frequency Row,Base: Respondents using the respective software or database system as their primary source for sample identifiers,105,85,20
+,Frequency Row,Direct integration between LIMS and label printer,57,48,9
+,Vertical % Row,,54%,56%,45%
+,Frequency Row,Barcode or QR code generation from database,55,44,11
+,Vertical % Row,,52%,52%,55%
+,Frequency Row,"Exported CSV, Excel, or text files",46,36,10
+,Vertical % Row,,44%,42%,50%
+,Frequency Row,Manual data entry from screen to label software,32,28,4
+,Vertical % Row,,30%,33%,20%
+,Frequency Row,API or middleware-based data transfer,19,15,4
+,Vertical % Row,,18%,18%,20%
+,Frequency Row,Other,2,2,0
+,Vertical % Row,,2%,2%,0%
+,Sig-Testing Footnote,Comparison Groups: BC,,,
+,Sig-Testing Footnote,"Independent T-Test for Means (unequal variances), Independent Z-Test for Percentages (unpooled proportions)",,,
+,Sig-Testing Footnote,Uppercase letters indicate significance at the 95% level.,,,
+,Sig-Testing Footnote,Lowercase letters indicate significance at the 90% level.,,,
+,Footnote 1,                                                   ,,,
+,Table Name,Table Q4_R1,,,
+,,,,,
+,Job Title 1,,,,
+,,,,,
+,,,,,
+,Table Title 1,"Q4[Rank 1 Summary]:  When evaluating improvements to your sample identification and labeling workflow, which outcomes would deliver the most value to your lab?",,,
+,,,,,
+,,,,,
+,Banner Text, ," 
+",Type of Laboratory,
+,Banner Text, ,Total,Life Sciences Lab,Industrial Lab
+,Banner Text, ,(A),(B),(C)
+,Banner Text, ,,,
+,Filter Frequency Row,Base: Total Respondents,108,88,20
+,Frequency Row,Minimizing the risk of misidentified or lost samples,45,36,9
+,Vertical % Row,,42%,41%,45%
+,Frequency Row,Reducing staff time spent on manual labeling and corrections,23,19,4
+,Vertical % Row,,21%,22%,20%
+,Frequency Row,Seamlessly integrating labeling with existing LIMS/software,19,17,2
+,Vertical % Row,,18%,19%,10%
+,Frequency Row,Increasing sample throughput and faster test turnaround,15,11,4
+,Vertical % Row,,14%,13%,20%
+,Frequency Row,Simplifying regulatory compliance and audit trail tracking,6,5,1
+,Vertical % Row,,6%,6%,5%
+,Sig-Testing Footnote,Comparison Groups: BC,,,
+,Sig-Testing Footnote,"Independent T-Test for Means (unequal variances), Independent Z-Test for Percentages (unpooled proportions)",,,
+,Sig-Testing Footnote,Uppercase letters indicate significance at the 95% level.,,,
+,Sig-Testing Footnote,Lowercase letters indicate significance at the 90% level.,,,
+,Footnote 1,                                                   ,,,
+,Table Name,Table Q4_R1-3,,,
+,,,,,
+,Job Title 1,,,,
+,,,,,
+,,,,,
+,Table Title 1,"Q4[Rank 1-3 Box Summary]:  When evaluating improvements to your sample identification and labeling workflow, which outcomes would deliver the most value to your lab?",,,
+,,,,,
+,,,,,
+,Banner Text, ," 
+",Type of Laboratory,
+,Banner Text, ,Total,Life Sciences Lab,Industrial Lab
+,Banner Text, ,(A),(B),(C)
+,Banner Text, ,,,
+,Filter Frequency Row,Base: Total Respondents,108,88,20
+,Frequency Row,Minimizing the risk of misidentified or lost samples,81,69,12
+,Vertical % Row,,75%,78%,60%
+,Frequency Row,Reducing staff time spent on manual labeling and corrections,68,57,11
+,Vertical % Row,,63%,65%,55%
+,Frequency Row,Seamlessly integrating labeling with existing LIMS/software,67,50,17
+,Vertical % Row,,62%,57%,85%
+,Sig-Testing Results,,,,B
+,Frequency Row,Increasing sample throughput and faster test turnaround,62,50,12
+,Vertical % Row,,57%,57%,60%
+,Frequency Row,Simplifying regulatory compliance and audit trail tracking,46,38,8
+,Vertical % Row,,43%,43%,40%
+,Sig-Testing Footnote,Comparison Groups: BC,,,
+,Sig-Testing Footnote,"Independent T-Test for Means (unequal variances), Independent Z-Test for Percentages (unpooled proportions)",,,
+,Sig-Testing Footnote,Uppercase letters indicate significance at the 95% level.,,,
+,Sig-Testing Footnote,Lowercase letters indicate significance at the 90% level.,,,
+,Footnote 1,                                                   ,,,
+,Table Name,Table Q4_1,,,
+,,,,,
+,Job Title 1,,,,
+,,,,,
+,,,,,
+,Table Title 1,"Q4_1: Reducing staff time spent on manual labeling and corrections - When evaluating improvements to your sample identification and labeling workflow, which outcomes would deliver the most value to your lab?",,,
+,,,,,
+,,,,,
+,Banner Text, ," 
+",Type of Laboratory,
+,Banner Text, ,Total,Life Sciences Lab,Industrial Lab
+,Banner Text, ,(A),(B),(C)
+,Banner Text, ,,,
+,Filter Frequency Row,Base: Total Respondents,108,88,20
+,Frequency Row,Rank 1-3 [Net],68,57,11
+,Vertical % Row,,63%,65%,55%
+,Frequency Row,Rank 1 - Most Important,23,19,4
+,Vertical % Row,,21%,22%,20%
+,Frequency Row,Rank 2,24,22,2
+,Vertical % Row,,22%,25%,10%
+,Sig-Testing Results,,,c,
+,Frequency Row,Rank 3,21,16,5
+,Vertical % Row,,19%,18%,25%
+,Frequency Row,Rank 4,20,17,3
+,Vertical % Row,,19%,19%,15%
+,Frequency Row,Rank 5,20,14,6
+,Vertical % Row,,19%,16%,30%
+,Sig-Testing Footnote,Comparison Groups: BC,,,
+,Sig-Testing Footnote,"Independent T-Test for Means (unequal variances), Independent Z-Test for Percentages (unpooled proportions)",,,
+,Sig-Testing Footnote,Uppercase letters indicate significance at the 95% level.,,,
+,Sig-Testing Footnote,Lowercase letters indicate significance at the 90% level.,,,
+,Footnote 1,                                                   ,,,
+,Table Name,Table Q4_2,,,
+,,,,,
+,Job Title 1,,,,
+,,,,,
+,,,,,
+,Table Title 1,"Q4_2: Minimizing the risk of misidentified or lost samples - When evaluating improvements to your sample identification and labeling workflow, which outcomes would deliver the most value to your lab?",,,
+,,,,,
+,,,,,
+,Banner Text, ," 
+",Type of Laboratory,
+,Banner Text, ,Total,Life Sciences Lab,Industrial Lab
+,Banner Text, ,(A),(B),(C)
+,Banner Text, ,,,
+,Filter Frequency Row,Base: Total Respondents,108,88,20
+,Frequency Row,Rank 1-3 [Net],81,69,12
+,Vertical % Row,,75%,78%,60%
+,Frequency Row,Rank 1 - Most Important,45,36,9
+,Vertical % Row,,42%,41%,45%
+,Frequency Row,Rank 2,25,22,3
+,Vertical % Row,,23%,25%,15%
+,Frequency Row,Rank 3,11,11,0
+,Vertical % Row,,10%,13%,0%
+,Sig-Testing Results,,,C,
+,Frequency Row,Rank 4,20,14,6
+,Vertical % Row,,19%,16%,30%
+,Frequency Row,Rank 5,7,5,2
+,Vertical % Row,,6%,6%,10%
+,Sig-Testing Footnote,Comparison Groups: BC,,,
+,Sig-Testing Footnote,"Independent T-Test for Means (unequal variances), Independent Z-Test for Percentages (unpooled proportions)",,,
+,Sig-Testing Footnote,Uppercase letters indicate significance at the 95% level.,,,
+,Sig-Testing Footnote,Lowercase letters indicate significance at the 90% level.,,,
+,Footnote 1,                                                   ,,,
+,Table Name,Table Q4_3,,,
+,,,,,
+,Job Title 1,,,,
+,,,,,
+,,,,,
+,Table Title 1,"Q4_3: Increasing sample throughput and faster test turnaround - When evaluating improvements to your sample identification and labeling workflow, which outcomes would deliver the most value to your lab?",,,
+,,,,,
+,,,,,
+,Banner Text, ," 
+",Type of Laboratory,
+,Banner Text, ,Total,Life Sciences Lab,Industrial Lab
+,Banner Text, ,(A),(B),(C)
+,Banner Text, ,,,
+,Filter Frequency Row,Base: Total Respondents,108,88,20
+,Frequency Row,Rank 1-3 [Net],62,50,12
+,Vertical % Row,,57%,57%,60%
+,Frequency Row,Rank 1 - Most Important,15,11,4
+,Vertical % Row,,14%,13%,20%
+,Frequency Row,Rank 2,14,11,3
+,Vertical % Row,,13%,13%,15%
+,Frequency Row,Rank 3,33,28,5
+,Vertical % Row,,31%,32%,25%
+,Frequency Row,Rank 4,24,21,3
+,Vertical % Row,,22%,24%,15%
+,Frequency Row,Rank 5,22,17,5
+,Vertical % Row,,20%,19%,25%
+,Sig-Testing Footnote,Comparison Groups: BC,,,
+,Sig-Testing Footnote,"Independent T-Test for Means (unequal variances), Independent Z-Test for Percentages (unpooled proportions)",,,
+,Sig-Testing Footnote,Uppercase letters indicate significance at the 95% level.,,,
+,Sig-Testing Footnote,Lowercase letters indicate significance at the 90% level.,,,
+,Footnote 1,                                                   ,,,
+,Table Name,Table Q4_4,,,
+,,,,,
+,Job Title 1,,,,
+,,,,,
+,,,,,
+,Table Title 1,"Q4_4: Simplifying regulatory compliance and audit trail tracking - When evaluating improvements to your sample identification and labeling workflow, which outcomes would deliver the most value to your lab?",,,
+,,,,,
+,,,,,
+,Banner Text, ," 
+",Type of Laboratory,
+,Banner Text, ,Total,Life Sciences Lab,Industrial Lab
+,Banner Text, ,(A),(B),(C)
+,Banner Text, ,,,
+,Filter Frequency Row,Base: Total Respondents,108,88,20
+,Frequency Row,Rank 1-3 [Net],46,38,8
+,Vertical % Row,,43%,43%,40%
+,Frequency Row,Rank 1 - Most Important,6,5,1
+,Vertical % Row,,6%,6%,5%
+,Frequency Row,Rank 2,17,13,4
+,Vertical % Row,,16%,15%,20%
+,Frequency Row,Rank 3,23,20,3
+,Vertical % Row,,21%,23%,15%
+,Frequency Row,Rank 4,27,20,7
+,Vertical % Row,,25%,23%,35%
+,Frequency Row,Rank 5,35,30,5
+,Vertical % Row,,32%,34%,25%
+,Sig-Testing Footnote,Comparison Groups: BC,,,
+,Sig-Testing Footnote,"Independent T-Test for Means (unequal variances), Independent Z-Test for Percentages (unpooled proportions)",,,
+,Sig-Testing Footnote,Uppercase letters indicate significance at the 95% level.,,,
+,Sig-Testing Footnote,Lowercase letters indicate significance at the 90% level.,,,
+,Footnote 1,                                                   ,,,
+,Table Name,Table Q4_5,,,
+,,,,,
+,Job Title 1,,,,
+,,,,,
+,,,,,
+,Table Title 1,"Q4_5: Seamlessly integrating labeling with existing LIMS/software - When evaluating improvements to your sample identification and labeling workflow, which outcomes would deliver the most value to your lab?",,,
+,,,,,
+,,,,,
+,Banner Text, ," 
+",Type of Laboratory,
+,Banner Text, ,Total,Life Sciences Lab,Industrial Lab
+,Banner Text, ,(A),(B),(C)
+,Banner Text, ,,,
+,Filter Frequency Row,Base: Total Respondents,108,88,20
+,Frequency Row,Rank 1-3 [Net],67,50,17
+,Vertical % Row,,62%,57%,85%
+,Sig-Testing Results,,,,B
+,Frequency Row,Rank 1 - Most Important,19,17,2
+,Vertical % Row,,18%,19%,10%
+,Frequency Row,Rank 2,28,20,8
+,Vertical % Row,,26%,23%,40%
+,Frequency Row,Rank 3,20,13,7
+,Vertical % Row,,19%,15%,35%
+,Sig-Testing Results,,,,b
+,Frequency Row,Rank 4,17,16,1
+,Vertical % Row,,16%,18%,5%
+,Sig-Testing Results,,,C,
+,Frequency Row,Rank 5,24,22,2
+,Vertical % Row,,22%,25%,10%
+,Sig-Testing Results,,,c,
+,Sig-Testing Footnote,Comparison Groups: BC,,,
+,Sig-Testing Footnote,"Independent T-Test for Means (unequal variances), Independent Z-Test for Percentages (unpooled proportions)",,,
+,Sig-Testing Footnote,Uppercase letters indicate significance at the 95% level.,,,
+,Sig-Testing Footnote,Lowercase letters indicate significance at the 90% level.,,,
+,Footnote 1,                                                   ,,,
+,Table Name,Table Q5,,,
+,,,,,
+,Job Title 1,,,,
+,,,,,
+,,,,,
+,Table Title 1,Q5: Which option best reflects your laboratory’s level of labeling automation?,,,
+,,,,,
+,,,,,
+,Banner Text, ," 
+",Type of Laboratory,
+,Banner Text, ,Total,Life Sciences Lab,Industrial Lab
+,Banner Text, ,(A),(B),(C)
+,Banner Text, ,,,
+,Filter Frequency Row,Base: Total Respondents,108,88,20
+,Frequency Row,Fully Automated: Labeling is completely hands-free and integrated,11,10,1
+,Vertical % Row,,10%,11%,5%
+,Frequency Row,Hybrid/Partial: Combination of automated application and manual steps,71,55,16
+,Vertical % Row,,66%,63%,80%
+,Sig-Testing Results,,,,b
+,Frequency Row,Manual: Staff print or write labels and apply them by hand,26,23,3
+,Vertical % Row,,24%,26%,15%
+,Sig-Testing Footnote,Comparison Groups: BC,,,
+,Sig-Testing Footnote,"Independent T-Test for Means (unequal variances), Independent Z-Test for Percentages (unpooled proportions)",,,
+,Sig-Testing Footnote,Uppercase letters indicate significance at the 95% level.,,,
+,Sig-Testing Footnote,Lowercase letters indicate significance at the 90% level.,,,
+,Footnote 1,                                                   ,,,
+,Table Name,Table Q6_R1,,,
+,,,,,
+,Job Title 1,,,,
+,,,,,
+,,,,,
+,Table Title 1,"Q6[Rank 1 Summary]:  Over the past 12 months, which aspects of your sample labeling process have required the most staff time or troubleshooting?",,,
+,,,,,
+,,,,,
+,Banner Text, ," 
+",Type of Laboratory,
+,Banner Text, ,Total,Life Sciences Lab,Industrial Lab
+,Banner Text, ,(A),(B),(C)
+,Banner Text, ,,,
+,Filter Frequency Row,Base: Respondents whose laboratory uses manual labeling,26,23,3
+,Frequency Row,Labor Intensity: Too much manual effort required per sample,11,10,1
+,Vertical % Row,,42%,43%,33%
+,Frequency Row,Process Speed & Capacity: Labeling throughput unable to keep pace with sample volume,7,7,0
+,Vertical % Row,,27%,30%,0%
+,Sig-Testing Results,,,C,
+,Frequency Row,"Data & Placement Errors: Mislabeled containers, wrong labels, or data entry mistakes",4,3,1
+,Vertical % Row,,15%,13%,33%
+,Frequency Row,"Label Quality & Integrity: Labels falling off, smudging, or illegible due to handwriting or other reasons",3,2,1
+,Vertical % Row,,12%,9%,33%
+,Frequency Row,Hardware & Materials: Printer malfunctions or label/ribbon supply shortages,1,1,0
+,Vertical % Row,,4%,4%,0%
+,Frequency Row,Other,0,0,0
+,Vertical % Row,,0%,0%,0%
+,Sig-Testing Footnote,Comparison Groups: BC,,,
+,Sig-Testing Footnote,"Independent T-Test for Means (unequal variances), Independent Z-Test for Percentages (unpooled proportions)",,,
+,Sig-Testing Footnote,Uppercase letters indicate significance at the 95% level.,,,
+,Sig-Testing Footnote,Lowercase letters indicate significance at the 90% level.,,,
+,Footnote 1,                                                   ,,,
+,Table Name,Table Q6_R1-3,,,
+,,,,,
+,Job Title 1,,,,
+,,,,,
+,,,,,
+,Table Title 1,"Q6[Rank 1-3 Summary]:  Over the past 12 months, which aspects of your sample labeling process have required the most staff time or troubleshooting?",,,
+,,,,,
+,,,,,
+,Banner Text, ," 
+",Type of Laboratory,
+,Banner Text, ,Total,Life Sciences Lab,Industrial Lab
+,Banner Text, ,(A),(B),(C)
+,Banner Text, ,,,
+,Filter Frequency Row,Base: Respondents whose laboratory uses manual labeling,26,23,3
+,Frequency Row,Labor Intensity: Too much manual effort required per sample,19,17,2
+,Vertical % Row,,73%,74%,67%
+,Frequency Row,Process Speed & Capacity: Labeling throughput unable to keep pace with sample volume,18,16,2
+,Vertical % Row,,69%,70%,67%
+,Frequency Row,"Label Quality & Integrity: Labels falling off, smudging, or illegible due to handwriting or other reasons",17,15,2
+,Vertical % Row,,65%,65%,67%
+,Frequency Row,"Data & Placement Errors: Mislabeled containers, wrong labels, or data entry mistakes",16,14,2
+,Vertical % Row,,62%,61%,67%
+,Frequency Row,Hardware & Materials: Printer malfunctions or label/ribbon supply shortages,7,6,1
+,Vertical % Row,,27%,26%,33%
+,Frequency Row,Other,0,0,0
+,Vertical % Row,,0%,0%,0%
+,Sig-Testing Footnote,Comparison Groups: BC,,,
+,Sig-Testing Footnote,"Independent T-Test for Means (unequal variances), Independent Z-Test for Percentages (unpooled proportions)",,,
+,Sig-Testing Footnote,Uppercase letters indicate significance at the 95% level.,,,
+,Sig-Testing Footnote,Lowercase letters indicate significance at the 90% level.,,,
+,Footnote 1,                                                   ,,,
+,Table Name,Table Q6_1,,,
+,,,,,
+,Job Title 1,,,,
+,,,,,
+,,,,,
+,Table Title 1,"Q6_1: Label Quality & Integrity: Labels falling off, smudging, or illegible due to handwriting or other reasons - Over the past 12 months, which aspects of your sample labeling process have required the most staff time or troubleshooting?",,,
+,,,,,
+,,,,,
+,Banner Text, ," 
+",Type of Laboratory,
+,Banner Text, ,Total,Life Sciences Lab,Industrial Lab
+,Banner Text, ,(A),(B),(C)
+,Banner Text, ,,,
+,Filter Frequency Row,Base: Respondents whose laboratory uses manual labeling,26,23,3
+,Frequency Row,Rank 1-3 [Net],17,15,2
+,Vertical % Row,,65%,65%,67%
+,Frequency Row,Rank 1 - Largest operational challenge,3,2,1
+,Vertical % Row,,12%,9%,33%
+,Frequency Row,Rank 2,4,4,0
+,Vertical % Row,,15%,17%,0%
+,Sig-Testing Results,,,C,
+,Frequency Row,Rank 3,10,9,1
+,Vertical % Row,,38%,39%,33%
+,Frequency Row,Unranked,9,8,1
+,Vertical % Row,,35%,35%,33%
+,Frequency Row,None: Our labeling process operated without notable friction,0,0,0
+,Vertical % Row,,0%,0%,0%
+,Sig-Testing Footnote,Comparison Groups: BC,,,
+,Sig-Testing Footnote,"Independent T-Test for Means (unequal variances), Independent Z-Test for Percentages (unpooled proportions)",,,
+,Sig-Testing Footnote,Uppercase letters indicate significance at the 95% level.,,,
+,Sig-Testing Footnote,Lowercase letters indicate significance at the 90% level.,,,
+,Footnote 1,                                                   ,,,
+,Table Name,Table Q6_2,,,
+,,,,,
+,Job Title 1,,,,
+,,,,,
+,,,,,
+,Table Title 1,"Q6_2: Process Speed & Capacity: Labeling throughput unable to keep pace with sample volume - Over the past 12 months, which aspects of your sample labeling process have required the most staff time or troubleshooting?",,,
+,,,,,
+,,,,,
+,Banner Text, ," 
+",Type of Laboratory,
+,Banner Text, ,Total,Life Sciences Lab,Industrial Lab
+,Banner Text, ,(A),(B),(C)
+,Banner Text, ,,,
+,Filter Frequency Row,Base: Respondents whose laboratory uses manual labeling,26,23,3
+,Frequency Row,Rank 1-3 [Net],18,16,2
+,Vertical % Row,,69%,70%,67%
+,Frequency Row,Rank 1 - Largest operational challenge,7,7,0
+,Vertical % Row,,27%,30%,0%
+,Sig-Testing Results,,,C,
+,Frequency Row,Rank 2,5,4,1
+,Vertical % Row,,19%,17%,33%
+,Frequency Row,Rank 3,6,5,1
+,Vertical % Row,,23%,22%,33%
+,Frequency Row,Unranked,8,7,1
+,Vertical % Row,,31%,30%,33%
+,Frequency Row,None: Our labeling process operated without notable friction,0,0,0
+,Vertical % Row,,0%,0%,0%
+,Sig-Testing Footnote,Comparison Groups: BC,,,
+,Sig-Testing Footnote,"Independent T-Test for Means (unequal variances), Independent Z-Test for Percentages (unpooled proportions)",,,
+,Sig-Testing Footnote,Uppercase letters indicate significance at the 95% level.,,,
+,Sig-Testing Footnote,Lowercase letters indicate significance at the 90% level.,,,
+,Footnote 1,                                                   ,,,
+,Table Name,Table Q6_3,,,
+,,,,,
+,Job Title 1,,,,
+,,,,,
+,,,,,
+,Table Title 1,"Q6_3: Data & Placement Errors: Mislabeled containers, wrong labels, or data entry mistakes - Over the past 12 months, which aspects of your sample labeling process have required the most staff time or troubleshooting?",,,
+,,,,,
+,,,,,
+,Banner Text, ," 
+",Type of Laboratory,
+,Banner Text, ,Total,Life Sciences Lab,Industrial Lab
+,Banner Text, ,(A),(B),(C)
+,Banner Text, ,,,
+,Filter Frequency Row,Base: Respondents whose laboratory uses manual labeling,26,23,3
+,Frequency Row,Rank 1-3 [Net],16,14,2
+,Vertical % Row,,62%,61%,67%
+,Frequency Row,Rank 1 - Largest operational challenge,4,3,1
+,Vertical % Row,,15%,13%,33%
+,Frequency Row,Rank 2,8,8,0
+,Vertical % Row,,31%,35%,0%
+,Sig-Testing Results,,,C,
+,Frequency Row,Rank 3,4,3,1
+,Vertical % Row,,15%,13%,33%
+,Frequency Row,Unranked,10,9,1
+,Vertical % Row,,38%,39%,33%
+,Frequency Row,None: Our labeling process operated without notable friction,0,0,0
+,Vertical % Row,,0%,0%,0%
+,Sig-Testing Footnote,Comparison Groups: BC,,,
+,Sig-Testing Footnote,"Independent T-Test for Means (unequal variances), Independent Z-Test for Percentages (unpooled proportions)",,,
+,Sig-Testing Footnote,Uppercase letters indicate significance at the 95% level.,,,
+,Sig-Testing Footnote,Lowercase letters indicate significance at the 90% level.,,,
+,Footnote 1,                                                   ,,,
+,Table Name,Table Q6_4,,,
+,,,,,
+,Job Title 1,,,,
+,,,,,
+,,,,,
+,Table Title 1,"Q6_4: Hardware & Materials: Printer malfunctions or label/ribbon supply shortages - Over the past 12 months, which aspects of your sample labeling process have required the most staff time or troubleshooting?",,,
+,,,,,
+,,,,,
+,Banner Text, ," 
+",Type of Laboratory,
+,Banner Text, ,Total,Life Sciences Lab,Industrial Lab
+,Banner Text, ,(A),(B),(C)
+,Banner Text, ,,,
+,Filter Frequency Row,Base: Respondents whose laboratory uses manual labeling,26,23,3
+,Frequency Row,Rank 1-3 [Net],7,6,1
+,Vertical % Row,,27%,26%,33%
+,Frequency Row,Rank 1 - Largest operational challenge,1,1,0
+,Vertical % Row,,4%,4%,0%
+,Frequency Row,Rank 2,3,2,1
+,Vertical % Row,,12%,9%,33%
+,Frequency Row,Rank 3,3,3,0
+,Vertical % Row,,12%,13%,0%
+,Sig-Testing Results,,,c,
+,Frequency Row,Unranked,19,17,2
+,Vertical % Row,,73%,74%,67%
+,Frequency Row,None: Our labeling process operated without notable friction,0,0,0
+,Vertical % Row,,0%,0%,0%
+,Sig-Testing Footnote,Comparison Groups: BC,,,
+,Sig-Testing Footnote,"Independent T-Test for Means (unequal variances), Independent Z-Test for Percentages (unpooled proportions)",,,
+,Sig-Testing Footnote,Uppercase letters indicate significance at the 95% level.,,,
+,Sig-Testing Footnote,Lowercase letters indicate significance at the 90% level.,,,
+,Footnote 1,                                                   ,,,
+,Table Name,Table Q6_5,,,
+,,,,,
+,Job Title 1,,,,
+,,,,,
+,,,,,
+,Table Title 1,"Q6_5: Labor Intensity: Too much manual effort required per sample - Over the past 12 months, which aspects of your sample labeling process have required the most staff time or troubleshooting?",,,
+,,,,,
+,,,,,
+,Banner Text, ," 
+",Type of Laboratory,
+,Banner Text, ,Total,Life Sciences Lab,Industrial Lab
+,Banner Text, ,(A),(B),(C)
+,Banner Text, ,,,
+,Filter Frequency Row,Base: Respondents whose laboratory uses manual labeling,26,23,3
+,Frequency Row,Rank 1-3 [Net],19,17,2
+,Vertical % Row,,73%,74%,67%
+,Frequency Row,Rank 1 - Largest operational challenge,11,10,1
+,Vertical % Row,,42%,43%,33%
+,Frequency Row,Rank 2,6,5,1
+,Vertical % Row,,23%,22%,33%
+,Frequency Row,Rank 3,2,2,0
+,Vertical % Row,,8%,9%,0%
+,Frequency Row,Unranked,7,6,1
+,Vertical % Row,,27%,26%,33%
+,Frequency Row,None: Our labeling process operated without notable friction,0,0,0
+,Vertical % Row,,0%,0%,0%
+,Sig-Testing Footnote,Comparison Groups: BC,,,
+,Sig-Testing Footnote,"Independent T-Test for Means (unequal variances), Independent Z-Test for Percentages (unpooled proportions)",,,
+,Sig-Testing Footnote,Uppercase letters indicate significance at the 95% level.,,,
+,Sig-Testing Footnote,Lowercase letters indicate significance at the 90% level.,,,
+,Footnote 1,                                                   ,,,
+,Table Name,Table Q6_6,,,
+,,,,,
+,Job Title 1,,,,
+,,,,,
+,,,,,
+,Table Title 1,"Q6_6: Other  - Over the past 12 months, which aspects of your sample labeling process have required the most staff time or troubleshooting?",,,
+,,,,,
+,,,,,
+,Banner Text, ," 
+",Type of Laboratory,
+,Banner Text, ,Total,Life Sciences Lab,Industrial Lab
+,Banner Text, ,(A),(B),(C)
+,Banner Text, ,,,
+,Filter Frequency Row,Base: Respondents whose laboratory uses manual labeling,26,23,3
+,Frequency Row,Rank 1-3 [Net],0,0,0
+,Vertical % Row,,0%,0%,0%
+,Frequency Row,Rank 1 - Largest operational challenge,0,0,0
+,Vertical % Row,,0%,0%,0%
+,Frequency Row,Rank 2,0,0,0
+,Vertical % Row,,0%,0%,0%
+,Frequency Row,Rank 3,0,0,0
+,Vertical % Row,,0%,0%,0%
+,Frequency Row,Unranked,26,23,3
+,Vertical % Row,,100%,100%,100%
+,Frequency Row,None: Our labeling process operated without notable friction,0,0,0
+,Vertical % Row,,0%,0%,0%
+,Sig-Testing Footnote,Comparison Groups: BC,,,
+,Sig-Testing Footnote,"Independent T-Test for Means (unequal variances), Independent Z-Test for Percentages (unpooled proportions)",,,
+,Sig-Testing Footnote,Uppercase letters indicate significance at the 95% level.,,,
+,Sig-Testing Footnote,Lowercase letters indicate significance at the 90% level.,,,
+,Footnote 1,                                                   ,,,
+,Table Name,Table Q7,,,
+,,,,,
+,Job Title 1,,,,
+,,,,,
+,,,,,
+,Table Title 1,Q7: What is the status of the container when labels are applied?,,,
+,,,,,
+,,,,,
+,Banner Text, ," 
+",Type of Laboratory,
+,Banner Text, ,Total,Life Sciences Lab,Industrial Lab
+,Banner Text, ,(A),(B),(C)
+,Banner Text, ,,,
+,Filter Frequency Row,Base: Respondents whose laboratory uses manual labeling,26,23,3
+,Frequency Row,Empty and open,3,2,1
+,Vertical % Row,,12%,9%,33%
+,Frequency Row,"Empty, but capped/sealed",10,9,1
+,Vertical % Row,,38%,39%,33%
+,Frequency Row,Filled (containing active samples or reagent),8,7,1
+,Vertical % Row,,31%,30%,33%
+,Frequency Row,Varies depending on application,5,5,0
+,Vertical % Row,,19%,22%,0%
+,Sig-Testing Results,,,C,
+,Frequency Row,Other,0,0,0
+,Vertical % Row,,0%,0%,0%
+,Sig-Testing Footnote,Comparison Groups: BC,,,
+,Sig-Testing Footnote,"Independent T-Test for Means (unequal variances), Independent Z-Test for Percentages (unpooled proportions)",,,
+,Sig-Testing Footnote,Uppercase letters indicate significance at the 95% level.,,,
+,Sig-Testing Footnote,Lowercase letters indicate significance at the 90% level.,,,
+,Footnote 1,                                                   ,,,
+,Table Name,Table Q7a,,,
+,,,,,
+,Job Title 1,,,,
+,,,,,
+,,,,,
+,Table Title 1,Q7a: What primarily determines when labeling occurs in your workflow?,,,
+,,,,,
+,,,,,
+,Banner Text, ," 
+",Type of Laboratory,
+,Banner Text, ,Total,Life Sciences Lab,Industrial Lab
+,Banner Text, ,(A),(B),(C)
+,Banner Text, ,,,
+,Filter Frequency Row,Base: Respondents whose laboratory uses manual labeling,26,23,3
+,Frequency Row,Sample handling protocols / standard operating procedures (SOPs),17,16,1
+,Vertical % Row,,65%,70%,33%
+,Frequency Row,Sample integrity or contamination prevention requirements,2,2,0
+,Vertical % Row,,8%,9%,0%
+,Frequency Row,"Regulatory, compliance, or quality requirements",2,1,1
+,Vertical % Row,,8%,4%,33%
+,Frequency Row,Equipment or workflow constraints,1,1,0
+,Vertical % Row,,4%,4%,0%
+,Frequency Row,No formal requirement - timing is based on operator preference,4,3,1
+,Vertical % Row,,15%,13%,33%
+,Frequency Row,Other,0,0,0
+,Vertical % Row,,0%,0%,0%
+,Frequency Row,Not sure / Don’t know,0,0,0
+,Vertical % Row,,0%,0%,0%
+,Sig-Testing Footnote,Comparison Groups: BC,,,
+,Sig-Testing Footnote,"Independent T-Test for Means (unequal variances), Independent Z-Test for Percentages (unpooled proportions)",,,
+,Sig-Testing Footnote,Uppercase letters indicate significance at the 95% level.,,,
+,Sig-Testing Footnote,Lowercase letters indicate significance at the 90% level.,,,
+,Footnote 1,                                                   ,,,
+,Table Name,Table Q8Coded,,,
+,,,,,
+,Job Title 1,,,,
+,,,,,
+,,,,,
+,Table Title 1,"Q8Coded: Please walk us through your typical manual sample labeling process, from the initial database/software entry through to manual label application at the bench. Please describe the key steps in the order they typically occur.For example:Step 1. We generate 20 identifiers through our LIMS system.Step 2. We transfer those identifiers into an Excel worksheet.Step 3. We have printer templates created and print directly from the Excel worksheet.",,,
+,,,,,
+,,,,,
+,Banner Text, ," 
+",Type of Laboratory,
+,Banner Text, ,Total,Life Sciences Lab,Industrial Lab
+,Banner Text, ,(A),(B),(C)
+,Banner Text, ,,,
+,Filter Frequency Row,Base: Total Answering,26,23,3
+,Frequency Row,Manually apply/affix labels to tubes/vials/containers,22,20,2
+,Vertical % Row,,85%,87%,67%
+,Frequency Row,Print sample labels,20,19,1
+,Vertical % Row,,77%,83%,33%
+,Sig-Testing Results,,,c,
+,Frequency Row,Identify/receive sample information,12,10,2
+,Vertical % Row,,46%,43%,67%
+,Frequency Row,Enter or transfer identifiers into Excel/database,12,10,2
+,Vertical % Row,,46%,43%,67%
+,Frequency Row,Generate unique sample identifiers/IDs,11,8,3
+,Vertical % Row,,42%,35%,100%
+,Frequency Row,Handwrite sample information/labels,5,5,0
+,Vertical % Row,,19%,22%,0%
+,Sig-Testing Results,,,C,
+,Frequency Row,Create or use label template/format,4,3,1
+,Vertical % Row,,15%,13%,33%
+,Frequency Row,Verify labels against source/sample information,4,4,0
+,Vertical % Row,,15%,17%,0%
+,Sig-Testing Results,,,C,
+,Frequency Row,Transfer identifiers to printer/printing software,3,3,0
+,Vertical % Row,,12%,13%,0%
+,Sig-Testing Results,,,c,
+,Frequency Row,Relabel/reprint samples or secondary containers,2,2,0
+,Vertical % Row,,8%,9%,0%
+,Frequency Row,Subdivide/aliquot samples and label secondary containers,2,1,1
+,Vertical % Row,,8%,4%,33%
+,Frequency Row,Prepare/pre-label containers before sample collection,2,2,0
+,Vertical % Row,,8%,9%,0%
+,Frequency Row,Other,2,2,0
+,Vertical % Row,,8%,9%,0%
+,Sig-Testing Footnote,Comparison Groups: BC,,,
+,Sig-Testing Footnote,"Independent T-Test for Means (unequal variances), Independent Z-Test for Percentages (unpooled proportions)",,,
+,Sig-Testing Footnote,Uppercase letters indicate significance at the 95% level.,,,
+,Sig-Testing Footnote,Lowercase letters indicate significance at the 90% level.,,,
+,Footnote 1,                              ,,,
+,Table Name,Table Q9,,,
+,,,,,
+,Job Title 1,,,,
+,,,,,
+,,,,,
+,Table Title 1,Q9: How are sample identifiers and/or markings applied in your facility?,,,
+,,,,,
+,,,,,
+,Banner Text, ," 
+",Type of Laboratory,
+,Banner Text, ,Total,Life Sciences Lab,Industrial Lab
+,Banner Text, ,(A),(B),(C)
+,Banner Text, ,,,
+,Filter Frequency Row,Base: Respondents whose laboratory uses a partially or fully automated labeling workflow,82,65,17
+,Frequency Row,Pre-printed Labels (Barcoded/numbered labels purchased from a vendor),48,38,10
+,Vertical % Row,,59%,58%,59%
+,Frequency Row,Thermal Transfer (Printers using a ribbon),44,37,7
+,Vertical % Row,,54%,57%,41%
+,Frequency Row,Handwritten (Written directly on container or tape with pen/marker),39,30,9
+,Vertical % Row,,48%,46%,53%
+,Frequency Row,"Direct Thermal (Printers using heat-sensitive labels, no ribbon)",34,30,4
+,Vertical % Row,,41%,46%,24%
+,Sig-Testing Results,,,c,
+,Frequency Row,Direct Inkjet or Laser Printing,30,21,9
+,Vertical % Row,,37%,32%,53%
+,Frequency Row,Laser Etching / Marking,14,10,4
+,Vertical % Row,,17%,15%,24%
+,Frequency Row,Other,0,0,0
+,Vertical % Row,,0%,0%,0%
+,Frequency Row,Not sure / Don’t know,0,0,0
+,Vertical % Row,,0%,0%,0%
+,Sig-Testing Footnote,Comparison Groups: BC,,,
+,Sig-Testing Footnote,"Independent T-Test for Means (unequal variances), Independent Z-Test for Percentages (unpooled proportions)",,,
+,Sig-Testing Footnote,Uppercase letters indicate significance at the 95% level.,,,
+,Sig-Testing Footnote,Lowercase letters indicate significance at the 90% level.,,,
+,Footnote 1,                                                   ,,,
+,Table Name,Table Q9a,,,
+,,,,,
+,Job Title 1,,,,
+,,,,,
+,,,,,
+,Table Title 1,Q9a: What automated equipment is currently used in your sample labeling process?,,,
+,,,,,
+,,,,,
+,Banner Text, ," 
+",Type of Laboratory,
+,Banner Text, ,Total,Life Sciences Lab,Industrial Lab
+,Banner Text, ,(A),(B),(C)
+,Banner Text, ,,,
+,Filter Frequency Row,Base: Respondents whose laboratory uses a partially or fully automated labeling workflow,82,65,17
+,Frequency Row,Label applicator / Print-and-apply system,64,51,13
+,Vertical % Row,,78%,78%,76%
+,Frequency Row,Container feeder or sorter,26,17,9
+,Vertical % Row,,32%,26%,53%
+,Sig-Testing Results,,,,B
+,Frequency Row,Conveyor or transport line,16,14,2
+,Vertical % Row,,20%,22%,12%
+,Frequency Row,Robotic arm / handling system,12,8,4
+,Vertical % Row,,15%,12%,24%
+,Frequency Row,Other,3,3,0
+,Vertical % Row,,4%,5%,0%
+,Sig-Testing Results,,,c,
+,Frequency Row,Not sure / Don’t know,6,6,0
+,Vertical % Row,,7%,9%,0%
+,Sig-Testing Results,,,C,
+,Sig-Testing Footnote,Comparison Groups: BC,,,
+,Sig-Testing Footnote,"Independent T-Test for Means (unequal variances), Independent Z-Test for Percentages (unpooled proportions)",,,
+,Sig-Testing Footnote,Uppercase letters indicate significance at the 95% level.,,,
+,Sig-Testing Footnote,Lowercase letters indicate significance at the 90% level.,,,
+,Footnote 1,                                                   ,,,
+,Table Name,Table Q10_R1,,,
+,,,,,
+,Job Title 1,,,,
+,,,,,
+,,,,,
+,Table Title 1,Q10[Rank 1 Summary]:  Which aspects of your automated labeling system create the most ongoing frustration or extra work for your staff? Rank up to 3 where Rank 1 = Most Frustrating.,,,
+,,,,,
+,,,,,
+,Banner Text, ," 
+",Type of Laboratory,
+,Banner Text, ,Total,Life Sciences Lab,Industrial Lab
+,Banner Text, ,(A),(B),(C)
+,Banner Text, ,,,
+,Filter Frequency Row,Base: Respondents whose laboratory uses a partially or fully automated labeling workflow,82,65,17
+,Frequency Row,Print / Read Quality: Unreliable barcodes or misaligned labels requiring manual double-checks,27,22,5
+,Vertical % Row,,33%,34%,29%
+,Frequency Row,Rigid Setup: Too hard or time-consuming to reconfigure for different jobs,24,21,3
+,Vertical % Row,,29%,32%,18%
+,Frequency Row,"Software / IT Overhead: Difficult integration, unstable software, or poor data flow",12,9,3
+,Vertical % Row,,15%,14%,18%
+,Frequency Row,Ease of Use: Software is difficult or unintuitive for staff to use,9,8,1
+,Vertical % Row,,11%,12%,6%
+,Frequency Row,Vendor & Tech Support: Slow response times or expensive replacement parts,7,2,5
+,Vertical % Row,,9%,3%,29%
+,Sig-Testing Results,,,,B
+,Frequency Row,Other,1,1,0
+,Vertical % Row,,1%,2%,0%
+,Sig-Testing Footnote,Comparison Groups: BC,,,
+,Sig-Testing Footnote,"Independent T-Test for Means (unequal variances), Independent Z-Test for Percentages (unpooled proportions)",,,
+,Sig-Testing Footnote,Uppercase letters indicate significance at the 95% level.,,,
+,Sig-Testing Footnote,Lowercase letters indicate significance at the 90% level.,,,
+,Footnote 1,                                                   ,,,
+,Table Name,Table Q10_R1-3,,,
+,,,,,
+,Job Title 1,,,,
+,,,,,
+,,,,,
+,Table Title 1,Q10[Rank 1-3 Summary]:  Which aspects of your automated labeling system create the most ongoing frustration or extra work for your staff? Rank up to 3 where Rank 1 = Most Frustrating.,,,
+,,,,,
+,,,,,
+,Banner Text, ," 
+",Type of Laboratory,
+,Banner Text, ,Total,Life Sciences Lab,Industrial Lab
+,Banner Text, ,(A),(B),(C)
+,Banner Text, ,,,
+,Filter Frequency Row,Base: Respondents whose laboratory uses a partially or fully automated labeling workflow,82,65,17
+,Frequency Row,Print / Read Quality: Unreliable barcodes or misaligned labels requiring manual double-checks,55,43,12
+,Vertical % Row,,67%,66%,71%
+,Frequency Row,Rigid Setup: Too hard or time-consuming to reconfigure for different jobs,49,42,7
+,Vertical % Row,,60%,65%,41%
+,Sig-Testing Results,,,c,
+,Frequency Row,Ease of Use: Software is difficult or unintuitive for staff to use,48,37,11
+,Vertical % Row,,59%,57%,65%
+,Frequency Row,"Software / IT Overhead: Difficult integration, unstable software, or poor data flow",46,35,11
+,Vertical % Row,,56%,54%,65%
+,Frequency Row,Vendor & Tech Support: Slow response times or expensive replacement parts,35,26,9
+,Vertical % Row,,43%,40%,53%
+,Frequency Row,Other,2,2,0
+,Vertical % Row,,2%,3%,0%
+,Sig-Testing Footnote,Comparison Groups: BC,,,
+,Sig-Testing Footnote,"Independent T-Test for Means (unequal variances), Independent Z-Test for Percentages (unpooled proportions)",,,
+,Sig-Testing Footnote,Uppercase letters indicate significance at the 95% level.,,,
+,Sig-Testing Footnote,Lowercase letters indicate significance at the 90% level.,,,
+,Footnote 1,                                                   ,,,
+,Table Name,Table Q10_1,,,
+,,,,,
+,Job Title 1,,,,
+,,,,,
+,,,,,
+,Table Title 1,"Q10_1: Software / IT Overhead: Difficult integration, unstable software, or poor data flow - Which aspects of your automated labeling system create the most ongoing frustration or extra work for your staff? Rank up to 3 where Rank 1 = Most Frustrating.",,,
+,,,,,
+,,,,,
+,Banner Text, ," 
+",Type of Laboratory,
+,Banner Text, ,Total,Life Sciences Lab,Industrial Lab
+,Banner Text, ,(A),(B),(C)
+,Banner Text, ,,,
+,Filter Frequency Row,Base: Respondents whose laboratory uses a partially or fully automated labeling workflow,82,65,17
+,Frequency Row,Rank 1-3[Net],46,35,11
+,Vertical % Row,,56%,54%,65%
+,Frequency Row,Rank 1 - Most Frustrating,12,9,3
+,Vertical % Row,,15%,14%,18%
+,Frequency Row,Rank 2,14,9,5
+,Vertical % Row,,17%,14%,29%
+,Frequency Row,Rank 3,20,17,3
+,Vertical % Row,,24%,26%,18%
+,Frequency Row,Unranked,34,28,6
+,Vertical % Row,,41%,43%,35%
+,Frequency Row,None: We are completely satisfied with our current system,2,2,0
+,Vertical % Row,,2%,3%,0%
+,Sig-Testing Footnote,Comparison Groups: BC,,,
+,Sig-Testing Footnote,"Independent T-Test for Means (unequal variances), Independent Z-Test for Percentages (unpooled proportions)",,,
+,Sig-Testing Footnote,Uppercase letters indicate significance at the 95% level.,,,
+,Sig-Testing Footnote,Lowercase letters indicate significance at the 90% level.,,,
+,Footnote 1,                                                   ,,,
+,Table Name,Table Q10_2,,,
+,,,,,
+,Job Title 1,,,,
+,,,,,
+,,,,,
+,Table Title 1,Q10_2: Rigid Setup: Too hard or time-consuming to reconfigure for different jobs - Which aspects of your automated labeling system create the most ongoing frustration or extra work for your staff? Rank up to 3 where Rank 1 = Most Frustrating.,,,
+,,,,,
+,,,,,
+,Banner Text, ," 
+",Type of Laboratory,
+,Banner Text, ,Total,Life Sciences Lab,Industrial Lab
+,Banner Text, ,(A),(B),(C)
+,Banner Text, ,,,
+,Filter Frequency Row,Base: Respondents whose laboratory uses a partially or fully automated labeling workflow,82,65,17
+,Frequency Row,Rank 1-3[Net],49,42,7
+,Vertical % Row,,60%,65%,41%
+,Sig-Testing Results,,,c,
+,Frequency Row,Rank 1 - Most Frustrating,24,21,3
+,Vertical % Row,,29%,32%,18%
+,Frequency Row,Rank 2,12,10,2
+,Vertical % Row,,15%,15%,12%
+,Frequency Row,Rank 3,13,11,2
+,Vertical % Row,,16%,17%,12%
+,Frequency Row,Unranked,31,21,10
+,Vertical % Row,,38%,32%,59%
+,Sig-Testing Results,,,,B
+,Frequency Row,None: We are completely satisfied with our current system,2,2,0
+,Vertical % Row,,2%,3%,0%
+,Sig-Testing Footnote,Comparison Groups: BC,,,
+,Sig-Testing Footnote,"Independent T-Test for Means (unequal variances), Independent Z-Test for Percentages (unpooled proportions)",,,
+,Sig-Testing Footnote,Uppercase letters indicate significance at the 95% level.,,,
+,Sig-Testing Footnote,Lowercase letters indicate significance at the 90% level.,,,
+,Footnote 1,                                                   ,,,
+,Table Name,Table Q10_3,,,
+,,,,,
+,Job Title 1,,,,
+,,,,,
+,,,,,
+,Table Title 1,Q10_3: Print / Read Quality: Unreliable barcodes or misaligned labels requiring manual double-checks - Which aspects of your automated labeling system create the most ongoing frustration or extra work for your staff? Rank up to 3 where Rank 1 = Most Frustrating.,,,
+,,,,,
+,,,,,
+,Banner Text, ," 
+",Type of Laboratory,
+,Banner Text, ,Total,Life Sciences Lab,Industrial Lab
+,Banner Text, ,(A),(B),(C)
+,Banner Text, ,,,
+,Filter Frequency Row,Base: Respondents whose laboratory uses a partially or fully automated labeling workflow,82,65,17
+,Frequency Row,Rank 1-3[Net],55,43,12
+,Vertical % Row,,67%,66%,71%
+,Frequency Row,Rank 1 - Most Frustrating,27,22,5
+,Vertical % Row,,33%,34%,29%
+,Frequency Row,Rank 2,15,10,5
+,Vertical % Row,,18%,15%,29%
+,Frequency Row,Rank 3,13,11,2
+,Vertical % Row,,16%,17%,12%
+,Frequency Row,Unranked,25,20,5
+,Vertical % Row,,30%,31%,29%
+,Frequency Row,None: We are completely satisfied with our current system,2,2,0
+,Vertical % Row,,2%,3%,0%
+,Sig-Testing Footnote,Comparison Groups: BC,,,
+,Sig-Testing Footnote,"Independent T-Test for Means (unequal variances), Independent Z-Test for Percentages (unpooled proportions)",,,
+,Sig-Testing Footnote,Uppercase letters indicate significance at the 95% level.,,,
+,Sig-Testing Footnote,Lowercase letters indicate significance at the 90% level.,,,
+,Footnote 1,                                                   ,,,
+,Table Name,Table Q10_4,,,
+,,,,,
+,Job Title 1,,,,
+,,,,,
+,,,,,
+,Table Title 1,Q10_4: Vendor & Tech Support: Slow response times or expensive replacement parts - Which aspects of your automated labeling system create the most ongoing frustration or extra work for your staff? Rank up to 3 where Rank 1 = Most Frustrating.,,,
+,,,,,
+,,,,,
+,Banner Text, ," 
+",Type of Laboratory,
+,Banner Text, ,Total,Life Sciences Lab,Industrial Lab
+,Banner Text, ,(A),(B),(C)
+,Banner Text, ,,,
+,Filter Frequency Row,Base: Respondents whose laboratory uses a partially or fully automated labeling workflow,82,65,17
+,Frequency Row,Rank 1-3[Net],35,26,9
+,Vertical % Row,,43%,40%,53%
+,Frequency Row,Rank 1 - Most Frustrating,7,2,5
+,Vertical % Row,,9%,3%,29%
+,Sig-Testing Results,,,,B
+,Frequency Row,Rank 2,12,10,2
+,Vertical % Row,,15%,15%,12%
+,Frequency Row,Rank 3,16,14,2
+,Vertical % Row,,20%,22%,12%
+,Frequency Row,Unranked,45,37,8
+,Vertical % Row,,55%,57%,47%
+,Frequency Row,None: We are completely satisfied with our current system,2,2,0
+,Vertical % Row,,2%,3%,0%
+,Sig-Testing Footnote,Comparison Groups: BC,,,
+,Sig-Testing Footnote,"Independent T-Test for Means (unequal variances), Independent Z-Test for Percentages (unpooled proportions)",,,
+,Sig-Testing Footnote,Uppercase letters indicate significance at the 95% level.,,,
+,Sig-Testing Footnote,Lowercase letters indicate significance at the 90% level.,,,
+,Footnote 1,                                                   ,,,
+,Table Name,Table Q10_5,,,
+,,,,,
+,Job Title 1,,,,
+,,,,,
+,,,,,
+,Table Title 1,Q10_5: Ease of Use: Software is difficult or unintuitive for staff to use - Which aspects of your automated labeling system create the most ongoing frustration or extra work for your staff? Rank up to 3 where Rank 1 = Most Frustrating.,,,
+,,,,,
+,,,,,
+,Banner Text, ," 
+",Type of Laboratory,
+,Banner Text, ,Total,Life Sciences Lab,Industrial Lab
+,Banner Text, ,(A),(B),(C)
+,Banner Text, ,,,
+,Filter Frequency Row,Base: Respondents whose laboratory uses a partially or fully automated labeling workflow,82,65,17
+,Frequency Row,Rank 1-3[Net],48,37,11
+,Vertical % Row,,59%,57%,65%
+,Frequency Row,Rank 1 - Most Frustrating,9,8,1
+,Vertical % Row,,11%,12%,6%
+,Frequency Row,Rank 2,25,22,3
+,Vertical % Row,,30%,34%,18%
+,Frequency Row,Rank 3,14,7,7
+,Vertical % Row,,17%,11%,41%
+,Sig-Testing Results,,,,B
+,Frequency Row,Unranked,32,26,6
+,Vertical % Row,,39%,40%,35%
+,Frequency Row,None: We are completely satisfied with our current system,2,2,0
+,Vertical % Row,,2%,3%,0%
+,Sig-Testing Footnote,Comparison Groups: BC,,,
+,Sig-Testing Footnote,"Independent T-Test for Means (unequal variances), Independent Z-Test for Percentages (unpooled proportions)",,,
+,Sig-Testing Footnote,Uppercase letters indicate significance at the 95% level.,,,
+,Sig-Testing Footnote,Lowercase letters indicate significance at the 90% level.,,,
+,Footnote 1,                                                   ,,,
+,Table Name,Table Q10_6,,,
+,,,,,
+,Job Title 1,,,,
+,,,,,
+,,,,,
+,Table Title 1,Q10_6: Other  - Which aspects of your automated labeling system create the most ongoing frustration or extra work for your staff? Rank up to 3 where Rank 1 = Most Frustrating.,,,
+,,,,,
+,,,,,
+,Banner Text, ," 
+",Type of Laboratory,
+,Banner Text, ,Total,Life Sciences Lab,Industrial Lab
+,Banner Text, ,(A),(B),(C)
+,Banner Text, ,,,
+,Filter Frequency Row,Base: Respondents whose laboratory uses a partially or fully automated labeling workflow,82,65,17
+,Frequency Row,Rank 1-3[Net],2,2,0
+,Vertical % Row,,2%,3%,0%
+,Frequency Row,Rank 1 - Most Frustrating,1,1,0
+,Vertical % Row,,1%,2%,0%
+,Frequency Row,Rank 2,0,0,0
+,Vertical % Row,,0%,0%,0%
+,Frequency Row,Rank 3,1,1,0
+,Vertical % Row,,1%,2%,0%
+,Frequency Row,Unranked,78,61,17
+,Vertical % Row,,95%,94%,100%
+,Frequency Row,None: We are completely satisfied with our current system,2,2,0
+,Vertical % Row,,2%,3%,0%
+,Sig-Testing Footnote,Comparison Groups: BC,,,
+,Sig-Testing Footnote,"Independent T-Test for Means (unequal variances), Independent Z-Test for Percentages (unpooled proportions)",,,
+,Sig-Testing Footnote,Uppercase letters indicate significance at the 95% level.,,,
+,Sig-Testing Footnote,Lowercase letters indicate significance at the 90% level.,,,
+,Footnote 1,                                                   ,,,
+,Table Name,Table Q10aCoded,,,
+,,,,,
+,Job Title 1,,,,
+,,,,,
+,,,,,
+,Table Title 1,Q10aCoded: Please briefly describe the primary source of frustration with your automated labeling system and how it affects your workflow.,,,
+,,,,,
+,,,,,
+,Banner Text, ," 
+",Type of Laboratory,
+,Banner Text, ,Total,Life Sciences Lab,Industrial Lab
+,Banner Text, ,(A),(B),(C)
+,Banner Text, ,,,
+,Filter Frequency Row,Base: Total Answering,80,63,17
+,Frequency Row,Slow processing/workflow delays,29,20,9
+,Vertical % Row,,36%,32%,53%
+,Frequency Row,Manual labeling/manual intervention,24,21,3
+,Vertical % Row,,30%,33%,18%
+,Frequency Row,Label misalignment/positioning issues,12,11,1
+,Vertical % Row,,15%,17%,6%
+,Frequency Row,Poor print quality/faded or unreadable labels,12,11,1
+,Vertical % Row,,15%,17%,6%
+,Frequency Row,Limited customization/inflexible templates,12,10,2
+,Vertical % Row,,15%,16%,12%
+,Frequency Row,Labeling errors/incorrect information,11,9,2
+,Vertical % Row,,14%,14%,12%
+,Frequency Row,Barcode quality/scanning issues,10,9,1
+,Vertical % Row,,13%,14%,6%
+,Frequency Row,Printer jams/equipment failures,9,6,3
+,Vertical % Row,,11%,10%,18%
+,Frequency Row,Software/LIMS integration issues,9,7,2
+,Vertical % Row,,11%,11%,12%
+,Frequency Row,Reprinting/relabeling required,7,7,0
+,Vertical % Row,,9%,11%,0%
+,Sig-Testing Results,,,C,
+,Frequency Row,IT support/troubleshooting dependency,7,4,3
+,Vertical % Row,,9%,6%,18%
+,Frequency Row,Training/learning curve,5,3,2
+,Vertical % Row,,6%,5%,12%
+,Frequency Row,Adhesion/label peeling or wrinkling,4,3,1
+,Vertical % Row,,5%,5%,6%
+,Frequency Row,Limited automation/incomplete automation,4,4,0
+,Vertical % Row,,5%,6%,0%
+,Sig-Testing Results,,,C,
+,Frequency Row,Difficult setup/complex user interface,4,3,1
+,Vertical % Row,,5%,5%,6%
+,Frequency Row,Workflow complexity/excessive steps,4,3,1
+,Vertical % Row,,5%,5%,6%
+,Frequency Row,Vendor support/service issues,3,2,1
+,Vertical % Row,,4%,3%,6%
+,Frequency Row,System performance/batch processing issues,2,2,0
+,Vertical % Row,,3%,3%,0%
+,Frequency Row,Other,1,1,0
+,Vertical % Row,,1%,2%,0%
+,Sig-Testing Footnote,Comparison Groups: BC,,,
+,Sig-Testing Footnote,"Independent T-Test for Means (unequal variances), Independent Z-Test for Percentages (unpooled proportions)",,,
+,Sig-Testing Footnote,Uppercase letters indicate significance at the 95% level.,,,
+,Sig-Testing Footnote,Lowercase letters indicate significance at the 90% level.,,,
+,Footnote 1,                              ,,,
+,Table Name,Table Q11,,,
+,,,,,
+,Job Title 1,,,,
+,,,,,
+,,,,,
+,Table Title 1,Q11: What is the status of the container when labels are applied as part of your automated labeling process?,,,
+,,,,,
+,,,,,
+,Banner Text, ," 
+",Type of Laboratory,
+,Banner Text, ,Total,Life Sciences Lab,Industrial Lab
+,Banner Text, ,(A),(B),(C)
+,Banner Text, ,,,
+,Filter Frequency Row,Base: Respondents whose laboratory uses a partially or fully automated labeling workflow,82,65,17
+,Frequency Row,Empty and open,13,10,3
+,Vertical % Row,,16%,15%,18%
+,Frequency Row,"Empty, but capped/sealed",18,16,2
+,Vertical % Row,,22%,25%,12%
+,Frequency Row,Filled (containing active samples or reagent),18,13,5
+,Vertical % Row,,22%,20%,29%
+,Frequency Row,Varies depending on application,33,26,7
+,Vertical % Row,,40%,40%,41%
+,Frequency Row,Other,0,0,0
+,Vertical % Row,,0%,0%,0%
+,Sig-Testing Footnote,Comparison Groups: BC,,,
+,Sig-Testing Footnote,"Independent T-Test for Means (unequal variances), Independent Z-Test for Percentages (unpooled proportions)",,,
+,Sig-Testing Footnote,Uppercase letters indicate significance at the 95% level.,,,
+,Sig-Testing Footnote,Lowercase letters indicate significance at the 90% level.,,,
+,Footnote 1,                                                   ,,,
+,Table Name,Table Q12,,,
+,,,,,
+,Job Title 1,,,,
+,,,,,
+,,,,,
+,Table Title 1,"Q12: Do you use the same labeling system across multiple types of sample containers (e.g., microcentrifuge tubes, cryovials, microplates)?",,,
+,,,,,
+,,,,,
+,Banner Text, ," 
+",Type of Laboratory,
+,Banner Text, ,Total,Life Sciences Lab,Industrial Lab
+,Banner Text, ,(A),(B),(C)
+,Banner Text, ,,,
+,Filter Frequency Row,Base: Respondents whose laboratory uses a partially or fully automated labeling workflow,82,65,17
+,Frequency Row,Yes - please list the container types that share the same system:,28,21,7
+,Vertical % Row,,34%,32%,41%
+,Frequency Row,No - we use separate systems for different container types,50,40,10
+,Vertical % Row,,61%,62%,59%
+,Frequency Row,Not applicable - we only use one container type in our lab,2,2,0
+,Vertical % Row,,2%,3%,0%
+,Frequency Row,Not sure / Don't know,2,2,0
+,Vertical % Row,,2%,3%,0%
+,Sig-Testing Footnote,Comparison Groups: BC,,,
+,Sig-Testing Footnote,"Independent T-Test for Means (unequal variances), Independent Z-Test for Percentages (unpooled proportions)",,,
+,Sig-Testing Footnote,Uppercase letters indicate significance at the 95% level.,,,
+,Sig-Testing Footnote,Lowercase letters indicate significance at the 90% level.,,,
+,Footnote 1,                                                   ,,,
+,Table Name,Table Q12a,,,
+,,,,,
+,Job Title 1,,,,
+,,,,,
+,,,,,
+,Table Title 1,Q12a: Approximately how long does it typically take your team to reconfigure the labeling system when switching between container formats?,,,
+,,,,,
+,,,,,
+,Banner Text, ," 
+",Type of Laboratory,
+,Banner Text, ,Total,Life Sciences Lab,Industrial Lab
+,Banner Text, ,(A),(B),(C)
+,Banner Text, ,,,
+,Filter Frequency Row,Base: Respondents whose laboratory uses a partially or fully automated labeling workflow,28,21,7
+,Frequency Row,0,1,1,0
+,Vertical % Row,,4%,5%,0%
+,Frequency Row,2,2,2,0
+,Vertical % Row,,7%,10%,0%
+,Frequency Row,3,1,1,0
+,Vertical % Row,,4%,5%,0%
+,Frequency Row,5,2,2,0
+,Vertical % Row,,7%,10%,0%
+,Frequency Row,10,3,2,1
+,Vertical % Row,,11%,10%,14%
+,Frequency Row,12,1,1,0
+,Vertical % Row,,4%,5%,0%
+,Frequency Row,15,6,5,1
+,Vertical % Row,,21%,24%,14%
+,Frequency Row,20,4,3,1
+,Vertical % Row,,14%,14%,14%
+,Frequency Row,25,2,1,1
+,Vertical % Row,,7%,5%,14%
+,Frequency Row,30,2,0,2
+,Vertical % Row,,7%,0%,29%
+,Sig-Testing Results,,,,b
+,Frequency Row,45,1,1,0
+,Vertical % Row,,4%,5%,0%
+,Frequency Row,60,2,1,1
+,Vertical % Row,,7%,5%,14%
+,Frequency Row,Not sure / Don’t know,1,1,0
+,Vertical % Row,,4%,5%,0%
+,Mean Row,Mean,18.67,15.70,27.14
+,Median Row,Median,15.00,15.00,25.00
+,Sig-Testing Footnote,Comparison Groups: BC,,,
+,Sig-Testing Footnote,"Independent T-Test for Means (unequal variances), Independent Z-Test for Percentages (unpooled proportions)",,,
+,Sig-Testing Footnote,Uppercase letters indicate significance at the 95% level.,,,
+,Sig-Testing Footnote,Lowercase letters indicate significance at the 90% level.,,,
+,Footnote 1,                                                   ,,,
+,Table Name,Table Q13Coded,,,
+,,,,,
+,Job Title 1,,,,
+,,,,,
+,,,,,
+,Table Title 1,"Q13Coded: In an ideal hands-off labeling workflow, how would you want the labeling system to interact with your database or LIMS.",,,
+,,,,,
+,,,,,
+,Banner Text, ," 
+",Type of Laboratory,
+,Banner Text, ,Total,Life Sciences Lab,Industrial Lab
+,Banner Text, ,(A),(B),(C)
+,Banner Text, ,,,
+,Filter Frequency Row,Base: Total Answering,82,65,17
+,Frequency Row,Direct LIMS/database integration,31,25,6
+,Vertical % Row,,38%,38%,35%
+,Frequency Row,Hands-off workflow with minimal manual intervention,21,18,3
+,Vertical % Row,,26%,28%,18%
+,Frequency Row,Automated label generation and printing,20,18,2
+,Vertical % Row,,24%,28%,12%
+,Sig-Testing Results,,,c,
+,Frequency Row,Data validation and error checking,14,10,4
+,Vertical % Row,,17%,15%,24%
+,Frequency Row,Automated data transfer and synchronization,11,10,1
+,Vertical % Row,,13%,15%,6%
+,Frequency Row,Bi-directional communication and confirmation,11,10,1
+,Vertical % Row,,13%,15%,6%
+,Frequency Row,Automatic label/template selection,9,9,0
+,Vertical % Row,,11%,14%,0%
+,Sig-Testing Results,,,C,
+,Frequency Row,Automatic sample/patient data retrieval,8,8,0
+,Vertical % Row,,10%,12%,0%
+,Sig-Testing Results,,,C,
+,Frequency Row,Real-time integration and processing,8,5,3
+,Vertical % Row,,10%,8%,18%
+,Frequency Row,API/system/instrument connectivity,8,6,2
+,Vertical % Row,,10%,9%,12%
+,Frequency Row,Barcode generation and scanning,7,5,2
+,Vertical % Row,,9%,8%,12%
+,Frequency Row,"Seamless, flexible and scalable solution",7,5,2
+,Vertical % Row,,9%,8%,12%
+,Frequency Row,Excel/CSV/file-based data transfer,5,4,1
+,Vertical % Row,,6%,6%,6%
+,Frequency Row,"Tracking, verification and traceability",4,3,1
+,Vertical % Row,,5%,5%,6%
+,Frequency Row,Other,2,2,0
+,Vertical % Row,,2%,3%,0%
+,Sig-Testing Footnote,Comparison Groups: BC,,,
+,Sig-Testing Footnote,"Independent T-Test for Means (unequal variances), Independent Z-Test for Percentages (unpooled proportions)",,,
+,Sig-Testing Footnote,Uppercase letters indicate significance at the 95% level.,,,
+,Sig-Testing Footnote,Lowercase letters indicate significance at the 90% level.,,,
+,Footnote 1,                              ,,,
+,Table Name,Table Q14_1Coded,,,
+,,,,,
+,Job Title 1,,,,
+,,,,,
+,,,,,
+,Table Title 1,"Q14_1Coded: What would you eliminate? - If you could eliminate one single friction point, manual task, or risk in your sample identification process, what would it be and why?",,,
+,,,,,
+,,,,,
+,Banner Text, ," 
+",Type of Laboratory,
+,Banner Text, ,Total,Life Sciences Lab,Industrial Lab
+,Banner Text, ,(A),(B),(C)
+,Banner Text, ,,,
+,Filter Frequency Row,Base: Total Answering,108,88,20
+,Frequency Row,Manual data entry/transcription,21,15,6
+,Vertical % Row,,19%,17%,30%
+,Frequency Row,Manual label application/attaching labels,20,16,4
+,Vertical % Row,,19%,18%,20%
+,Frequency Row,Relabeling/reprinting labels,11,10,1
+,Vertical % Row,,10%,11%,5%
+,Frequency Row,Manual verification/cross-checking,10,9,1
+,Vertical % Row,,9%,10%,5%
+,Frequency Row,LIMS/system integration and data transfer,10,9,1
+,Vertical % Row,,9%,10%,5%
+,Frequency Row,Workflow complexity/excessive manual steps,8,7,1
+,Vertical % Row,,7%,8%,5%
+,Frequency Row,Equipment setup/reconfiguration/format changes,6,3,3
+,Vertical % Row,,6%,3%,15%
+,Frequency Row,Human error/mislabeling/patient-safety risk,6,4,2
+,Vertical % Row,,6%,5%,10%
+,Frequency Row,Duplicate labels/duplicate orders/multiple systems,6,6,0
+,Vertical % Row,,6%,7%,0%
+,Sig-Testing Results,,,C,
+,Frequency Row,Handwritten labels/manual writing,5,3,2
+,Vertical % Row,,5%,3%,10%
+,Frequency Row,Barcode readability/label durability,5,5,0
+,Vertical % Row,,5%,6%,0%
+,Sig-Testing Results,,,C,
+,Frequency Row,Label printing/printer-related issues,5,2,3
+,Vertical % Row,,5%,2%,15%
+,Frequency Row,Manual sample identification/matching,5,5,0
+,Vertical % Row,,5%,6%,0%
+,Sig-Testing Results,,,C,
+,Frequency Row,Automation/workflow simplification,4,4,0
+,Vertical % Row,,4%,5%,0%
+,Sig-Testing Results,,,C,
+,Frequency Row,Sample handling/positioning/physical manipulation,3,3,0
+,Vertical % Row,,3%,3%,0%
+,Sig-Testing Results,,,c,
+,Frequency Row,Other,6,4,2
+,Vertical % Row,,6%,5%,10%
+,Frequency Row,None/nothing/NA,0,0,0
+,Vertical % Row,,0%,0%,0%
+,Frequency Row,Don't know/Not Sure/None/Nothing/NA,3,3,0
+,Vertical % Row,,3%,3%,0%
+,Sig-Testing Results,,,c,
+,Sig-Testing Footnote,Comparison Groups: BC,,,
+,Sig-Testing Footnote,"Independent T-Test for Means (unequal variances), Independent Z-Test for Percentages (unpooled proportions)",,,
+,Sig-Testing Footnote,Uppercase letters indicate significance at the 95% level.,,,
+,Sig-Testing Footnote,Lowercase letters indicate significance at the 90% level.,,,
+,Footnote 1,                              ,,,
+,Table Name,Table Q14_3Coded,,,
+,,,,,
+,Job Title 1,,,,
+,,,,,
+,,,,,
+,Table Title 1,"Q14_3Coded: Why would you eliminate it? - If you could eliminate one single friction point, manual task, or risk in your sample identification process, what would it be and why?",,,
+,,,,,
+,,,,,
+,Banner Text, ," 
+",Type of Laboratory,
+,Banner Text, ,Total,Life Sciences Lab,Industrial Lab
+,Banner Text, ,(A),(B),(C)
+,Banner Text, ,,,
+,Filter Frequency Row,Base: Total Answering,108,88,20
+,Frequency Row,Human error/mistakes,28,23,5
+,Vertical % Row,,26%,26%,25%
+,Frequency Row,Time-consuming/tedious process,22,19,3
+,Vertical % Row,,20%,22%,15%
+,Frequency Row,Throughput/turnaround time impact,16,15,1
+,Vertical % Row,,15%,17%,5%
+,Sig-Testing Results,,,c,
+,Frequency Row,Mislabeling/sample identification errors,14,14,0
+,Vertical % Row,,13%,16%,0%
+,Sig-Testing Results,,,C,
+,Frequency Row,Workflow bottlenecks/inefficiency,12,8,4
+,Vertical % Row,,11%,9%,20%
+,Frequency Row,Rework/corrections/verification,12,9,3
+,Vertical % Row,,11%,10%,15%
+,Frequency Row,Labor intensive/excessive staff effort,11,10,1
+,Vertical % Row,,10%,11%,5%
+,Frequency Row,Tracking/lost/duplicate samples or IDs,10,9,1
+,Vertical % Row,,9%,10%,5%
+,Frequency Row,Lack of automation/need for automated workflow,10,8,2
+,Vertical % Row,,9%,9%,10%
+,Frequency Row,Label/barcode readability or alignment issues,9,5,4
+,Vertical % Row,,8%,6%,20%
+,Frequency Row,Manual data entry/transcription errors,8,6,2
+,Vertical % Row,,7%,7%,10%
+,Frequency Row,Communication/process complexity/standardization issues,8,6,2
+,Vertical % Row,,7%,7%,10%
+,Frequency Row,Data integrity/compliance/privacy risks,6,5,1
+,Vertical % Row,,6%,6%,5%
+,Frequency Row,System/LIMS/software limitations,5,4,1
+,Vertical % Row,,5%,5%,5%
+,Frequency Row,Sample handling/contamination/damage risks,3,3,0
+,Vertical % Row,,3%,3%,0%
+,Sig-Testing Results,,,c,
+,Frequency Row,Other,2,2,0
+,Vertical % Row,,2%,2%,0%
+,Frequency Row,None/nothing/NA,0,0,0
+,Vertical % Row,,0%,0%,0%
+,Frequency Row,Don't know/Not Sure/None/Nothing/NA,2,2,0
+,Vertical % Row,,2%,2%,0%
+,Sig-Testing Footnote,Comparison Groups: BC,,,
+,Sig-Testing Footnote,"Independent T-Test for Means (unequal variances), Independent Z-Test for Percentages (unpooled proportions)",,,
+,Sig-Testing Footnote,Uppercase letters indicate significance at the 95% level.,,,
+,Sig-Testing Footnote,Lowercase letters indicate significance at the 90% level.,,,
+,Footnote 1,                              ,,,
+,Table Name,Table C1_Consider,,,
+,,,,,
+,Job Title 1,,,,
+,,,,,
+,,,,,
+,Table Title 1,C1_Consider: Would your facility consider implementing the Collaborative Robotic Arm (Cobot)?,,,
+,,,,,
+,,,,,
+,Banner Text, ," 
+",Type of Laboratory,
+,Banner Text, ,Total,Life Sciences Lab,Industrial Lab
+,Banner Text, ,(A),(B),(C)
+,Banner Text, ,,,
+,Filter Frequency Row,Base: Total Respondents,108,88,20
+,Frequency Row,T2B [Net],68,54,14
+,Vertical % Row,,63%,61%,70%
+,Frequency Row,Would definitely consider,21,17,4
+,Vertical % Row,,19%,19%,20%
+,Frequency Row,Would probably consider,47,37,10
+,Vertical % Row,,44%,42%,50%
+,Frequency Row,Might or might not consider,19,18,1
+,Vertical % Row,,18%,20%,5%
+,Sig-Testing Results,,,C,
+,Frequency Row,Probably would not consider,17,13,4
+,Vertical % Row,,16%,15%,20%
+,Frequency Row,Definitely would not consider,4,3,1
+,Vertical % Row,,4%,3%,5%
+,Frequency Row,B2B [Net],21,16,5
+,Vertical % Row,,19%,18%,25%
+,Sig-Testing Footnote,Comparison Groups: BC,,,
+,Sig-Testing Footnote,"Independent T-Test for Means (unequal variances), Independent Z-Test for Percentages (unpooled proportions)",,,
+,Sig-Testing Footnote,Uppercase letters indicate significance at the 95% level.,,,
+,Sig-Testing Footnote,Lowercase letters indicate significance at the 90% level.,,,
+,Footnote 1,                                                   ,,,
+,Table Name,Table C1_EvalOECoded,,,
+,,,,,
+,Job Title 1,,,,
+,,,,,
+,,,,,
+,Table Title 1,C1_EvalOECoded: What are the main reasons you [C1_Consider lower] implementing the Collaborative Robotic Arm (Cobot) at your facility?,,,
+,,,,,
+,,,,,
+,Banner Text, ," 
+",Type of Laboratory,
+,Banner Text, ,Total,Life Sciences Lab,Industrial Lab
+,Banner Text, ,(A),(B),(C)
+,Banner Text, ,,,
+,Filter Frequency Row,Base: Total Answering,108,88,20
+,Frequency Row,Benefits / Positive Mentions (NET),66,53,13
+,Vertical % Row,,61%,60%,65%
+,Frequency Row,  Efficiency/time savings,16,14,2
+,Vertical % Row,,15%,16%,10%
+,Frequency Row,  Improved accuracy/consistency/legibility,13,11,2
+,Vertical % Row,,12%,13%,10%
+,Frequency Row,  Automation/technology adoption,13,11,2
+,Vertical % Row,,12%,13%,10%
+,Frequency Row,  Reduced human/manual errors,12,9,3
+,Vertical % Row,,11%,10%,15%
+,Frequency Row,  Reduced repetitive/manual workload,12,12,0
+,Vertical % Row,,11%,14%,0%
+,Sig-Testing Results,,,C,
+,Frequency Row,  Labor/staff savings and redeployment,11,11,0
+,Vertical % Row,,10%,13%,0%
+,Sig-Testing Results,,,C,
+,Frequency Row,  Ease of use/practical integration,10,7,3
+,Vertical % Row,,9%,8%,15%
+,Frequency Row,  Flexibility/customization/multiple formats,9,7,2
+,Vertical % Row,,8%,8%,10%
+,Frequency Row,  Higher throughput/continuous workflow,8,5,3
+,Vertical % Row,,7%,6%,15%
+,Frequency Row,  Safety/reduced human exposure,2,1,1
+,Vertical % Row,,2%,1%,5%
+,Frequency Row,  Other positive mentions,1,0,1
+,Vertical % Row,,1%,0%,5%
+,Frequency Row,Concerns / Uncertainties (NET),32,29,3
+,Vertical % Row,,30%,33%,15%
+,Sig-Testing Results,,,c,
+,Frequency Row,  Cost/ROI uncertainty,10,8,2
+,Vertical % Row,,9%,9%,10%
+,Frequency Row,  Uncertain capability/application fit,9,9,0
+,Vertical % Row,,8%,10%,0%
+,Sig-Testing Results,,,C,
+,Frequency Row,  Integration/setup/complexity concerns,8,7,1
+,Vertical % Row,,7%,8%,5%
+,Frequency Row,  Needs demonstration/testing/validation,7,7,0
+,Vertical % Row,,6%,8%,0%
+,Sig-Testing Results,,,C,
+,Frequency Row,  Space/footprint concerns,6,6,0
+,Vertical % Row,,6%,7%,0%
+,Sig-Testing Results,,,C,
+,Frequency Row,  Safety/operational concerns,5,5,0
+,Vertical % Row,,5%,6%,0%
+,Sig-Testing Results,,,C,
+,Frequency Row,  Throughput/performance concerns,3,2,1
+,Vertical % Row,,3%,2%,5%
+,Frequency Row,  Workload/volume does not justify decision,3,3,0
+,Vertical % Row,,3%,3%,0%
+,Sig-Testing Results,,,c,
+,Frequency Row,Negative Mentions (NET),16,11,5
+,Vertical % Row,,15%,13%,25%
+,Frequency Row,  No current need/poor workflow fit,6,3,3
+,Vertical % Row,,6%,3%,15%
+,Frequency Row,  Patient-facing/collection workflow incompatible,4,4,0
+,Vertical % Row,,4%,5%,0%
+,Sig-Testing Results,,,C,
+,Frequency Row,  Cost too high/alternatives more economical,3,2,1
+,Vertical % Row,,3%,2%,5%
+,Frequency Row,  Existing solution/vendor already in place,2,1,1
+,Vertical % Row,,2%,1%,5%
+,Frequency Row,  Other negative mentions,1,1,0
+,Vertical % Row,,1%,1%,0%
+,Sig-Testing Footnote,Comparison Groups: BC,,,
+,Sig-Testing Footnote,"Independent T-Test for Means (unequal variances), Independent Z-Test for Percentages (unpooled proportions)",,,
+,Sig-Testing Footnote,Uppercase letters indicate significance at the 95% level.,,,
+,Sig-Testing Footnote,Lowercase letters indicate significance at the 90% level.,,,
+,Footnote 1,                       ,,,
+,Table Name,Table C1_VW[Mean],,,
+,,,,,
+,Job Title 1,,,,
+,,,,,
+,,,,,
+,Table Title 1,"C1_VW[Mean Summary]:  Inexpensive / good value — Inexpensive, but still credible and acceptable in terms of quality and reliability - Thinking about your laboratory and the Collaborative Robotic Arm (Cobot) you just reviewed, at what hardware purchase price would each of the following apply?",,,
+,,,,,
+,,,,,
+,Banner Text, ," 
+",Type of Laboratory,
+,Banner Text, ,Total,Life Sciences Lab,Industrial Lab
+,Banner Text, ,(A),(B),(C)
+,Banner Text, ,,,
+,Filter Frequency Row,Base: Total Respondents,108,88,20
+,Mean Row,Inexpensive / good value — Inexpensive,27055.56,27022.73,27200.00
+,Mean Row,"Starting to feel expensive, but you would still consider purchasing it",46074.07,46471.59,44325.00
+,Mean Row,Too expensive for your laboratory to even consider getting budget approval,78032.41,77323.86,81150.00
+,Mean Row,So inexpensive that you would question its quality or reliability,12287.50,11841.48,14250.00
+,Sig-Testing Footnote,Comparison Groups: BC,,,
+,Sig-Testing Footnote,"Independent T-Test for Means (unequal variances), Independent Z-Test for Percentages (unpooled proportions)",,,
+,Sig-Testing Footnote,Uppercase letters indicate significance at the 95% level.,,,
+,Sig-Testing Footnote,Lowercase letters indicate significance at the 90% level.,,,
+,Footnote 1,                                                   ,,,
+,Table Name,Table C1_VW[Median],,,
+,,,,,
+,Job Title 1,,,,
+,,,,,
+,,,,,
+,Table Title 1,"C1_VW[Median Summary]:  Inexpensive / good value — Inexpensive, but still credible and acceptable in terms of quality and reliability - Thinking about your laboratory and the Collaborative Robotic Arm (Cobot) you just reviewed, at what hardware purchase price would each of the following apply?",,,
+,,,,,
+,,,,,
+,Banner Text, ," 
+",Type of Laboratory,
+,Banner Text, ,Total,Life Sciences Lab,Industrial Lab
+,Banner Text, ,(A),(B),(C)
+,Banner Text, ,,,
+,Filter Frequency Row,Base: Total Respondents,108,88,20
+,Median Row,Inexpensive / good value — Inexpensive,15000.00,15000.00,25000.00
+,Median Row,"Starting to feel expensive, but you would still consider purchasing it",32500.00,30000.00,42500.00
+,Median Row,Too expensive for your laboratory to even consider getting budget approval,50000.00,50000.00,65000.00
+,Median Row,So inexpensive that you would question its quality or reliability,7500.00,6750.00,8750.00
+,Sig-Testing Footnote,Comparison Groups: BC,,,
+,Sig-Testing Footnote,"Independent T-Test for Means (unequal variances), Independent Z-Test for Percentages (unpooled proportions)",,,
+,Sig-Testing Footnote,Uppercase letters indicate significance at the 95% level.,,,
+,Sig-Testing Footnote,Lowercase letters indicate significance at the 90% level.,,,
+,Footnote 1,                                                   ,,,
+,Table Name,Table C1_VW_1,,,
+,,,,,
+,Job Title 1,,,,
+,,,,,
+,,,,,
+,Table Title 1,"C1_VW_1: Collaborative Robotic Arm (Cobot)Purchase Price (USD) - Inexpensive / good value — Inexpensive, but still credible and acceptable in terms of quality and reliability - Thinking about your laboratory and the Collaborative Robotic Arm (Cobot) you just reviewed, at what hardware purchase price would each of the following apply?",,,
+,,,,,
+,,,,,
+,Banner Text, ," 
+",Type of Laboratory,
+,Banner Text, ,Total,Life Sciences Lab,Industrial Lab
+,Banner Text, ,(A),(B),(C)
+,Banner Text, ,,,
+,Filter Frequency Row,Base: Total Respondents,108,88,20
+,Frequency Row,500,1,1,0
+,Vertical % Row,,1%,1%,0%
+,Frequency Row,1000,5,4,1
+,Vertical % Row,,5%,5%,5%
+,Frequency Row,2000,3,3,0
+,Vertical % Row,,3%,3%,0%
+,Sig-Testing Results,,,c,
+,Frequency Row,2500,1,0,1
+,Vertical % Row,,1%,0%,5%
+,Frequency Row,3000,3,3,0
+,Vertical % Row,,3%,3%,0%
+,Sig-Testing Results,,,c,
+,Frequency Row,3500,1,0,1
+,Vertical % Row,,1%,0%,5%
+,Frequency Row,5000,11,9,2
+,Vertical % Row,,10%,10%,10%
+,Frequency Row,7000,2,2,0
+,Vertical % Row,,2%,2%,0%
+,Frequency Row,7500,3,3,0
+,Vertical % Row,,3%,3%,0%
+,Sig-Testing Results,,,c,
+,Frequency Row,8000,4,3,1
+,Vertical % Row,,4%,3%,5%
+,Frequency Row,10000,10,9,1
+,Vertical % Row,,9%,10%,5%
+,Frequency Row,12000,1,1,0
+,Vertical % Row,,1%,1%,0%
+,Frequency Row,15000,10,9,1
+,Vertical % Row,,9%,10%,5%
+,Frequency Row,20000,6,6,0
+,Vertical % Row,,6%,7%,0%
+,Sig-Testing Results,,,C,
+,Frequency Row,22000,1,1,0
+,Vertical % Row,,1%,1%,0%
+,Frequency Row,25000,10,7,3
+,Vertical % Row,,9%,8%,15%
+,Frequency Row,26000,1,1,0
+,Vertical % Row,,1%,1%,0%
+,Frequency Row,28000,1,1,0
+,Vertical % Row,,1%,1%,0%
+,Frequency Row,30000,4,2,2
+,Vertical % Row,,4%,2%,10%
+,Frequency Row,35000,5,4,1
+,Vertical % Row,,5%,5%,5%
+,Frequency Row,39000,1,0,1
+,Vertical % Row,,1%,0%,5%
+,Frequency Row,40000,5,4,1
+,Vertical % Row,,5%,5%,5%
+,Frequency Row,45000,3,2,1
+,Vertical % Row,,3%,2%,5%
+,Frequency Row,50000,10,8,2
+,Vertical % Row,,9%,9%,10%
+,Frequency Row,65000,1,1,0
+,Vertical % Row,,1%,1%,0%
+,Frequency Row,80000,1,1,0
+,Vertical % Row,,1%,1%,0%
+,Frequency Row,100000,2,1,1
+,Vertical % Row,,2%,1%,5%
+,Frequency Row,250000,1,1,0
+,Vertical % Row,,1%,1%,0%
+,Frequency Row,300000,1,1,0
+,Vertical % Row,,1%,1%,0%
+,Mean Row,Mean,27055.56,27022.73,27200.00
+,Median Row,Median,15000.00,15000.00,25000.00
+,Sig-Testing Footnote,Comparison Groups: BC,,,
+,Sig-Testing Footnote,"Independent T-Test for Means (unequal variances), Independent Z-Test for Percentages (unpooled proportions)",,,
+,Sig-Testing Footnote,Uppercase letters indicate significance at the 95% level.,,,
+,Sig-Testing Footnote,Lowercase letters indicate significance at the 90% level.,,,
+,Footnote 1,                                                   ,,,
+,Table Name,Table C1_VW_2,,,
+,,,,,
+,Job Title 1,,,,
+,,,,,
+,,,,,
+,Table Title 1,"C1_VW_2: Collaborative Robotic Arm (Cobot)Purchase Price (USD) - Starting to feel expensive, but you would still consider purchasing it - Thinking about your laboratory and the Collaborative Robotic Arm (Cobot) you just reviewed, at what hardware purchase price would each of the following apply?",,,
+,,,,,
+,,,,,
+,Banner Text, ," 
+",Type of Laboratory,
+,Banner Text, ,Total,Life Sciences Lab,Industrial Lab
+,Banner Text, ,(A),(B),(C)
+,Banner Text, ,,,
+,Filter Frequency Row,Base: Total Respondents,108,88,20
+,Frequency Row,2000,3,2,1
+,Vertical % Row,,3%,2%,5%
+,Frequency Row,2500,1,1,0
+,Vertical % Row,,1%,1%,0%
+,Frequency Row,3000,3,3,0
+,Vertical % Row,,3%,3%,0%
+,Sig-Testing Results,,,c,
+,Frequency Row,4000,1,1,0
+,Vertical % Row,,1%,1%,0%
+,Frequency Row,5000,1,1,0
+,Vertical % Row,,1%,1%,0%
+,Frequency Row,6000,1,0,1
+,Vertical % Row,,1%,0%,5%
+,Frequency Row,7000,2,2,0
+,Vertical % Row,,2%,2%,0%
+,Frequency Row,7500,2,1,1
+,Vertical % Row,,2%,1%,5%
+,Frequency Row,8000,1,1,0
+,Vertical % Row,,1%,1%,0%
+,Frequency Row,9000,1,0,1
+,Vertical % Row,,1%,0%,5%
+,Frequency Row,10000,12,11,1
+,Vertical % Row,,11%,13%,5%
+,Frequency Row,12000,1,0,1
+,Vertical % Row,,1%,0%,5%
+,Frequency Row,12500,2,2,0
+,Vertical % Row,,2%,2%,0%
+,Frequency Row,13500,1,1,0
+,Vertical % Row,,1%,1%,0%
+,Frequency Row,15000,5,4,1
+,Vertical % Row,,5%,5%,5%
+,Frequency Row,20000,7,7,0
+,Vertical % Row,,6%,8%,0%
+,Sig-Testing Results,,,C,
+,Frequency Row,23000,1,1,0
+,Vertical % Row,,1%,1%,0%
+,Frequency Row,25000,5,4,1
+,Vertical % Row,,5%,5%,5%
+,Frequency Row,30000,4,4,0
+,Vertical % Row,,4%,5%,0%
+,Sig-Testing Results,,,C,
+,Frequency Row,35000,5,4,1
+,Vertical % Row,,5%,5%,5%
+,Frequency Row,40000,4,3,1
+,Vertical % Row,,4%,3%,5%
+,Frequency Row,42000,2,2,0
+,Vertical % Row,,2%,2%,0%
+,Frequency Row,45000,4,2,2
+,Vertical % Row,,4%,2%,10%
+,Frequency Row,50000,10,8,2
+,Vertical % Row,,9%,9%,10%
+,Frequency Row,55000,1,1,0
+,Vertical % Row,,1%,1%,0%
+,Frequency Row,60000,2,2,0
+,Vertical % Row,,2%,2%,0%
+,Frequency Row,65000,2,2,0
+,Vertical % Row,,2%,2%,0%
+,Frequency Row,70000,2,1,1
+,Vertical % Row,,2%,1%,5%
+,Frequency Row,75000,4,3,1
+,Vertical % Row,,4%,3%,5%
+,Frequency Row,80000,2,1,1
+,Vertical % Row,,2%,1%,5%
+,Frequency Row,85000,3,2,1
+,Vertical % Row,,3%,2%,5%
+,Frequency Row,90000,1,1,0
+,Vertical % Row,,1%,1%,0%
+,Frequency Row,100000,6,5,1
+,Vertical % Row,,6%,6%,5%
+,Frequency Row,120000,1,1,0
+,Vertical % Row,,1%,1%,0%
+,Frequency Row,125000,1,0,1
+,Vertical % Row,,1%,0%,5%
+,Frequency Row,150000,1,1,0
+,Vertical % Row,,1%,1%,0%
+,Frequency Row,200000,1,1,0
+,Vertical % Row,,1%,1%,0%
+,Frequency Row,300000,1,1,0
+,Vertical % Row,,1%,1%,0%
+,Frequency Row,400000,1,1,0
+,Vertical % Row,,1%,1%,0%
+,Mean Row,Mean,46074.07,46471.59,44325.00
+,Median Row,Median,32500.00,30000.00,42500.00
+,Sig-Testing Footnote,Comparison Groups: BC,,,
+,Sig-Testing Footnote,"Independent T-Test for Means (unequal variances), Independent Z-Test for Percentages (unpooled proportions)",,,
+,Sig-Testing Footnote,Uppercase letters indicate significance at the 95% level.,,,
+,Sig-Testing Footnote,Lowercase letters indicate significance at the 90% level.,,,
+,Footnote 1,                                                   ,,,
+,Table Name,Table C1_VW_3,,,
+,,,,,
+,Job Title 1,,,,
+,,,,,
+,,,,,
+,Table Title 1,"C1_VW_3: Collaborative Robotic Arm (Cobot)Purchase Price (USD) - Too expensive for your laboratory to even consider getting budget approval - Thinking about your laboratory and the Collaborative Robotic Arm (Cobot) you just reviewed, at what hardware purchase price would each of the following apply?",,,
+,,,,,
+,,,,,
+,Banner Text, ," 
+",Type of Laboratory,
+,Banner Text, ,Total,Life Sciences Lab,Industrial Lab
+,Banner Text, ,(A),(B),(C)
+,Banner Text, ,,,
+,Filter Frequency Row,Base: Total Respondents,108,88,20
+,Frequency Row,3000,1,1,0
+,Vertical % Row,,1%,1%,0%
+,Frequency Row,5000,3,3,0
+,Vertical % Row,,3%,3%,0%
+,Sig-Testing Results,,,c,
+,Frequency Row,6000,1,1,0
+,Vertical % Row,,1%,1%,0%
+,Frequency Row,7000,1,1,0
+,Vertical % Row,,1%,1%,0%
+,Frequency Row,7500,1,1,0
+,Vertical % Row,,1%,1%,0%
+,Frequency Row,10000,4,2,2
+,Vertical % Row,,4%,2%,10%
+,Frequency Row,12000,2,2,0
+,Vertical % Row,,2%,2%,0%
+,Frequency Row,13000,1,0,1
+,Vertical % Row,,1%,0%,5%
+,Frequency Row,14000,1,1,0
+,Vertical % Row,,1%,1%,0%
+,Frequency Row,15000,9,7,2
+,Vertical % Row,,8%,8%,10%
+,Frequency Row,19000,1,1,0
+,Vertical % Row,,1%,1%,0%
+,Frequency Row,20000,6,4,2
+,Vertical % Row,,6%,5%,10%
+,Frequency Row,25000,1,1,0
+,Vertical % Row,,1%,1%,0%
+,Frequency Row,30000,3,3,0
+,Vertical % Row,,3%,3%,0%
+,Sig-Testing Results,,,c,
+,Frequency Row,35000,3,2,1
+,Vertical % Row,,3%,2%,5%
+,Frequency Row,40000,2,1,1
+,Vertical % Row,,2%,1%,5%
+,Frequency Row,42000,1,1,0
+,Vertical % Row,,1%,1%,0%
+,Frequency Row,45000,1,1,0
+,Vertical % Row,,1%,1%,0%
+,Frequency Row,50000,14,14,0
+,Vertical % Row,,13%,16%,0%
+,Sig-Testing Results,,,C,
+,Frequency Row,52000,1,1,0
+,Vertical % Row,,1%,1%,0%
+,Frequency Row,55000,2,2,0
+,Vertical % Row,,2%,2%,0%
+,Frequency Row,60000,4,3,1
+,Vertical % Row,,4%,3%,5%
+,Frequency Row,65000,2,2,0
+,Vertical % Row,,2%,2%,0%
+,Frequency Row,70000,1,0,1
+,Vertical % Row,,1%,0%,5%
+,Frequency Row,75000,3,2,1
+,Vertical % Row,,3%,2%,5%
+,Frequency Row,80000,4,4,0
+,Vertical % Row,,4%,5%,0%
+,Sig-Testing Results,,,C,
+,Frequency Row,85000,2,2,0
+,Vertical % Row,,2%,2%,0%
+,Frequency Row,90000,1,1,0
+,Vertical % Row,,1%,1%,0%
+,Frequency Row,95000,2,2,0
+,Vertical % Row,,2%,2%,0%
+,Frequency Row,100000,10,7,3
+,Vertical % Row,,9%,8%,15%
+,Frequency Row,110000,1,1,0
+,Vertical % Row,,1%,1%,0%
+,Frequency Row,120000,2,2,0
+,Vertical % Row,,2%,2%,0%
+,Frequency Row,150000,9,7,2
+,Vertical % Row,,8%,8%,10%
+,Frequency Row,190000,1,0,1
+,Vertical % Row,,1%,0%,5%
+,Frequency Row,200000,3,2,1
+,Vertical % Row,,3%,2%,5%
+,Frequency Row,250000,1,0,1
+,Vertical % Row,,1%,0%,5%
+,Frequency Row,350000,1,1,0
+,Vertical % Row,,1%,1%,0%
+,Frequency Row,500000,1,1,0
+,Vertical % Row,,1%,1%,0%
+,Frequency Row,750000,1,1,0
+,Vertical % Row,,1%,1%,0%
+,Mean Row,Mean,78032.41,77323.86,81150.00
+,Median Row,Median,50000.00,50000.00,65000.00
+,Sig-Testing Footnote,Comparison Groups: BC,,,
+,Sig-Testing Footnote,"Independent T-Test for Means (unequal variances), Independent Z-Test for Percentages (unpooled proportions)",,,
+,Sig-Testing Footnote,Uppercase letters indicate significance at the 95% level.,,,
+,Sig-Testing Footnote,Lowercase letters indicate significance at the 90% level.,,,
+,Footnote 1,                                                   ,,,
+,Table Name,Table C1_VW_4,,,
+,,,,,
+,Job Title 1,,,,
+,,,,,
+,,,,,
+,Table Title 1,"C1_VW_4: Collaborative Robotic Arm (Cobot)Purchase Price (USD) - So inexpensive that you would question its quality or reliability - Thinking about your laboratory and the Collaborative Robotic Arm (Cobot) you just reviewed, at what hardware purchase price would each of the following apply?",,,
+,,,,,
+,,,,,
+,Banner Text, ," 
+",Type of Laboratory,
+,Banner Text, ,Total,Life Sciences Lab,Industrial Lab
+,Banner Text, ,(A),(B),(C)
+,Banner Text, ,,,
+,Filter Frequency Row,Base: Total Respondents,108,88,20
+,Frequency Row,100,2,2,0
+,Vertical % Row,,2%,2%,0%
+,Frequency Row,500,8,6,2
+,Vertical % Row,,7%,7%,10%
+,Frequency Row,750,1,1,0
+,Vertical % Row,,1%,1%,0%
+,Frequency Row,1000,9,8,1
+,Vertical % Row,,8%,9%,5%
+,Frequency Row,1500,2,1,1
+,Vertical % Row,,2%,1%,5%
+,Frequency Row,1600,1,1,0
+,Vertical % Row,,1%,1%,0%
+,Frequency Row,2000,8,8,0
+,Vertical % Row,,7%,9%,0%
+,Sig-Testing Results,,,C,
+,Frequency Row,2500,2,2,0
+,Vertical % Row,,2%,2%,0%
+,Frequency Row,3000,4,3,1
+,Vertical % Row,,4%,3%,5%
+,Frequency Row,3500,1,1,0
+,Vertical % Row,,1%,1%,0%
+,Frequency Row,4000,1,0,1
+,Vertical % Row,,1%,0%,5%
+,Frequency Row,5000,11,10,1
+,Vertical % Row,,10%,11%,5%
+,Frequency Row,6000,3,1,2
+,Vertical % Row,,3%,1%,10%
+,Frequency Row,7500,2,1,1
+,Vertical % Row,,2%,1%,5%
+,Frequency Row,9000,1,1,0
+,Vertical % Row,,1%,1%,0%
+,Frequency Row,10000,17,15,2
+,Vertical % Row,,16%,17%,10%
+,Frequency Row,12000,2,2,0
+,Vertical % Row,,2%,2%,0%
+,Frequency Row,14000,1,1,0
+,Vertical % Row,,1%,1%,0%
+,Frequency Row,15000,11,8,3
+,Vertical % Row,,10%,9%,15%
+,Frequency Row,18000,1,1,0
+,Vertical % Row,,1%,1%,0%
+,Frequency Row,20000,8,7,1
+,Vertical % Row,,7%,8%,5%
+,Frequency Row,25000,3,1,2
+,Vertical % Row,,3%,1%,10%
+,Frequency Row,30000,3,3,0
+,Vertical % Row,,3%,3%,0%
+,Sig-Testing Results,,,c,
+,Frequency Row,40000,2,1,1
+,Vertical % Row,,2%,1%,5%
+,Frequency Row,50000,1,1,0
+,Vertical % Row,,1%,1%,0%
+,Frequency Row,75000,1,0,1
+,Vertical % Row,,1%,0%,5%
+,Frequency Row,100000,1,1,0
+,Vertical % Row,,1%,1%,0%
+,Frequency Row,150000,1,1,0
+,Vertical % Row,,1%,1%,0%
+,Mean Row,Mean,12287.50,11841.48,14250.00
+,Median Row,Median,7500.00,6750.00,8750.00
+,Sig-Testing Footnote,Comparison Groups: BC,,,
+,Sig-Testing Footnote,"Independent T-Test for Means (unequal variances), Independent Z-Test for Percentages (unpooled proportions)",,,
+,Sig-Testing Footnote,Uppercase letters indicate significance at the 95% level.,,,
+,Sig-Testing Footnote,Lowercase letters indicate significance at the 90% level.,,,
+,Footnote 1,                                                   ,,,
+,Table Name,Table C2_Consider,,,
+,,,,,
+,Job Title 1,,,,
+,,,,,
+,,,,,
+,Table Title 1,C2_Consider: Would your facility consider implementing the Enclosed Benchtop System?,,,
+,,,,,
+,,,,,
+,Banner Text, ," 
+",Type of Laboratory,
+,Banner Text, ,Total,Life Sciences Lab,Industrial Lab
+,Banner Text, ,(A),(B),(C)
+,Banner Text, ,,,
+,Filter Frequency Row,Base: Total Respondents,108,88,20
+,Frequency Row,Would definitely consider,33,25,8
+,Vertical % Row,,31%,28%,40%
+,Frequency Row,Would probably consider,38,32,6
+,Vertical % Row,,35%,36%,30%
+,Frequency Row,Might or might not consider,29,23,6
+,Vertical % Row,,27%,26%,30%
+,Frequency Row,Probably would not consider,5,5,0
+,Vertical % Row,,5%,6%,0%
+,Sig-Testing Results,,,C,
+,Frequency Row,Definitely would not consider,3,3,0
+,Vertical % Row,,3%,3%,0%
+,Sig-Testing Results,,,c,
+,Sig-Testing Footnote,Comparison Groups: BC,,,
+,Sig-Testing Footnote,"Independent T-Test for Means (unequal variances), Independent Z-Test for Percentages (unpooled proportions)",,,
+,Sig-Testing Footnote,Uppercase letters indicate significance at the 95% level.,,,
+,Sig-Testing Footnote,Lowercase letters indicate significance at the 90% level.,,,
+,Footnote 1,                                                   ,,,
+,Table Name,Table C2_EvalOECoded,,,
+,,,,,
+,Job Title 1,,,,
+,,,,,
+,,,,,
+,Table Title 1,C2_EvalOECoded: What are the main reasons you [C2_Consider lower] implementing the Enclosed Benchtop System at your facility?,,,
+,,,,,
+,,,,,
+,Banner Text, ," 
+",Type of Laboratory,
+,Banner Text, ,Total,Life Sciences Lab,Industrial Lab
+,Banner Text, ,(A),(B),(C)
+,Banner Text, ,,,
+,Filter Frequency Row,Base: Total Answering,108,88,20
+,Frequency Row,Benefits / Positive Mentions (NET),73,58,15
+,Vertical % Row,,68%,66%,75%
+,Frequency Row,  Contamination control/sample protection,21,17,4
+,Vertical % Row,,19%,19%,20%
+,Frequency Row,Efficiency/time savings,20,18,2
+,Vertical % Row,,19%,20%,10%
+,Frequency Row,  Reduced repetitive/manual workload,17,14,3
+,Vertical % Row,,16%,16%,15%
+,Frequency Row,  Higher throughput/continuous workflow,13,9,4
+,Vertical % Row,,12%,10%,20%
+,Frequency Row,  Reduced human/manual errors,11,9,2
+,Vertical % Row,,10%,10%,10%
+,Frequency Row,  Improved accuracy/consistency/legibility,10,7,3
+,Vertical % Row,,9%,8%,15%
+,Frequency Row,  Safety/reduced human exposure,9,8,1
+,Vertical % Row,,8%,9%,5%
+,Frequency Row,  Compact/small footprint,7,5,2
+,Vertical % Row,,6%,6%,10%
+,Frequency Row,  Sample integrity/secure handling,7,7,0
+,Vertical % Row,,6%,8%,0%
+,Sig-Testing Results,,,C,
+,Frequency Row,  Labor/staff savings and redeployment,6,6,0
+,Vertical % Row,,6%,7%,0%
+,Sig-Testing Results,,,C,
+,Frequency Row,  Ease of use/practical integration,6,5,1
+,Vertical % Row,,6%,6%,5%
+,Frequency Row,  Automation/technology adoption,6,5,1
+,Vertical % Row,,6%,6%,5%
+,Frequency Row,  Regulatory compliance/auditability,4,3,1
+,Vertical % Row,,4%,3%,5%
+,Frequency Row,  Additional functionality/capabilities,6,5,1
+,Vertical % Row,,6%,6%,5%
+,Frequency Row,Concerns / Uncertainties (NET),44,37,7
+,Vertical % Row,,41%,42%,35%
+,Frequency Row,  Integration/setup/complexity concerns,11,10,1
+,Vertical % Row,,10%,11%,5%
+,Frequency Row,  Cost/ROI uncertainty,10,10,0
+,Vertical % Row,,9%,11%,0%
+,Sig-Testing Results,,,C,
+,Frequency Row,  Uncertain capability/application fit,9,7,2
+,Vertical % Row,,8%,8%,10%
+,Frequency Row,  Space/footprint concerns,8,7,1
+,Vertical % Row,,7%,8%,5%
+,Frequency Row,  Needs demonstration/testing/validation,7,5,2
+,Vertical % Row,,6%,6%,10%
+,Frequency Row,  Sample/container/label compatibility concerns,6,5,1
+,Vertical % Row,,6%,6%,5%
+,Frequency Row,  Throughput/performance concerns,5,4,1
+,Vertical % Row,,5%,5%,5%
+,Frequency Row,  Manual loading/unloading concerns,4,2,2
+,Vertical % Row,,4%,2%,10%
+,Frequency Row,  Workload/volume does not justify decision,3,3,0
+,Vertical % Row,,3%,3%,0%
+,Sig-Testing Results,,,c,
+,Frequency Row,Negative Mentions (NET),9,7,2
+,Vertical % Row,,8%,8%,10%
+,Frequency Row,  No current need/poor workflow fit,4,4,0
+,Vertical % Row,,4%,5%,0%
+,Sig-Testing Results,,,C,
+,Frequency Row,  Existing solution/vendor already in place,3,1,2
+,Vertical % Row,,3%,1%,10%
+,Frequency Row,  Enclosed/contamination protection not required,2,2,0
+,Vertical % Row,,2%,2%,0%
+,Frequency Row,  Other negative mentions,1,1,0
+,Vertical % Row,,1%,1%,0%
+,Sig-Testing Footnote,Comparison Groups: BC,,,
+,Sig-Testing Footnote,"Independent T-Test for Means (unequal variances), Independent Z-Test for Percentages (unpooled proportions)",,,
+,Sig-Testing Footnote,Uppercase letters indicate significance at the 95% level.,,,
+,Sig-Testing Footnote,Lowercase letters indicate significance at the 90% level.,,,
+,Footnote 1,                       ,,,
+,Table Name,Table C2_VW[Mean],,,
+,,,,,
+,Job Title 1,,,,
+,,,,,
+,,,,,
+,Table Title 1,"C2_VW[Mean Summary]: Inexpensive / good value — Inexpensive, but still credible and acceptable in terms of quality and reliability - Thinking about your laboratory and the Enclosed Benchtop System you just reviewed, at what hardware purchase price would each of the following apply?",,,
+,,,,,
+,,,,,
+,Banner Text, ," 
+",Type of Laboratory,
+,Banner Text, ,Total,Life Sciences Lab,Industrial Lab
+,Banner Text, ,(A),(B),(C)
+,Banner Text, ,,,
+,Filter Frequency Row,Base: Total Respondents,108,88,20
+,Mean Row,Inexpensive / good value,22543.52,22917.05,20900.00
+,Mean Row,"Starting to feel expensive, but you would still consider purchasing it",38430.55,39465.90,33875.00
+,Mean Row,Too expensive for your laboratory to even consider getting budget approval,66083.33,66431.82,64550.00
+,Mean Row,So inexpensive that you would question its quality or reliability,9922.95,10453.74,7587.50
+,Sig-Testing Footnote,Comparison Groups: BC,,,
+,Sig-Testing Footnote,"Independent T-Test for Means (unequal variances), Independent Z-Test for Percentages (unpooled proportions)",,,
+,Sig-Testing Footnote,Uppercase letters indicate significance at the 95% level.,,,
+,Sig-Testing Footnote,Lowercase letters indicate significance at the 90% level.,,,
+,Footnote 1,                                                   ,,,
+,Table Name,Table C2_VW[Median],,,
+,,,,,
+,Job Title 1,,,,
+,,,,,
+,,,,,
+,Table Title 1,"C2_VW[Median Summary]: Inexpensive / good value — Inexpensive, but still credible and acceptable in terms of quality and reliability - Thinking about your laboratory and the Enclosed Benchtop System you just reviewed, at what hardware purchase price would each of the following apply?",,,
+,,,,,
+,,,,,
+,Banner Text, ," 
+",Type of Laboratory,
+,Banner Text, ,Total,Life Sciences Lab,Industrial Lab
+,Banner Text, ,(A),(B),(C)
+,Banner Text, ,,,
+,Filter Frequency Row,Base: Total Respondents,108,88,20
+,Median Row,Inexpensive / good value,20000.00,20000.00,16500.00
+,Median Row,"Starting to feel expensive, but you would still consider purchasing it",30000.00,30000.00,27500.00
+,Median Row,Too expensive for your laboratory to even consider getting budget approval,50000.00,50000.00,42500.00
+,Median Row,So inexpensive that you would question its quality or reliability,5500.00,6750.00,5000.00
+,Sig-Testing Footnote,Comparison Groups: BC,,,
+,Sig-Testing Footnote,"Independent T-Test for Means (unequal variances), Independent Z-Test for Percentages (unpooled proportions)",,,
+,Sig-Testing Footnote,Uppercase letters indicate significance at the 95% level.,,,
+,Sig-Testing Footnote,Lowercase letters indicate significance at the 90% level.,,,
+,Footnote 1,                                                   ,,,
+,Table Name,Table C2_VW_1,,,
+,,,,,
+,Job Title 1,,,,
+,,,,,
+,,,,,
+,Table Title 1,"C2_VW_1: Enclosed Benchtop SystemPurchase Price (USD) - Inexpensive / good value — Inexpensive, but still credible and acceptable in terms of quality and reliability - Thinking about your laboratory and the Enclosed Benchtop System you just reviewed, at what hardware purchase price would each of the following apply?",,,
+,,,,,
+,,,,,
+,Banner Text, ," 
+",Type of Laboratory,
+,Banner Text, ,Total,Life Sciences Lab,Industrial Lab
+,Banner Text, ,(A),(B),(C)
+,Banner Text, ,,,
+,Filter Frequency Row,Base: Total Respondents,108,88,20
+,Frequency Row,200,1,1,0
+,Vertical % Row,,1%,1%,0%
+,Frequency Row,500,1,1,0
+,Vertical % Row,,1%,1%,0%
+,Frequency Row,1000,4,4,0
+,Vertical % Row,,4%,5%,0%
+,Sig-Testing Results,,,C,
+,Frequency Row,1500,1,0,1
+,Vertical % Row,,1%,0%,5%
+,Frequency Row,2000,3,3,0
+,Vertical % Row,,3%,3%,0%
+,Sig-Testing Results,,,c,
+,Frequency Row,3000,2,2,0
+,Vertical % Row,,2%,2%,0%
+,Frequency Row,4000,1,1,0
+,Vertical % Row,,1%,1%,0%
+,Frequency Row,5000,9,5,4
+,Vertical % Row,,8%,6%,20%
+,Frequency Row,7000,1,1,0
+,Vertical % Row,,1%,1%,0%
+,Frequency Row,7500,2,2,0
+,Vertical % Row,,2%,2%,0%
+,Frequency Row,8000,2,2,0
+,Vertical % Row,,2%,2%,0%
+,Frequency Row,8500,1,0,1
+,Vertical % Row,,1%,0%,5%
+,Frequency Row,10000,11,10,1
+,Vertical % Row,,10%,11%,5%
+,Frequency Row,12000,4,3,1
+,Vertical % Row,,4%,3%,5%
+,Frequency Row,15000,7,5,2
+,Vertical % Row,,6%,6%,10%
+,Frequency Row,18000,3,1,2
+,Vertical % Row,,3%,1%,10%
+,Frequency Row,20000,22,19,3
+,Vertical % Row,,20%,22%,15%
+,Frequency Row,22000,2,2,0
+,Vertical % Row,,2%,2%,0%
+,Frequency Row,25000,10,9,1
+,Vertical % Row,,9%,10%,5%
+,Frequency Row,30000,4,4,0
+,Vertical % Row,,4%,5%,0%
+,Sig-Testing Results,,,C,
+,Frequency Row,35000,2,2,0
+,Vertical % Row,,2%,2%,0%
+,Frequency Row,40000,2,2,0
+,Vertical % Row,,2%,2%,0%
+,Frequency Row,45000,1,1,0
+,Vertical % Row,,1%,1%,0%
+,Frequency Row,50000,4,1,3
+,Vertical % Row,,4%,1%,15%
+,Sig-Testing Results,,,,b
+,Frequency Row,60000,2,2,0
+,Vertical % Row,,2%,2%,0%
+,Frequency Row,65000,2,1,1
+,Vertical % Row,,2%,1%,5%
+,Frequency Row,80000,1,1,0
+,Vertical % Row,,1%,1%,0%
+,Frequency Row,100000,1,1,0
+,Vertical % Row,,1%,1%,0%
+,Frequency Row,150000,1,1,0
+,Vertical % Row,,1%,1%,0%
+,Frequency Row,175000,1,1,0
+,Vertical % Row,,1%,1%,0%
+,Mean Row,Mean,22543.52,22917.05,20900.00
+,Median Row,Median,20000.00,20000.00,16500.00
+,Sig-Testing Footnote,Comparison Groups: BC,,,
+,Sig-Testing Footnote,"Independent T-Test for Means (unequal variances), Independent Z-Test for Percentages (unpooled proportions)",,,
+,Sig-Testing Footnote,Uppercase letters indicate significance at the 95% level.,,,
+,Sig-Testing Footnote,Lowercase letters indicate significance at the 90% level.,,,
+,Footnote 1,                                                   ,,,
+,Table Name,Table C2_VW_2,,,
+,,,,,
+,Job Title 1,,,,
+,,,,,
+,,,,,
+,Table Title 1,"C2_VW_2: Enclosed Benchtop SystemPurchase Price (USD) - Starting to feel expensive, but you would still consider purchasing it - Thinking about your laboratory and the Enclosed Benchtop System you just reviewed, at what hardware purchase price would each of the following apply?",,,
+,,,,,
+,,,,,
+,Banner Text, ," 
+",Type of Laboratory,
+,Banner Text, ,Total,Life Sciences Lab,Industrial Lab
+,Banner Text, ,(A),(B),(C)
+,Banner Text, ,,,
+,Filter Frequency Row,Base: Total Respondents,108,88,20
+,Frequency Row,2000,1,1,0
+,Vertical % Row,,1%,1%,0%
+,Frequency Row,2500,1,1,0
+,Vertical % Row,,1%,1%,0%
+,Frequency Row,3000,1,1,0
+,Vertical % Row,,1%,1%,0%
+,Frequency Row,4000,2,2,0
+,Vertical % Row,,2%,2%,0%
+,Frequency Row,5000,4,3,1
+,Vertical % Row,,4%,3%,5%
+,Frequency Row,6000,1,0,1
+,Vertical % Row,,1%,0%,5%
+,Frequency Row,6500,1,0,1
+,Vertical % Row,,1%,0%,5%
+,Frequency Row,7000,1,1,0
+,Vertical % Row,,1%,1%,0%
+,Frequency Row,7500,1,1,0
+,Vertical % Row,,1%,1%,0%
+,Frequency Row,8000,1,0,1
+,Vertical % Row,,1%,0%,5%
+,Frequency Row,9000,1,1,0
+,Vertical % Row,,1%,1%,0%
+,Frequency Row,9999,1,1,0
+,Vertical % Row,,1%,1%,0%
+,Frequency Row,10000,4,3,1
+,Vertical % Row,,4%,3%,5%
+,Frequency Row,11000,1,1,0
+,Vertical % Row,,1%,1%,0%
+,Frequency Row,12500,2,2,0
+,Vertical % Row,,2%,2%,0%
+,Frequency Row,15000,9,7,2
+,Vertical % Row,,8%,8%,10%
+,Frequency Row,17000,1,1,0
+,Vertical % Row,,1%,1%,0%
+,Frequency Row,18000,1,1,0
+,Vertical % Row,,1%,1%,0%
+,Frequency Row,20000,5,3,2
+,Vertical % Row,,5%,3%,10%
+,Frequency Row,22000,1,1,0
+,Vertical % Row,,1%,1%,0%
+,Frequency Row,25000,10,9,1
+,Vertical % Row,,9%,10%,5%
+,Frequency Row,30000,11,9,2
+,Vertical % Row,,10%,10%,10%
+,Frequency Row,32000,3,2,1
+,Vertical % Row,,3%,2%,5%
+,Frequency Row,34000,1,1,0
+,Vertical % Row,,1%,1%,0%
+,Frequency Row,35000,7,6,1
+,Vertical % Row,,6%,7%,5%
+,Frequency Row,40000,5,4,1
+,Vertical % Row,,5%,5%,5%
+,Frequency Row,45000,1,1,0
+,Vertical % Row,,1%,1%,0%
+,Frequency Row,48000,1,1,0
+,Vertical % Row,,1%,1%,0%
+,Frequency Row,50000,10,9,1
+,Vertical % Row,,9%,10%,5%
+,Frequency Row,60000,3,3,0
+,Vertical % Row,,3%,3%,0%
+,Sig-Testing Results,,,c,
+,Frequency Row,65000,1,1,0
+,Vertical % Row,,1%,1%,0%
+,Frequency Row,70000,1,0,1
+,Vertical % Row,,1%,0%,5%
+,Frequency Row,75000,5,4,1
+,Vertical % Row,,5%,5%,5%
+,Frequency Row,85000,1,0,1
+,Vertical % Row,,1%,0%,5%
+,Frequency Row,95000,1,1,0
+,Vertical % Row,,1%,1%,0%
+,Frequency Row,100000,3,2,1
+,Vertical % Row,,3%,2%,5%
+,Frequency Row,150000,1,1,0
+,Vertical % Row,,1%,1%,0%
+,Frequency Row,200000,2,2,0
+,Vertical % Row,,2%,2%,0%
+,Frequency Row,225000,1,1,0
+,Vertical % Row,,1%,1%,0%
+,Mean Row,Mean,38430.55,39465.90,33875.00
+,Median Row,Median,30000.00,30000.00,27500.00
+,Sig-Testing Footnote,Comparison Groups: BC,,,
+,Sig-Testing Footnote,"Independent T-Test for Means (unequal variances), Independent Z-Test for Percentages (unpooled proportions)",,,
+,Sig-Testing Footnote,Uppercase letters indicate significance at the 95% level.,,,
+,Sig-Testing Footnote,Lowercase letters indicate significance at the 90% level.,,,
+,Footnote 1,                                                   ,,,
+,Table Name,Table C2_VW_3,,,
+,,,,,
+,Job Title 1,,,,
+,,,,,
+,,,,,
+,Table Title 1,"C2_VW_3: Enclosed Benchtop SystemPurchase Price (USD) - Too expensive for your laboratory to even consider getting budget approval - Thinking about your laboratory and the Enclosed Benchtop System you just reviewed, at what hardware purchase price would each of the following apply?",,,
+,,,,,
+,,,,,
+,Banner Text, ," 
+",Type of Laboratory,
+,Banner Text, ,Total,Life Sciences Lab,Industrial Lab
+,Banner Text, ,(A),(B),(C)
+,Banner Text, ,,,
+,Filter Frequency Row,Base: Total Respondents,108,88,20
+,Frequency Row,3000,1,1,0
+,Vertical % Row,,1%,1%,0%
+,Frequency Row,4000,1,1,0
+,Vertical % Row,,1%,1%,0%
+,Frequency Row,5000,1,1,0
+,Vertical % Row,,1%,1%,0%
+,Frequency Row,7000,1,1,0
+,Vertical % Row,,1%,1%,0%
+,Frequency Row,8000,1,0,1
+,Vertical % Row,,1%,0%,5%
+,Frequency Row,10000,4,3,1
+,Vertical % Row,,4%,3%,5%
+,Frequency Row,12000,3,3,0
+,Vertical % Row,,3%,3%,0%
+,Sig-Testing Results,,,c,
+,Frequency Row,13000,1,0,1
+,Vertical % Row,,1%,0%,5%
+,Frequency Row,15000,5,4,1
+,Vertical % Row,,5%,5%,5%
+,Frequency Row,20000,6,4,2
+,Vertical % Row,,6%,5%,10%
+,Frequency Row,21000,1,1,0
+,Vertical % Row,,1%,1%,0%
+,Frequency Row,25000,6,5,1
+,Vertical % Row,,6%,6%,5%
+,Frequency Row,30000,6,4,2
+,Vertical % Row,,6%,5%,10%
+,Frequency Row,35000,4,3,1
+,Vertical % Row,,4%,3%,5%
+,Frequency Row,40000,4,4,0
+,Vertical % Row,,4%,5%,0%
+,Sig-Testing Results,,,C,
+,Frequency Row,45000,7,7,0
+,Vertical % Row,,6%,8%,0%
+,Sig-Testing Results,,,C,
+,Frequency Row,50000,15,13,2
+,Vertical % Row,,14%,15%,10%
+,Frequency Row,55000,1,1,0
+,Vertical % Row,,1%,1%,0%
+,Frequency Row,60000,4,4,0
+,Vertical % Row,,4%,5%,0%
+,Sig-Testing Results,,,C,
+,Frequency Row,65000,1,0,1
+,Vertical % Row,,1%,0%,5%
+,Frequency Row,75000,7,6,1
+,Vertical % Row,,6%,7%,5%
+,Frequency Row,80000,2,2,0
+,Vertical % Row,,2%,2%,0%
+,Frequency Row,90000,1,1,0
+,Vertical % Row,,1%,1%,0%
+,Frequency Row,95000,3,2,1
+,Vertical % Row,,3%,2%,5%
+,Frequency Row,100000,8,5,3
+,Vertical % Row,,7%,6%,15%
+,Frequency Row,120000,3,3,0
+,Vertical % Row,,3%,3%,0%
+,Sig-Testing Results,,,c,
+,Frequency Row,125000,2,2,0
+,Vertical % Row,,2%,2%,0%
+,Frequency Row,130000,1,1,0
+,Vertical % Row,,1%,1%,0%
+,Frequency Row,150000,1,1,0
+,Vertical % Row,,1%,1%,0%
+,Frequency Row,200000,2,1,1
+,Vertical % Row,,2%,1%,5%
+,Frequency Row,250000,1,0,1
+,Vertical % Row,,1%,0%,5%
+,Frequency Row,300000,2,2,0
+,Vertical % Row,,2%,2%,0%
+,Frequency Row,350000,1,1,0
+,Vertical % Row,,1%,1%,0%
+,Frequency Row,400000,1,1,0
+,Vertical % Row,,1%,1%,0%
+,Mean Row,Mean,66083.33,66431.82,64550.00
+,Median Row,Median,50000.00,50000.00,42500.00
+,Sig-Testing Footnote,Comparison Groups: BC,,,
+,Sig-Testing Footnote,"Independent T-Test for Means (unequal variances), Independent Z-Test for Percentages (unpooled proportions)",,,
+,Sig-Testing Footnote,Uppercase letters indicate significance at the 95% level.,,,
+,Sig-Testing Footnote,Lowercase letters indicate significance at the 90% level.,,,
+,Footnote 1,                                                   ,,,
+,Table Name,Table C2_VW_4,,,
+,,,,,
+,Job Title 1,,,,
+,,,,,
+,,,,,
+,Table Title 1,"C2_VW_4: Enclosed Benchtop SystemPurchase Price (USD) - So inexpensive that you would question its quality or reliability - Thinking about your laboratory and the Enclosed Benchtop System you just reviewed, at what hardware purchase price would each of the following apply?",,,
+,,,,,
+,,,,,
+,Banner Text, ," 
+",Type of Laboratory,
+,Banner Text, ,Total,Life Sciences Lab,Industrial Lab
+,Banner Text, ,(A),(B),(C)
+,Banner Text, ,,,
+,Filter Frequency Row,Base: Total Respondents,108,88,20
+,Frequency Row,100,2,2,0
+,Vertical % Row,,2%,2%,0%
+,Frequency Row,250,1,0,1
+,Vertical % Row,,1%,0%,5%
+,Frequency Row,430,1,1,0
+,Vertical % Row,,1%,1%,0%
+,Frequency Row,500,7,7,0
+,Vertical % Row,,6%,8%,0%
+,Sig-Testing Results,,,C,
+,Frequency Row,799,1,1,0
+,Vertical % Row,,1%,1%,0%
+,Frequency Row,1000,4,3,1
+,Vertical % Row,,4%,3%,5%
+,Frequency Row,1500,1,1,0
+,Vertical % Row,,1%,1%,0%
+,Frequency Row,2000,3,3,0
+,Vertical % Row,,3%,3%,0%
+,Sig-Testing Results,,,c,
+,Frequency Row,2500,4,3,1
+,Vertical % Row,,4%,3%,5%
+,Frequency Row,3000,6,4,2
+,Vertical % Row,,6%,5%,10%
+,Frequency Row,3500,1,0,1
+,Vertical % Row,,1%,0%,5%
+,Frequency Row,4000,2,2,0
+,Vertical % Row,,2%,2%,0%
+,Frequency Row,4500,1,0,1
+,Vertical % Row,,1%,0%,5%
+,Frequency Row,5000,20,16,4
+,Vertical % Row,,19%,18%,20%
+,Frequency Row,6000,1,1,0
+,Vertical % Row,,1%,1%,0%
+,Frequency Row,7500,2,1,1
+,Vertical % Row,,2%,1%,5%
+,Frequency Row,8000,6,4,2
+,Vertical % Row,,6%,5%,10%
+,Frequency Row,10000,24,20,4
+,Vertical % Row,,22%,23%,20%
+,Frequency Row,10500,1,0,1
+,Vertical % Row,,1%,0%,5%
+,Frequency Row,12000,3,3,0
+,Vertical % Row,,3%,3%,0%
+,Sig-Testing Results,,,c,
+,Frequency Row,12500,1,1,0
+,Vertical % Row,,1%,1%,0%
+,Frequency Row,13000,1,1,0
+,Vertical % Row,,1%,1%,0%
+,Frequency Row,15000,6,6,0
+,Vertical % Row,,6%,7%,0%
+,Sig-Testing Results,,,C,
+,Frequency Row,20000,1,1,0
+,Vertical % Row,,1%,1%,0%
+,Frequency Row,25000,1,1,0
+,Vertical % Row,,1%,1%,0%
+,Frequency Row,30000,1,1,0
+,Vertical % Row,,1%,1%,0%
+,Frequency Row,40000,1,0,1
+,Vertical % Row,,1%,0%,5%
+,Frequency Row,50000,4,4,0
+,Vertical % Row,,4%,5%,0%
+,Sig-Testing Results,,,C,
+,Frequency Row,125000,1,1,0
+,Vertical % Row,,1%,1%,0%
+,Mean Row,Mean,9922.95,10453.74,7587.50
+,Median Row,Median,5500.00,6750.00,5000.00
+,Sig-Testing Footnote,Comparison Groups: BC,,,
+,Sig-Testing Footnote,"Independent T-Test for Means (unequal variances), Independent Z-Test for Percentages (unpooled proportions)",,,
+,Sig-Testing Footnote,Uppercase letters indicate significance at the 95% level.,,,
+,Sig-Testing Footnote,Lowercase letters indicate significance at the 90% level.,,,
+,Footnote 1,                                                   ,,,
+,Table Name,Table Adopt1_C1,,,
+,,,,,
+,Job Title 1,,,,
+,,,,,
+,,,,,
+,Table Title 1,Adopt1[Summary of Major Obstacle]:  How significant would each of the following potential hurdles be in getting this system approved and deployed in your laboratory?,,,
+,,,,,
+,,,,,
+,Banner Text, ," 
+",Type of Laboratory,
+,Banner Text, ,Total,Life Sciences Lab,Industrial Lab
+,Banner Text, ,(A),(B),(C)
+,Banner Text, ,,,
+,Filter Frequency Row,Base: Total Respondents,108,88,20
+,Frequency Row,Competing Priorities: Capital or resources tied up in other projects,55,44,11
+,Vertical % Row,,51%,50%,55%
+,Frequency Row,Financial Approval: Capital budget timing & ROI justification,54,42,12
+,Vertical % Row,,50%,48%,60%
+,Frequency Row,"Organizational Alignment: Getting buy-in across lab operators, IT, and management",37,29,8
+,Vertical % Row,,34%,33%,40%
+,Frequency Row,System Validation: Qualification workload (IQ/OQ/PQ) and quality team sign-off,34,27,7
+,Vertical % Row,,31%,31%,35%
+,Frequency Row,"IT & Data Security: Network connectivity, LIMS sync, & API/compliance checks",33,27,6
+,Vertical % Row,,31%,31%,30%
+,Frequency Row,Other,4,3,1
+,Vertical % Row,,4%,3%,5%
+,Sig-Testing Footnote,Comparison Groups: BC,,,
+,Sig-Testing Footnote,"Independent T-Test for Means (unequal variances), Independent Z-Test for Percentages (unpooled proportions)",,,
+,Sig-Testing Footnote,Uppercase letters indicate significance at the 95% level.,,,
+,Sig-Testing Footnote,Lowercase letters indicate significance at the 90% level.,,,
+,Footnote 1,                                                   ,,,
+,Table Name,Table Adopt1_C2,,,
+,,,,,
+,Job Title 1,,,,
+,,,,,
+,,,,,
+,Table Title 1,Adopt1[Summary of Minor Consideration]:  How significant would each of the following potential hurdles be in getting this system approved and deployed in your laboratory?,,,
+,,,,,
+,,,,,
+,Banner Text, ," 
+",Type of Laboratory,
+,Banner Text, ,Total,Life Sciences Lab,Industrial Lab
+,Banner Text, ,(A),(B),(C)
+,Banner Text, ,,,
+,Filter Frequency Row,Base: Total Respondents,108,88,20
+,Frequency Row,"Organizational Alignment: Getting buy-in across lab operators, IT, and management",50,41,9
+,Vertical % Row,,46%,47%,45%
+,Frequency Row,"IT & Data Security: Network connectivity, LIMS sync, & API/compliance checks",48,40,8
+,Vertical % Row,,44%,45%,40%
+,Frequency Row,System Validation: Qualification workload (IQ/OQ/PQ) and quality team sign-off,46,36,10
+,Vertical % Row,,43%,41%,50%
+,Frequency Row,Financial Approval: Capital budget timing & ROI justification,42,36,6
+,Vertical % Row,,39%,41%,30%
+,Frequency Row,Competing Priorities: Capital or resources tied up in other projects,41,33,8
+,Vertical % Row,,38%,38%,40%
+,Frequency Row,Other,2,1,1
+,Vertical % Row,,2%,1%,5%
+,Sig-Testing Footnote,Comparison Groups: BC,,,
+,Sig-Testing Footnote,"Independent T-Test for Means (unequal variances), Independent Z-Test for Percentages (unpooled proportions)",,,
+,Sig-Testing Footnote,Uppercase letters indicate significance at the 95% level.,,,
+,Sig-Testing Footnote,Lowercase letters indicate significance at the 90% level.,,,
+,Footnote 1,                                                   ,,,
+,Table Name,Table Adopt1_C3,,,
+,,,,,
+,Job Title 1,,,,
+,,,,,
+,,,,,
+,Table Title 1,Adopt1[Summary of Not an Issue]:  How significant would each of the following potential hurdles be in getting this system approved and deployed in your laboratory?,,,
+,,,,,
+,,,,,
+,Banner Text, ," 
+",Type of Laboratory,
+,Banner Text, ,Total,Life Sciences Lab,Industrial Lab
+,Banner Text, ,(A),(B),(C)
+,Banner Text, ,,,
+,Filter Frequency Row,Base: Total Respondents,108,88,20
+,Frequency Row,"IT & Data Security: Network connectivity, LIMS sync, & API/compliance checks",23,17,6
+,Vertical % Row,,21%,19%,30%
+,Frequency Row,System Validation: Qualification workload (IQ/OQ/PQ) and quality team sign-off,23,21,2
+,Vertical % Row,,21%,24%,10%
+,Sig-Testing Results,,,c,
+,Frequency Row,"Organizational Alignment: Getting buy-in across lab operators, IT, and management",16,14,2
+,Vertical % Row,,15%,16%,10%
+,Frequency Row,Financial Approval: Capital budget timing & ROI justification,7,5,2
+,Vertical % Row,,6%,6%,10%
+,Frequency Row,Competing Priorities: Capital or resources tied up in other projects,7,6,1
+,Vertical % Row,,6%,7%,5%
+,Frequency Row,Other,2,2,0
+,Vertical % Row,,2%,2%,0%
+,Sig-Testing Footnote,Comparison Groups: BC,,,
+,Sig-Testing Footnote,"Independent T-Test for Means (unequal variances), Independent Z-Test for Percentages (unpooled proportions)",,,
+,Sig-Testing Footnote,Uppercase letters indicate significance at the 95% level.,,,
+,Sig-Testing Footnote,Lowercase letters indicate significance at the 90% level.,,,
+,Footnote 1,                                                   ,,,
+,Table Name,Table Adopt1_1,,,
+,,,,,
+,Job Title 1,,,,
+,,,,,
+,,,,,
+,Table Title 1,Adopt1_1: Financial Approval: Capital budget timing & ROI justification - How significant would each of the following potential hurdles be in getting this system approved and deployed in your laboratory?,,,
+,,,,,
+,,,,,
+,Banner Text, ," 
+",Type of Laboratory,
+,Banner Text, ,Total,Life Sciences Lab,Industrial Lab
+,Banner Text, ,(A),(B),(C)
+,Banner Text, ,,,
+,Filter Frequency Row,Base: Total Respondents,108,88,20
+,Frequency Row,Major Obstacle,54,42,12
+,Vertical % Row,,50%,48%,60%
+,Frequency Row,Minor Consideration,42,36,6
+,Vertical % Row,,39%,41%,30%
+,Frequency Row,Not an Issue,7,5,2
+,Vertical % Row,,6%,6%,10%
+,Frequency Row,Not Sure / Not Enough Visibility to Assess,5,5,0
+,Vertical % Row,,5%,6%,0%
+,Sig-Testing Results,,,C,
+,Sig-Testing Footnote,Comparison Groups: BC,,,
+,Sig-Testing Footnote,"Independent T-Test for Means (unequal variances), Independent Z-Test for Percentages (unpooled proportions)",,,
+,Sig-Testing Footnote,Uppercase letters indicate significance at the 95% level.,,,
+,Sig-Testing Footnote,Lowercase letters indicate significance at the 90% level.,,,
+,Footnote 1,                                                   ,,,
+,Table Name,Table Adopt1_2,,,
+,,,,,
+,Job Title 1,,,,
+,,,,,
+,,,,,
+,Table Title 1,"Adopt1_2: IT & Data Security: Network connectivity, LIMS sync, & API/compliance checks - How significant would each of the following potential hurdles be in getting this system approved and deployed in your laboratory?",,,
+,,,,,
+,,,,,
+,Banner Text, ," 
+",Type of Laboratory,
+,Banner Text, ,Total,Life Sciences Lab,Industrial Lab
+,Banner Text, ,(A),(B),(C)
+,Banner Text, ,,,
+,Filter Frequency Row,Base: Total Respondents,108,88,20
+,Frequency Row,Major Obstacle,33,27,6
+,Vertical % Row,,31%,31%,30%
+,Frequency Row,Minor Consideration,48,40,8
+,Vertical % Row,,44%,45%,40%
+,Frequency Row,Not an Issue,23,17,6
+,Vertical % Row,,21%,19%,30%
+,Frequency Row,Not Sure / Not Enough Visibility to Assess,4,4,0
+,Vertical % Row,,4%,5%,0%
+,Sig-Testing Results,,,C,
+,Sig-Testing Footnote,Comparison Groups: BC,,,
+,Sig-Testing Footnote,"Independent T-Test for Means (unequal variances), Independent Z-Test for Percentages (unpooled proportions)",,,
+,Sig-Testing Footnote,Uppercase letters indicate significance at the 95% level.,,,
+,Sig-Testing Footnote,Lowercase letters indicate significance at the 90% level.,,,
+,Footnote 1,                                                   ,,,
+,Table Name,Table Adopt1_3,,,
+,,,,,
+,Job Title 1,,,,
+,,,,,
+,,,,,
+,Table Title 1,Adopt1_3: System Validation: Qualification workload (IQ/OQ/PQ) and quality team sign-off - How significant would each of the following potential hurdles be in getting this system approved and deployed in your laboratory?,,,
+,,,,,
+,,,,,
+,Banner Text, ," 
+",Type of Laboratory,
+,Banner Text, ,Total,Life Sciences Lab,Industrial Lab
+,Banner Text, ,(A),(B),(C)
+,Banner Text, ,,,
+,Filter Frequency Row,Base: Total Respondents,108,88,20
+,Frequency Row,Major Obstacle,34,27,7
+,Vertical % Row,,31%,31%,35%
+,Frequency Row,Minor Consideration,46,36,10
+,Vertical % Row,,43%,41%,50%
+,Frequency Row,Not an Issue,23,21,2
+,Vertical % Row,,21%,24%,10%
+,Sig-Testing Results,,,c,
+,Frequency Row,Not Sure / Not Enough Visibility to Assess,5,4,1
+,Vertical % Row,,5%,5%,5%
+,Sig-Testing Footnote,Comparison Groups: BC,,,
+,Sig-Testing Footnote,"Independent T-Test for Means (unequal variances), Independent Z-Test for Percentages (unpooled proportions)",,,
+,Sig-Testing Footnote,Uppercase letters indicate significance at the 95% level.,,,
+,Sig-Testing Footnote,Lowercase letters indicate significance at the 90% level.,,,
+,Footnote 1,                                                   ,,,
+,Table Name,Table Adopt1_4,,,
+,,,,,
+,Job Title 1,,,,
+,,,,,
+,,,,,
+,Table Title 1,"Adopt1_4: Organizational Alignment: Getting buy-in across lab operators, IT, and management - How significant would each of the following potential hurdles be in getting this system approved and deployed in your laboratory?",,,
+,,,,,
+,,,,,
+,Banner Text, ," 
+",Type of Laboratory,
+,Banner Text, ,Total,Life Sciences Lab,Industrial Lab
+,Banner Text, ,(A),(B),(C)
+,Banner Text, ,,,
+,Filter Frequency Row,Base: Total Respondents,108,88,20
+,Frequency Row,Major Obstacle,37,29,8
+,Vertical % Row,,34%,33%,40%
+,Frequency Row,Minor Consideration,50,41,9
+,Vertical % Row,,46%,47%,45%
+,Frequency Row,Not an Issue,16,14,2
+,Vertical % Row,,15%,16%,10%
+,Frequency Row,Not Sure / Not Enough Visibility to Assess,5,4,1
+,Vertical % Row,,5%,5%,5%
+,Sig-Testing Footnote,Comparison Groups: BC,,,
+,Sig-Testing Footnote,"Independent T-Test for Means (unequal variances), Independent Z-Test for Percentages (unpooled proportions)",,,
+,Sig-Testing Footnote,Uppercase letters indicate significance at the 95% level.,,,
+,Sig-Testing Footnote,Lowercase letters indicate significance at the 90% level.,,,
+,Footnote 1,                                                   ,,,
+,Table Name,Table Adopt1_5,,,
+,,,,,
+,Job Title 1,,,,
+,,,,,
+,,,,,
+,Table Title 1,Adopt1_5: Competing Priorities: Capital or resources tied up in other projects - How significant would each of the following potential hurdles be in getting this system approved and deployed in your laboratory?,,,
+,,,,,
+,,,,,
+,Banner Text, ," 
+",Type of Laboratory,
+,Banner Text, ,Total,Life Sciences Lab,Industrial Lab
+,Banner Text, ,(A),(B),(C)
+,Banner Text, ,,,
+,Filter Frequency Row,Base: Total Respondents,108,88,20
+,Frequency Row,Major Obstacle,55,44,11
+,Vertical % Row,,51%,50%,55%
+,Frequency Row,Minor Consideration,41,33,8
+,Vertical % Row,,38%,38%,40%
+,Frequency Row,Not an Issue,7,6,1
+,Vertical % Row,,6%,7%,5%
+,Frequency Row,Not Sure / Not Enough Visibility to Assess,5,5,0
+,Vertical % Row,,5%,6%,0%
+,Sig-Testing Results,,,C,
+,Sig-Testing Footnote,Comparison Groups: BC,,,
+,Sig-Testing Footnote,"Independent T-Test for Means (unequal variances), Independent Z-Test for Percentages (unpooled proportions)",,,
+,Sig-Testing Footnote,Uppercase letters indicate significance at the 95% level.,,,
+,Sig-Testing Footnote,Lowercase letters indicate significance at the 90% level.,,,
+,Footnote 1,                                                   ,,,
+,Table Name,Table Adopt1_6,,,
+,,,,,
+,Job Title 1,,,,
+,,,,,
+,,,,,
+,Table Title 1,Adopt1_6: Other  - How significant would each of the following potential hurdles be in getting this system approved and deployed in your laboratory?,,,
+,,,,,
+,,,,,
+,Banner Text, ," 
+",Type of Laboratory,
+,Banner Text, ,Total,Life Sciences Lab,Industrial Lab
+,Banner Text, ,(A),(B),(C)
+,Banner Text, ,,,
+,Filter Frequency Row,Base: Total Respondents,108,88,20
+,Frequency Row,Major Obstacle,4,3,1
+,Vertical % Row,,4%,3%,5%
+,Frequency Row,Minor Consideration,2,1,1
+,Vertical % Row,,2%,1%,5%
+,Frequency Row,Not an Issue,2,2,0
+,Vertical % Row,,2%,2%,0%
+,Frequency Row,Not Sure / Not Enough Visibility to Assess,4,3,1
+,Vertical % Row,,4%,3%,5%
+,Frequency Row,Not Answered,96,79,17
+,Vertical % Row,,89%,90%,85%
+,Sig-Testing Footnote,Comparison Groups: BC,,,
+,Sig-Testing Footnote,"Independent T-Test for Means (unequal variances), Independent Z-Test for Percentages (unpooled proportions)",,,
+,Sig-Testing Footnote,Uppercase letters indicate significance at the 95% level.,,,
+,Sig-Testing Footnote,Lowercase letters indicate significance at the 90% level.,,,
+,Footnote 1,                                                   ,,,
+,Table Name,Table Adopt1a,,,
+,,,,,
+,Job Title 1,,,,
+,,,,,
+,,,,,
+,Table Title 1,Adopt1a: Which of these hurdles represents the single biggest obstacle to getting this system approved and deployed in your laboratory?,,,
+,,,,,
+,,,,,
+,Banner Text, ," 
+",Type of Laboratory,
+,Banner Text, ,Total,Life Sciences Lab,Industrial Lab
+,Banner Text, ,(A),(B),(C)
+,Banner Text, ,,,
+,Filter Frequency Row,Base: Respondents who see the following hurdles as major obstacles or minor considerations for system approval and deployment in their laboratory,105,85,20
+,Frequency Row,Financial Approval: Capital budget timing & ROI justification,31,22,9
+,Vertical % Row,,30%,26%,45%
+,Frequency Row,Competing Priorities: Capital or resources tied up in other projects,30,25,5
+,Vertical % Row,,29%,29%,25%
+,Frequency Row,"Organizational Alignment: Getting buy-in across lab operators, IT, and management",20,17,3
+,Vertical % Row,,19%,20%,15%
+,Frequency Row,System Validation: Qualification workload (IQ/OQ/PQ) and quality team sign-off,13,11,2
+,Vertical % Row,,12%,13%,10%
+,Frequency Row,"IT & Data Security: Network connectivity, LIMS sync, & API/compliance checks",10,9,1
+,Vertical % Row,,10%,11%,5%
+,Frequency Row,[Adopt1_6_other],1,1,0
+,Vertical % Row,,1%,1%,0%
+,Sig-Testing Footnote,Comparison Groups: BC,,,
+,Sig-Testing Footnote,"Independent T-Test for Means (unequal variances), Independent Z-Test for Percentages (unpooled proportions)",,,
+,Sig-Testing Footnote,Uppercase letters indicate significance at the 95% level.,,,
+,Sig-Testing Footnote,Lowercase letters indicate significance at the 90% level.,,,
+,Footnote 1,                                                   ,,,
+,Table Name,Table Q23,,,
+,,,,,
+,Job Title 1,,,,
+,,,,,
+,,,,,
+,Table Title 1,"Q23 : Over the next 12 months, how actively is your organization evaluating or budgeting for a new labeling automation solution?",,,
+,,,,,
+,,,,,
+,Banner Text, ," 
+",Type of Laboratory,
+,Banner Text, ,Total,Life Sciences Lab,Industrial Lab
+,Banner Text, ,(A),(B),(C)
+,Banner Text, ,,,
+,Filter Frequency Row,Base: Total Respondents,108,88,20
+,Frequency Row,Top 2 Box [NET],35,28,7
+,Vertical % Row,,32%,32%,35%
+,Frequency Row,Already budgeted and actively evaluating solutions,7,5,2
+,Vertical % Row,,6%,6%,10%
+,Frequency Row,Actively exploring options and building a business case,28,23,5
+,Vertical % Row,,26%,26%,25%
+,Frequency Row,Considering but no budget has been allocated yet,35,27,8
+,Vertical % Row,,32%,31%,40%
+,Frequency Row,Aware of the need but not currently exploring solutions,22,19,3
+,Vertical % Row,,20%,22%,15%
+,Frequency Row,Not considering a new labeling automation solution at this time,16,14,2
+,Vertical % Row,,15%,16%,10%
+,Frequency Row,Bottom 2 Box [NET],38,33,5
+,Vertical % Row,,35%,38%,25%
+,Sig-Testing Footnote,Comparison Groups: BC,,,
+,Sig-Testing Footnote,"Independent T-Test for Means (unequal variances), Independent Z-Test for Percentages (unpooled proportions)",,,
+,Sig-Testing Footnote,Uppercase letters indicate significance at the 95% level.,,,
+,Sig-Testing Footnote,Lowercase letters indicate significance at the 90% level.,,,
+,Footnote 1,                                                   ,,,
+,Table Name,Table Q24,,,
+,,,,,
+,Job Title 1,,,,
+,,,,,
+,,,,,
+,Table Title 1,Q24: What key metrics or proof points does your leadership team require to evaluate the ROI or business case for capital equipment like a labeling automation system?,,,
+,,,,,
+,,,,,
+,Banner Text, ," 
+",Type of Laboratory,
+,Banner Text, ,Total,Life Sciences Lab,Industrial Lab
+,Banner Text, ,(A),(B),(C)
+,Banner Text, ,,,
+,Filter Frequency Row,Base: Total Respondents,108,88,20
+,Frequency Row,Hours saved per day or week,78,66,12
+,Vertical % Row,,72%,75%,60%
+,Frequency Row,Error or mislabel reduction percentage,72,57,15
+,Vertical % Row,,67%,65%,75%
+,Frequency Row,Sample throughput increase,67,53,14
+,Vertical % Row,,62%,60%,70%
+,Frequency Row,Payback period or time to return on investment,58,45,13
+,Vertical % Row,,54%,51%,65%
+,Frequency Row,Total cost of ownership reduction,55,45,10
+,Vertical % Row,,51%,51%,50%
+,Frequency Row,Compliance or audit improvement,50,37,13
+,Vertical % Row,,46%,42%,65%
+,Sig-Testing Results,,,,b
+,Frequency Row,Cost per label reduction,48,40,8
+,Vertical % Row,,44%,45%,40%
+,Frequency Row,Other,5,3,2
+,Vertical % Row,,5%,3%,10%
+,Frequency Row,We do not formally evaluate ROI for capital equipment like this,4,4,0
+,Vertical % Row,,4%,5%,0%
+,Sig-Testing Results,,,C,
+,Frequency Row,Not sure / Don’t have enough visibility to assess,0,0,0
+,Vertical % Row,,0%,0%,0%
+,Sig-Testing Footnote,Comparison Groups: BC,,,
+,Sig-Testing Footnote,"Independent T-Test for Means (unequal variances), Independent Z-Test for Percentages (unpooled proportions)",,,
+,Sig-Testing Footnote,Uppercase letters indicate significance at the 95% level.,,,
+,Sig-Testing Footnote,Lowercase letters indicate significance at the 90% level.,,,
+,Footnote 1,                                                   ,,,
+,Table Name,Table Q25Coded,,,
+,,,,,
+,Job Title 1,,,,
+,,,,,
+,,,,,
+,Table Title 1,"Q25Coded: Please share any additional insights about your laboratory's unique constraints, container types, or sample tracking requirements that you believe would be valuable to this research.",,,
+,,,,,
+,,,,,
+,Banner Text, ," 
+",Type of Laboratory,
+,Banner Text, ,Total,Life Sciences Lab,Industrial Lab
+,Banner Text, ,(A),(B),(C)
+,Banner Text, ,,,
+,Filter Frequency Row,Base: Total Answering,108,88,20
+,Frequency Row,Diverse container types and sizes,22,20,2
+,Vertical % Row,,20%,23%,10%
+,Frequency Row,Automation and reduction of manual work,15,13,2
+,Vertical % Row,,14%,15%,10%
+,Frequency Row,Sample traceability and tracking,13,10,3
+,Vertical % Row,,12%,11%,15%
+,Frequency Row,"Cost, funding and ROI",13,11,2
+,Vertical % Row,,12%,13%,10%
+,Frequency Row,Workflow-specific requirements and compatibility,13,8,5
+,Vertical % Row,,12%,9%,25%
+,Frequency Row,Barcode readability and sample identification accuracy,11,10,1
+,Vertical % Row,,10%,11%,5%
+,Frequency Row,LIMS/database/software integration,10,9,1
+,Vertical % Row,,9%,10%,5%
+,Frequency Row,Flexibility and easy container changeover,9,9,0
+,Vertical % Row,,8%,10%,0%
+,Sig-Testing Results,,,C,
+,Frequency Row,Label durability and environmental resistance,8,6,2
+,Vertical % Row,,7%,7%,10%
+,Frequency Row,"Maintenance, support and ease of use",8,7,1
+,Vertical % Row,,7%,8%,5%
+,Frequency Row,Specialized/nonstandard containers and applications,6,4,2
+,Vertical % Row,,6%,5%,10%
+,Frequency Row,"Speed, throughput and high sample volumes",6,6,0
+,Vertical % Row,,6%,7%,0%
+,Sig-Testing Results,,,C,
+,Frequency Row,Laboratory space and physical constraints,5,3,2
+,Vertical % Row,,5%,3%,10%
+,Frequency Row,"Regulatory, compliance and safety requirements",4,3,1
+,Vertical % Row,,4%,3%,5%
+,Frequency Row,Other,4,3,1
+,Vertical % Row,,4%,3%,5%
+,Frequency Row,None/nothing/NA,34,30,4
+,Vertical % Row,,31%,34%,20%
+,Sig-Testing Footnote,Comparison Groups: BC,,,
+,Sig-Testing Footnote,"Independent T-Test for Means (unequal variances), Independent Z-Test for Percentages (unpooled proportions)",,,
+,Sig-Testing Footnote,Uppercase letters indicate significance at the 95% level.,,,
+,Sig-Testing Footnote,Lowercase letters indicate significance at the 90% level.,,,
+,Footnote 1,                              ,,,

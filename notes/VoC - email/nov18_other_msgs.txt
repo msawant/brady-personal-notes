@@ -1,0 +1,788 @@
+=== [1] ID: 1a4fdee08033f137 | Thread: 1a1827d022f10651 ===
+Date: Mon, 19 Apr 2027 09:55:00 -0500
+From: Manas Sawant <manas_sawant@bradycorp.com>
+To: Emily Ralph <emily_ralph@bradycorp.com>, Dustin Stumpf <dustin_stumpf@bradycorp.com>, Alexis Poellinger <alexis_poellinger@bradycorp.com>, Amanda Daley <amanda_daley@bradycorp.com>, Amandeep Sangha <amandeep_sangha@bradycorp.com>, Andrew Roberts <andrew_roberts@bradycorp.com>, Antonio Mares <antonio_mares@bradycorp.com>, Austin Klingner <austin_klingner@bradycorp.com>, Ben Caccese <benjamin_caccese@bradycorp.com>, Ben Starke <benjamin_starke@bradycorp.com>, Brian Flood <brian_flood@bradycorp.com>, Brian Gmach <brian_gmach@bradycorp.com>, Brian Jaszewski <brian_jaszewski@bradycorp.com>, Brien Christopherson <brien_christopherson@bradycorp.com>, Brittiany Vossekuil <brittiany_vossekuil@bradycorp.com>, Christopher Gauthier <christopher_gauthier@bradycorp.com>, "Inna O'Meara" <inna_kopanyova@bradycorp.com>, james_uren@bradycorp.com, Joseph Ysasi <joseph_ysasi@bradycorp.com>, JT Strough <jt_strough@bradycorp.com>, Kaene Connington <kaene_connington@bradycorp.com>, Krista Turnage <krista_turnage@bradycorp.com>, Matt Luger <matt_luger@bradycorp.com>, Matthew Goode <matthew_goode@bradycorp.com>, Matthew Liewen <matthew_liewen@bradycorp.com>, Nicole Nelson <nicole_nelson@bradycorp.com>, Paul Schneeberger <paul_schneeberger@bradycorp.com>, Raymond Fortuna <raymond_fortuna@bradycorp.com>, Robert Iverson <robert_iverson@bradycorp.com>, Scott Gehring <scott_gehring@bradycorp.com>, Stephanie Hernandez <stephanie_newsted@bradycorp.com>, Stephen Sundstrom <stephen_sundstrom@bradycorp.com>, Tyler Whitten <tyler_whitten@bradycorp.com>, Stuart MacKay <stuart_mackay@bradycorp.com>, Andrew Shruhan <andrew_shruhan@bradycorp.com>, Brian Schumacher <brian_schumacher@bradycorp.com>
+Subject: VoC Repository Updates
+Snippet: Hi Team, As we near the end of the quarter, it&#39;s a great opportunity to consolidate what we&#39;ve learned. Please review your notes across customer meetings, sales calls, market and other research
+Body:
+
+ Hi Team,
+
+As we near the end of the quarter, it’s a great opportunity to consolidate
+what we’ve learned. Please review your notes across customer meetings,
+sales calls, market and other research, and upload your findings to our VoC
+repository here:
+https://drive.google.com/drive/folders/1XTMQ-se5s1Ul4ZJjoMLD1H1xskwshfz7
+
+Thanks for helping capture these insights, and feel free to reach out if
+you run into any questions!
+
+A quick tip: Tools like NotebookLM and Gemini Gems are great for setting up
+customized research assistants to help synthesize information.
+
+   -
+
+   Check out NotebookLM: https://notebook.google.com/
+
+Feel free to pass this along to anyone interested, and don't hesitate to
+reach out if you have questions!
+
+Manas
+
+================================================================================
+
+=== [2] ID: 1a32982448575a06 | Thread: 1a182793a1322952 ===
+Date: Mon, 18 Jan 2027 09:55:00 -0600
+From: Manas Sawant <manas_sawant@bradycorp.com>
+To: Emily Ralph <emily_ralph@bradycorp.com>, Dustin Stumpf <dustin_stumpf@bradycorp.com>, Alexis Poellinger <alexis_poellinger@bradycorp.com>, Amanda Daley <amanda_daley@bradycorp.com>, Amandeep Sangha <amandeep_sangha@bradycorp.com>, Andrew Roberts <andrew_roberts@bradycorp.com>, Antonio Mares <antonio_mares@bradycorp.com>, Austin Klingner <austin_klingner@bradycorp.com>, Ben Caccese <benjamin_caccese@bradycorp.com>, Ben Starke <benjamin_starke@bradycorp.com>, Brian Flood <brian_flood@bradycorp.com>, Brian Gmach <brian_gmach@bradycorp.com>, Brian Jaszewski <brian_jaszewski@bradycorp.com>, Brien Christopherson <brien_christopherson@bradycorp.com>, Brittiany Vossekuil <brittiany_vossekuil@bradycorp.com>, Christopher Gauthier <christopher_gauthier@bradycorp.com>, "Inna O'Meara" <inna_kopanyova@bradycorp.com>, james_uren@bradycorp.com, Joseph Ysasi <joseph_ysasi@bradycorp.com>, JT Strough <jt_strough@bradycorp.com>, Kaene Connington <kaene_connington@bradycorp.com>, Krista Turnage <krista_turnage@bradycorp.com>, Matt Luger <matt_luger@bradycorp.com>, Matthew Goode <matthew_goode@bradycorp.com>, Matthew Liewen <matthew_liewen@bradycorp.com>, Nicole Nelson <nicole_nelson@bradycorp.com>, Paul Schneeberger <paul_schneeberger@bradycorp.com>, Raymond Fortuna <raymond_fortuna@bradycorp.com>, Robert Iverson <robert_iverson@bradycorp.com>, Scott Gehring <scott_gehring@bradycorp.com>, Stephanie Hernandez <stephanie_newsted@bradycorp.com>, Stephen Sundstrom <stephen_sundstrom@bradycorp.com>, Tyler Whitten <tyler_whitten@bradycorp.com>, Stuart MacKay <stuart_mackay@bradycorp.com>, Andrew Shruhan <andrew_shruhan@bradycorp.com>, Brian Schumacher <brian_schumacher@bradycorp.com>
+Subject: VoC Repository Update
+Snippet: Hi Team, As we near the end of the quarter, it&#39;s a great opportunity to consolidate what we&#39;ve learned. Please review your notes across customer meetings, sales calls, market and other research
+Body:
+
+ Hi Team,
+
+As we near the end of the quarter, it’s a great opportunity to consolidate
+what we’ve learned. Please review your notes across customer meetings,
+sales calls, market and other research, and upload your findings to our VoC
+repository here:
+https://drive.google.com/drive/folders/1XTMQ-se5s1Ul4ZJjoMLD1H1xskwshfz7
+
+Thanks for helping capture these insights, and feel free to reach out if
+you run into any questions!
+
+A quick tip: Tools like NotebookLM and Gemini Gems are great for setting up
+customized research assistants to help synthesize information.
+
+   -
+
+   Check out NotebookLM: https://notebook.google.com/
+
+Feel free to pass this along to anyone interested, and don't hesitate to
+reach out if you have questions!
+
+Manas
+
+================================================================================
+
+=== [8] ID: 1a1eec56895b3b65 | Thread: 1a1eec56895b3b65 ===
+Date: Wed, 18 Nov 2026 13:07:56 +0000
+From: Email Quarantine Report <no-reply@checkpoint.com>
+To: manas_sawant@bradycorp.com
+Subject: Quarantined and Spam
+Snippet: You have 18 new quarantined emails over the last 24 hours, which are listed below. For some of the quarantined emails, you can request the Security Administrator to release the email to the inbox or
+Body:
+
+
+ 
+ 
+     
+        @media screen and (max-width: 600px) {
+            .logo td {
+                display: flex;
+                justify-content: center;
+                box-sizing: border-box;
+                padding-right: 30px;
+            }
+
+            tr.header-row {
+                display: none !important;
+            }
+
+            tr.content-row {
+                padding-top: 12px;
+                padding-bottom: 12px;
+                flex-wrap: wrap;
+            }
+
+            tr.content-row > td.data-column {
+                width: 100% !important;
+                flex-direction: row !important;
+                justify-content: flex-start !important;
+                padding: 12px !important;
+                align-items: flex-start !important;
+            }
+
+            tr.content-row > td.data-column > span.data-column-title {
+                display: inline-block !important;
+
+                font-weight: bold;
+                width: 100px;
+                flex: 0 0 auto;
+            }
+        }
+        .logo table,
+        .logo td {
+            width: 100%;
+            background-color: #09285e !important;
+        }
+        .data table {
+            border-radius: 8px;
+            color: black;
+            background-color: #ffffff;
+            margin-left: 30px;
+            margin-right: 30px;
+            width: 90%;
+        }
+        .data table,
+        .data th,
+        .data td {
+            table-layout: fixed;
+            background-color: #ffffff;
+      
+================================================================================
+
+=== [9] ID: 1a1ee635ea4a750e | Thread: 1a1ee635ea4a750e ===
+Date: Wed, 18 Nov 2026 06:20:50 -0500
+From: brad_becker@bradycorp.com
+To: jeffrey_kostrzewa@bradycorp.com, jesse_kuczynski@bradycorp.com, jesse_rost@bradycorp.com, jim_bray@bradycorp.com, jim_ciesinski@bradycorp.com, john_hendricks@bradycorp.com, john_rohde@bradycorp.com, jonathan_mantes@bradycorp.com, joseph_hessel@bradycorp.com, josh_harju@bradycorp.com, joshua_erdmann@bradycorp.com, joshua_mcgaughey@bradycorp.com, kamith_mirissage@bradycorp.com, kayla_yakimisky@bradycorp.com, kehily_maldonado@bradycorp.com, keito_shimoyama@bradycorp.com, kelly_malzewski@bradycorp.com, kenneth_clungeon@bradycorp.com, kirsten_emmons@bradycorp.com, krista_turnage@bradycorp.com, lawrence_kimmel@bradycorp.com, lily_schellenbach@bradycorp.com, locky_keovoravong@bradycorp.com, lori_pritzl@bradycorp.com, mackenzie_carpenter@bradycorp.com, manas_sawant@bradycorp.com, matt_luger@bradycorp.com, matt_vandenbush@bradycorp.com, matt_walloch@bradycorp.com, matthew_goode@bradycorp.com
+Subject: The Software/Materials Team Cookout! - Thu Nov 19, 11:30 - 12:15
+Snippet: If you would like to join us please fill out the form. The Software/Materials Team Cookout! - Thu Nov 19, 11:30 - 12:15 Fill out form Create your own Google Form
+Body:
+
+[image: Google Forms]
+If you would like to join us please fill out the form.
+The Software/Materials Team Cookout! - Thu Nov 19, 11:30 - 12:15
+<https://docs.google.com/forms/d/e/1FAIpQLSdEm1OrKUVe4FTWrKbTgLmTh9B3RPty4Ao1im6Yh7cOxGqpVQ/viewform?vc=0&c=0&w=1&usp=mail_form_link>
+Fill out form
+<https://docs.google.com/forms/d/e/1FAIpQLSdEm1OrKUVe4FTWrKbTgLmTh9B3RPty4Ao1im6Yh7cOxGqpVQ/viewform?vc=0&c=0&w=1&usp=mail_form_link>
+Create your own Google Form
+<https://docs.google.com/forms?usp=mail_form_link>
+
+================================================================================
+
+=== [12] ID: 1a1eddf7f8bd07da | Thread: 1a1eddf7f8bd07da ===
+Date: Wed, 18 Nov 2026 08:56:36 +0000
+From: Microsoft <microsoft-noreply@microsoft.com>
+To: manas_sawant@bradycorp.com
+Subject: [Fabric Activator] System Notification
+Snippet: Fabric Activator was unable to activate your rule Fabric Fabric Activator was unable to activate your rule Activator encountered a problem and was unable to activate your rule. For more information
+Body:
+
+
+Microsoft
+
+Fabric Activator was unable to activate your rule
+=================================================
+
+Activator encountered a problem and was unable to activate your rule. For more information visit https://protect.checkpoint.com/v2/r01/___https://aka.ms/ActivatorErrors___.YzJ1OmJyYWR5Y29ycDpjOmc6NzY0ZmRkNmViZjI4ZTc5ZGY2ZjZiNGNlMGU1YmUzZWU6NzpkZGRjOmQ2Y2UzNmEwNzc2OThiYjZkOGY4MDRmNjJjMzRiOGM3NTRkZGVkNzc1YjAyY2UwNWU4ZDBhYTY3MGVhNjMzOTE6cDpUOkY and look for the notification type listed below.
+
+Manage rule >>
+https://protect.checkpoint.com/v2/r01/___https://app.fabric.microsoft.com/groups/4435b988-85d2-486d-8c09-807e5051ddc4/reflexes/e12811ec-bd1e-4239-934f-c904e43e5151/design/property/0cad2554-d1b6-40e8-a333-8d31fb2907ab?redirectedFrom=Email&redirectType=ManageRuleButton___.YzJ1OmJyYWR5Y29ycDpjOmc6NzY0ZmRkNmViZjI4ZTc5ZGY2ZjZiNGNlMGU1YmUzZWU6NzphNTcwOjQyOWI4NjcyZjgwMDllNjllZWRkMzE3YmUxZWE5MDM0Zjg4YzE2ZTBmMWRmNmZmMmZiOGQ0ODMwMTAyZjdkYjk6cDpUOkY
+
+Activation Time: Nov 18, 2026 8:00:00 UTC
+
+NotificationType: Actions.TeamsAppBlockedInTenant
+
+UID: 397f3bb1
+
+If you have any questions or feedback on Activator, please share it on https://protect.checkpoint.com/v2/r01/___https://aka.ms/ActivatorCommunity___.YzJ1OmJyYWR5Y29ycDpjOmc6NzY0ZmRkNmViZjI4ZTc5ZGY2ZjZiNGNlMGU1YmUzZWU6NzpiMjJiOmNjYjE1ZTc2YjExZjQzNDQzMGE3MTU0NWZkYWQ2NmQxYjFhNjg2OWRiMmJiYmQwMTdkOWI5ODc1ZTRkNzRlNGQ6cDpUOkY.
+
+--------------------------------------------------
+
+Facebook: https://protect.ch
+================================================================================
+
+=== [13] ID: 1a1ed64c9e682726 | Thread: 1a1ed64c9e682726 ===
+Date: Tue, 17 Nov 2026 22:42:34 -0800
+From: noreply-apps-scripts-notifications@google.com
+To: manas_sawant@bradycorp.com
+Subject: Summary of failures for Google Apps Script: GPM Scenarios
+Snippet: Your script, GPM Scenarios, has recently failed to finish successfully. A summary of the failure(s) is shown below. To configure the triggers for this script, or change your setting for receiving
+Body:
+
+Your script, GPM Scenarios, has recently failed to finish successfully. A  
+summary of the failure(s) is shown below. To configure the triggers for  
+this script, or change your setting for receiving future failure  
+notifications, click here.
+Summary:
+
+
+Error Message Count
+
+We're sorry, a server error occurred. Please wait a bit and try again. 3
+
+
+Start Function Error Message Trigger End
+
+11/17/26 12:42:33 AM CST doGet We're sorry, a server error occurred. Please  
+wait a bit and try again. time-based 11/17/26 12:42:34 AM CST
+
+11/17/26 12:42:33 PM CST doGet We're sorry, a server error occurred. Please  
+wait a bit and try again. time-based 11/17/26 12:42:34 PM CST
+
+11/18/26 12:42:33 AM CST doGet We're sorry, a server error occurred. Please  
+wait a bit and try again. time-based 11/18/26 12:42:33 AM CST
+
+
+Sincerely,
+Google Apps Script
+
+Need help? Visit the Google Apps Script documentation. Please do not reply  
+to this message. (c) 2026 Google
+
+================================================================================
+
+=== [22] ID: 1a1eb5809e6eaf41 | Thread: 1a1eb5809e6eaf41 ===
+Date: Tue, 17 Nov 2026 21:09:27 +0000
+From: Gemini <gemini-notes@google.com>
+To: manas_sawant@bradycorp.com
+Subject: Notes: “Wire Label UI and Cleanup” Nov 17, 2026
+Snippet: Notes from “Wire Label UI and Cleanup” These notes have been sent to invited guests in your organization and can be edited for accuracy. Open meeting notes The content was auto-generated on November 17
+Body:
+
+Notes from “Wire Label UI and Cleanup”
+
+These notes have been sent to invited guests in your organization and can  
+be edited for accuracy.
+
+
+Open meeting notes
+
+
+The content was auto-generated on November 17, 2026, 3:07 PM CST and may  
+contain errors.
+
+
+Quick Notes
+
+
+Embedding and VLM integration for product recommendations
+
+Manas suggested combining image and product descriptions into string  
+embeddings to improve close matching.
+Kamith ranked product recommendation frequency using reports from the past  
+1.5 years due to missing sales data.
+Manas recommended implementing a favorites option to handle product  
+prioritization and sales data gaps.
+
+
+Rules engine and OSHA regulation compliance
+
+Kamith tied recommendation logic to 158 OSHA regulations, focusing  
+specifically on 5 to 7 regulations.
+A local ViT model detects objects offline and falls back on a hardcoded  
+rules engine.
+The rules engine uses geographic location, proximity, and object presence  
+to determine regulation compliance.
+
+
+Label extraction and user interface refinement
+
+Manas proposed using an LLM to generate regular expressions for label  
+extraction to improve accuracy.
+Kamith demonstrated the OpenCV pipeline and highlighted challenges in  
+determining user intent for label selection.
+Manas explained that wire labels and terminal block labels must be grouped  
+into distinct categories for selection.
+
+
+Suggested next steps
+
+
+
+[Kamith Mirissage] Send t
+================================================================================
+
+=== [23] ID: 1a1eb4d3576ce97b | Thread: 1a1eb4d3576ce97b ===
+Date: Tue, 17 Nov 2026 12:57:47 -0800
+From: Lisa Zinzow <lisa_zinzow@bradycorp.com>
+To: manas_sawant@bradycorp.com
+Subject: Mostly out Re: BWS release notes review
+Snippet: I&#39;ll be mostly out of the office, checking in once a day. If you have something that needs faster attention, you can reach me at 414-788-3004 Thank you, Lisa
+Body:
+I'll be mostly out of the office, checking in once a day. If you have
+something that needs faster attention, you can reach me at
+414-788-3004
+
+Thank you,
+Lisa
+
+================================================================================
+
+=== [24] ID: 1a1eb4cfacd1a921 | Thread: 1a1eb32661e6ecf5 ===
+Date: Tue, 17 Nov 2026 14:56:55 -0600
+From: Jessica Arenz <jessica_arenz@bradycorp.com>
+To: Emily Ralph <emily_ralph@bradycorp.com>, Manas Sawant <manas_sawant@bradycorp.com>
+Subject: Re: Canceled event: Hal-Free Wrap Results @ Tue Nov 17, 2026 2pm - 2:30pm (CST) (Jessica Arenz)
+Snippet: Hi @Manas Sawant and @Emily Ralph I spoke with Tom a few moments ago and am hoping you can help us out. We aren&#39;t sure how much raw material to purchase. Forcasting provided by China is by
+Body:
+
+Hi @Manas Sawant <manas_sawant@bradycorp.com> and @Emily Ralph
+<emily_ralph@bradycorp.com>
+I spoke with Tom a few moments ago and am hoping you can help us out.
+
+We aren't sure how much raw material to purchase. Forcasting provided by
+China is by cartridge, and with this project we do not yet know how many
+labels are per cartridge or which cartridges we are making. This makes
+estimating the required raw material difficult..
+
+Also, GHO is unable to place a tentative order because they risk having
+material expire, adversely affecting their budget. We could order against
+the R&D project I/O ( with Jeff's approval), and hope we can sell it to
+manufacturing.
+
+In short, we have 2 issues:
+1. We need help understanding the forecast China provided so we can place
+the raw material order.
+2. We need a stronger commitment from China to give GHO the assurances they
+need to place the raw material order.
+
+Your help is greatly appreciated! Should you have any questions, I can
+schedule time to speak with Tom and I.
+
+*Jessica Arenz, PMP®  (She/Her/Hers)*
+R&D Project Manager
+WID Materials & Process Engineering Coated Products
+*Brady Corporation*
+Office: 414-380-1812
+Mobile:  414-810-7408
+
+
+On Tue, Nov 17, 2026 at 2:45 PM Tom Rex <tom_rex@bradycorp.com> wrote:
+
+> Hi Jessica,
+>
+> We won't know how much of the raw material to request until we know the
+> following:
+>
+>    - Number of labels per roll for WRAP-4 & 5 parts
+>    - Forecast, or at least the initia
+================================================================================
+
+=== [25] ID: 1a1eb4cfab13af9a | Thread: 1a1eb2ce54424777 ===
+Date: Tue, 17 Nov 2026 14:57:32 -0600
+From: Manas Sawant <manas_sawant@bradycorp.com>
+To: Lisa Zinzow <lisa_zinzow@bradycorp.com>
+Subject: Re: BWS release notes review
+Snippet: Hi Lisa, Yes it would be great if you can add me. Manas On Tue, Nov 17, 2026 at 2:22 PM Lisa Zinzow &lt;lisa_zinzow@bradycorp.com&gt; wrote: Hi Manas, do you want to review the release notes for
+Body:
+
+Hi Lisa,
+
+Yes it would be great if you can add me.
+
+Manas
+
+On Tue, Nov 17, 2026 at 2:22 PM Lisa Zinzow <lisa_zinzow@bradycorp.com>
+wrote:
+
+> Hi Manas, do you want to review the release notes for December?
+>
+> I've just kicked that off in Code Collaborator (Coco), but it doesn't look
+> like you are in there. If you want to review I'll put in a request to add
+> you to Coco.
+>
+> Thanks!
+> Lisa
+>
+
+================================================================================
+
+=== [26] ID: 1a1eb4250ce1d3f9 | Thread: 1a1eb32661e6ecf5 ===
+Date: Tue, 17 Nov 2026 14:45:17 -0600
+From: Tom Rex <tom_rex@bradycorp.com>
+To: Jessica Arenz <jessica_arenz@bradycorp.com>
+Subject: Re: Canceled event: Hal-Free Wrap Results @ Tue Nov 17, 2026 2pm - 2:30pm (CST) (Jessica Arenz)
+Snippet: Hi Jessica, We won&#39;t know how much of the raw material to request until we know the following: Number of labels per roll for WRAP-4 &amp; 5 parts Forecast, or at least the initial order amount for
+Body:
+
+Hi Jessica,
+
+We won't know how much of the raw material to request until we know the
+following:
+
+   - Number of labels per roll for WRAP-4 & 5 parts
+   - Forecast, or at least the initial order amount for the WRAP-4 & 5 parts
+
+
+On Tue, Nov 17, 2026 at 2:28 PM Jessica Arenz <jessica_arenz@bradycorp.com>
+wrote:
+
+> Hi Emily,
+> While you were out, we managed to schedule Manas for a viewing. @Manas
+> Sawant <manas_sawant@bradycorp.com> - Kindly reply all with your approval
+> as discussed.
+>
+> @Colby Barker <colby_barker@bradycorp.com> -
+> 1. Please send photos of the dowels and cables along with a video of the
+> jamming to Emily and Manas.
+> 2. Please reach out to Rendy for an address to send the cables and dowels
+> from our lean lab work.
+>
+> @Tom Rex <tom_rex@bradycorp.com> Regarding the limited material we
+> currently have (and Product Management request to have raw material here),
+> how many more rolls should we request? (Please give us double the amount
+> you need as requested by Manas)?
+>
+> @Manas Sawant <manas_sawant@bradycorp.com> / @Emily Ralph
+> <emily_ralph@bradycorp.com> - If I missed anything or if you need
+> anything else please let me know.
+>
+> Thanks!
+>
+> *Jessica Arenz, PMP®  (She/Her/Hers)*
+> R&D Project Manager
+> WID Materials & Process Engineering Coated Products
+> *Brady Corporation*
+> Office: 414-380-1812 <(414)%20380-1812>
+> Mobile:  414-810-7408 <(414)%20810-7408>
+>
+>
+> ---------- Forwarded message ---------
+> Fro
+================================================================================
+
+=== [27] ID: 1a1eb32661e6ecf5 | Thread: 1a1eb32661e6ecf5 ===
+Date: Tue, 17 Nov 2026 14:27:51 -0600
+From: Jessica Arenz <jessica_arenz@bradycorp.com>
+To: Emily Ralph <emily_ralph@bradycorp.com>, Manas Sawant <manas_sawant@bradycorp.com>
+Subject: Fwd: Canceled event: Hal-Free Wrap Results @ Tue Nov 17, 2026 2pm - 2:30pm (CST) (Jessica Arenz)
+Snippet: Hi Emily, While you were out, we managed to schedule Manas for a viewing. @Manas Sawant - Kindly reply all with your approval as discussed. @Colby Barker - 1. Please send photos of the dowels and
+Body:
+
+
+Hi Emily,
+While you were out, we managed to schedule Manas for a viewing. @Manas
+Sawant <manas_sawant@bradycorp.com> - Kindly reply all with your approval
+as discussed.
+
+@Colby Barker <colby_barker@bradycorp.com> -
+1. Please send photos of the dowels and cables along with a video of the
+jamming to Emily and Manas.
+2. Please reach out to Rendy for an address to send the cables and dowels
+from our lean lab work.
+
+@Tom Rex <tom_rex@bradycorp.com> Regarding the limited material we
+currently have (and Product Management request to have raw material here),
+how many more rolls should we request? (Please give us double the amount
+you need as requested by Manas)?
+
+@Manas Sawant <manas_sawant@bradycorp.com> / @Emily Ralph
+<emily_ralph@bradycorp.com> - If I missed anything or if you need anything
+else please let me know.
+
+Thanks!
+
+*Jessica Arenz, PMP®  (She/Her/Hers)*
+R&D Project Manager
+WID Materials & Process Engineering Coated Products
+*Brady Corporation*
+Office: 414-380-1812 <(414)%20380-1812>
+Mobile:  414-810-7408 <(414)%20810-7408>
+
+
+---------- Forwarded message ---------
+From: Colby Barker <colby_barker@bradycorp.com>
+Date: Tue, Nov 17, 2026 at 2:04 PM
+Subject: Canceled event: Hal-Free Wrap Results @ Tue Nov 17, 2026 2pm -
+2:30pm (CST) (Jessica Arenz)
+To: Jessica Arenz <jessica_arenz@bradycorp.com>
+
+
+Hal-Free Wrap Results
+
+
+This event has been canceled and removed from your calendar.
+
+Join with Google Meet <https://meet.google.com/qcg-
+================================================================================
+
+=== [28] ID: 1a1eb2ce54424777 | Thread: 1a1eb2ce54424777 ===
+Date: Tue, 17 Nov 2026 14:22:17 -0600
+From: Lisa Zinzow <lisa_zinzow@bradycorp.com>
+To: Manas Sawant <manas_sawant@bradycorp.com>
+Subject: BWS release notes review
+Snippet: Hi Manas, do you want to review the release notes for December? I&#39;ve just kicked that off in Code Collaborator (Coco), but it doesn&#39;t look like you are in there. If you want to review I&#39;ll
+Body:
+
+Hi Manas, do you want to review the release notes for December?
+
+I've just kicked that off in Code Collaborator (Coco), but it doesn't look
+like you are in there. If you want to review I'll put in a request to add
+you to Coco.
+
+Thanks!
+Lisa
+
+================================================================================
+
+=== [34] ID: 1a1eab5be342fc4e | Thread: 1a1eab5be342fc4e ===
+Date: Tue, 17 Nov 2026 13:12:21 -0500
+From: Brady <brady@e.bradycorp.com>
+To: manas_sawant@bradycorp.com
+Subject: Last chance to register! See the all-new i3311 and i5311 printers
+Snippet: Don&#39;t miss out! BradyID Logo Labels Printers Scanners Software i3311 and i5311 Product Launch November 18, 2026 10-11am CST Upcoming Webinar Be the First to See the i3311 and i5311 Printers Join us
+Body:
+
+
+
+<http://forms.bradyid.com/newsubscriptioncenter?camp=Email-BradyUS-Campaign-11172026-i3311_i5311-Webinar-Reminder-Nov&utm_content=BradyUS-Campaign-11172026-i3311_i5311-Webinar-Reminder-Nov&utm_medium=email&utm_source=Eloqua&utm_campaign=bradyus-campaign-11182026-I3311_I5311-Webinar&sfdc=&bcemail=a1de77f742b129e935522fe071ca92ae30d341be2c25397d5f717d5245dd0040&elq_id=10803349&email_id=16416&elqTrackId=1d6f035c53fb4b2386fe6a4ca41293b4&elq=d92d0b7c34d34502b0be8c396bc28202&elqaid=16416&elqat=1&elqCampaignId=11263&elqak=8AF67B1378029224887ACBCE54C8E1EAA4F4636DFD532A749ED06A7E89FA52371753>
+
+"BradyID Logo" <https://www.bradyid.com/?camp=Email-BradyUS-Campaign-11172026-i3311_i5311-Webinar-Reminder-Nov&utm_content=BradyUS-Campaign-11172026-i3311_i5311-Webinar-Reminder-Nov&utm_medium=email&utm_source=Eloqua&utm_campaign=bradyus-campaign-11182026-I3311_I5311-Webinar&sfdc=&bcemail=a1de77f742b129e935522fe071ca92ae30d341be2c25397d5f717d5245dd0040&elq_id=10803349&email_id=16416&elqTrackId=6768E4DCD8AD4C289EE685234E3296C6&elq=d92d0b7c34d34502b0be8c396bc28202&elqaid=16416&elqat=1&elqCampaignId=11263&elqak=8AF64F7F65D281248BCF8309D2A79D281405636DFD532A749ED06A7E89FA52371753>
+
+Labels <https://www.bradyid.com/labels?camp=Email-BradyUS-Campaign-11172026-i3311_i5311-Webinar-Reminder-Nov&utm_content=BradyUS-Campaign-11172026-i3311_i5311-Webinar-Reminder-Nov&utm_medium=email&utm_source=Eloqua&utm_campaign=bradyus-campaign-11182026-I3311_I5311-Webinar&sfdc=&bcemail=a1de77f742b129e935522fe071
+================================================================================
+
+=== [35] ID: 1a1eaab2d796237b | Thread: 1a1eaab2d796237b ===
+Date: Tue, 17 Nov 2026 13:00:47 -0500
+From: Brady <brady@e.bradycorp.com>
+To: manas_sawant@bradycorp.com
+Subject: Have you seen the top 10 OSHA Violations for 2026?
+Snippet: See which violation jumped three spots. BradyID Logo Labels Printers Scanners Software Just Released OSHA&#39;s Most Common Violations Spot Where You&#39;re at Risk Before OSHA Does Released in
+Body:
+
+
+
+<http://forms.bradyid.com/newsubscriptioncenter?camp=Email-BradyUS-Campaign-11172026-VWS-OSHATop10&utm_content=BradyUS-Campaign-11172026-VWS-OSHATop10&utm_medium=email&utm_source=Eloqua&utm_campaign=BradyUS-Campaign-11172026-VWS-OSHATop10&sfdc=&bcemail=a1de77f742b129e935522fe071ca92ae30d341be2c25397d5f717d5245dd0040&elq_id=10803349&email_id=16605&elqTrackId=1d6f035c53fb4b2386fe6a4ca41293b4&elq=88955f4439224ce2813e9e24c90d4a06&elqaid=16605&elqat=1&elqCampaignId=11422&elqak=8AF6373C94D4171F18E174DA96C7F430933841A9C4893A4AE71C2D117044F0E39154>
+
+"BradyID Logo" <https://www.bradyid.com/?camp=Email-BradyUS-Campaign-11172026-VWS-OSHATop10&utm_content=BradyUS-Campaign-11172026-VWS-OSHATop10&utm_medium=email&utm_source=Eloqua&utm_campaign=BradyUS-Campaign-11172026-VWS-OSHATop10&sfdc=&bcemail=a1de77f742b129e935522fe071ca92ae30d341be2c25397d5f717d5245dd0040&elq_id=10803349&email_id=16605&elqTrackId=6768E4DCD8AD4C289EE685234E3296C6&elq=88955f4439224ce2813e9e24c90d4a06&elqaid=16605&elqat=1&elqCampaignId=11422&elqak=8AF6E2BD1E218DA167F2BB4638124B2D1F7941A9C4893A4AE71C2D117044F0E39154>
+
+Labels <https://www.bradyid.com/labels?camp=Email-BradyUS-Campaign-11172026-VWS-OSHATop10&utm_content=BradyUS-Campaign-11172026-VWS-OSHATop10&utm_medium=email&utm_source=Eloqua&utm_campaign=BradyUS-Campaign-11172026-VWS-OSHATop10&sfdc=&bcemail=a1de77f742b129e935522fe071ca92ae30d341be2c25397d5f717d5245dd0040&elq_id=10803349&email_id=16605&elqTrackId=D343EB00F9D84CC3960E6B3429F13B3F&elq=88955f4439224c
+================================================================================
+
+=== [38] ID: 1a1ea857b98499dc | Thread: 1a1ea857b98499dc ===
+Date: Tue, 17 Nov 2026 11:18:32 -0600
+From: Help Desk <help_desk@bradycorp.com>
+To: Help Desk <help_desk@bradycorp.com>
+Subject: REVISED START TIME - IT Advisory: Upcoming System Change – SAP TRN Maintenance
+Snippet: Attention: SAP TRN users System: SAP Change Type: ShipERP upgrade Change Status: 🔄 Planned Change Date/Time: November 18, 2026, 10:00 AM CST Expected Downtime: 6 Hours Change Overview: The previous
+Body:
+
+
+*Attention: *SAP TRN users
+
+*System:* SAP
+[image: saplogo.png]
+
+*Change Type:* ShipERP upgrade
+*Change Status:* 🔄 *Planned*
+*Change Date/Time:* November 18, 2026, *10:00 AM CST*
+*Expected Downtime:* 6 Hours
+*Change Overview: The previous start time of 6:00 AM CST has been revised
+to 10:00 AM CST. *We will be installing the ShipERP upgrade this week. *Impact
+to Users: *
+1. No SAP transports from DEV to TRN on Tuesday or Wednesday.
+2. No SAP transports from TRN to PRD on Tuesday or Wednesday.
+
+
+Regards,
+____________________________________________________________
+*Global IT Helpdesk*
+*Brady Corporation*
+Contact Helpdesk via Phone
+<https://sites.google.com/bradycorp.com/insidebrady/it>
+
+|
+Click to create a ticket
+<https://bradyservicedesk.atlassian.net/servicedesk/customer/portals> |
+
+
+================================================================================
+
+=== [39] ID: 1a1ea7fe1020486d | Thread: 1a1ea7fe1020486d ===
+Date: Tue, 17 Nov 2026 11:13:02 -0600
+From: Jameson Hankwitz <hankwitzj@gmail.com>
+To: Manas Sawant <manas_sawant@bradycorp.com>
+Subject: Thank You – Friday's Conversation
+Snippet: Hi Manas, Thank you again for taking the time to speak with me on Friday. I really enjoyed learning more about your background, the product management organization at Brady, and the growth
+Body:
+
+Hi Manas,
+
+Thank you again for taking the time to speak with me on Friday. I really
+enjoyed learning more about your background, the product management
+organization at Brady, and the growth opportunities within your automation
+portfolio.
+
+I particularly appreciated your perspective on customer-driven innovation
+and how identifying underlying needs can reveal opportunities in both
+existing and adjacent markets.
+
+Our conversation reinforced my interest in continuing to develop in product
+management, particularly in a role where I can combine my technical
+background with greater commercial ownership. I also appreciate your candid
+perspective on potential opportunities within Brady's organization.
+
+Thanks again for your time, insights, and your willingness to connect with
+Ben and Ryan. I look forward to continuing the conversation with the team.
+
+Best,
+
+Jameson Hankwitz
+
+262-806-2434
+
+================================================================================
+
+=== [43] ID: 1a1ea657b60bd7d8 | Thread: 1a1ea657b60bd7d8 ===
+Date: Tue, 17 Nov 2026 16:44:41 +0000
+From: Emily Ralph <emily_ralph@bradycorp.com>
+To: Manas Sawant <manas_sawant@bradycorp.com>
+Subject: Accepted: Emily/Manas 1:1 @ Every 2 weeks from 9am to 10am on Tuesday (CST) (Manas Sawant)
+Snippet: Emily/Manas 1:1 Emily Ralph has accepted this invitation. Join with Google Meet Meeting link meet.google.com/fez-wkss-xyd Join by phone (US) +1 442-600-5028 PIN: 403365880 More phone numbers 1. Open
+Body:
+
+
+Emily Ralph has accepted this invitation.
+
+Emily/Manas 1:1
+Every 2 weeks from 9am to 10am on Tuesday
+Central Time - Chicago
+
+Location
+CMD-1-Room-F (Funai) (5)	
+https://www.google.com/maps/search/CMD-1-Room-F+(Funai)+(5)?hl=en
+
+Join with Google Meet
+https://meet.google.com/fez-wkss-xyd?hs=224
+
+
+	
+Join by phone
+(US) +1 442-600-5028
+PIN: 403365880
+
+More phone numbers
+https://tel.meet/fez-wkss-xyd?pin=8979160233247&hs=0
+
+
+1. Open Actions
+2. Next steps
+
+Organizer
+Manas Sawant
+manas_sawant@bradycorp.com
+
+Guests
+Manas Sawant - organizer
+Emily Ralph
+View all guest info  
+https://calendar.google.com/calendar/event?action=VIEW&eid=MG1zOWhoMTQ5b3F2aXI3ZzYybjdvNmpybXIgbWFuYXNfc2F3YW50QGJyYWR5Y29ycC5jb20&tok=MjYjbWFuYXNfc2F3YW50QGJyYWR5Y29ycC5jb20yOGQxMjFjMjU4ZjM5NzU0MzdhNWEwMDAwMWNlNmFiZDZjZDBhMWMz&ctz=America%2FChicago&hl=en&es=1
+
+~~//~~
+Invitation from Google Calendar: https://calendar.google.com/calendar/
+
+You are receiving this email because you are subscribed to calendar  
+notifications. To stop receiving these emails, go to  
+https://calendar.google.com/calendar/r/settings, select this calendar, and  
+change "Other notifications".
+
+Forwarding this invitation could allow any recipient to send a response to  
+the organizer, be added to the guest list, invite others regardless of  
+their own invitation status, or modify your RSVP.
+
+Learn more https://support.google.com/calendar/answer/37135#forwarding
+
+================================================================================
+
+=== [48] ID: 1a1ea515e12b5bcd | Thread: 1a1ea515e12b5bcd ===
+Date: Tue, 17 Nov 2026 16:22:42 +0000
+From: Kendra Newton <kendra_newton@bradycorp.com>
+To: Manas Sawant <manas_sawant@bradycorp.com>
+Subject: Accepted: Introductions w/ Manas @ Tue Nov 17, 2026 12pm - 1pm (CST) (Manas Sawant)
+Snippet: Introductions w/ Manas Kendra Newton has accepted this invitation. Join with Google Meet Meeting link meet.google.com/wpg-jkki-duv Join by phone (US) +1 904-580-9362 PIN: 621131718 More phone numbers
+Body:
+
+
+Kendra Newton has accepted this invitation.
+
+Introductions w/ Manas
+Tuesday Nov 17, 2026 ⋅ 12pm – 1pm
+Central Time - Chicago
+
+Location
+CMD-1-Room-G (Gravotech) (3) [Google Meet Box]	
+https://www.google.com/maps/search/CMD-1-Room-G+(Gravotech)+(3)+%5BGoogle+Meet+Box%5D?hl=en
+
+Join with Google Meet
+https://meet.google.com/wpg-jkki-duv?hs=224
+
+
+	
+Join by phone
+(US) +1 904-580-9362
+PIN: 621131718
+
+More phone numbers
+https://tel.meet/wpg-jkki-duv?pin=5680393862254&hs=0
+
+
+Hi, I joined Brady six months ago as  Sr GPM responsible for Automation. I  
+have now taken over the responsibility for Software.
+
+I would like to introduce myself and learn more about your region, markets  
+and applications.
+
+I hope the noon to 1pm slot is not problem and does not disrupt your lunch  
+plans.
+
+Manas
+
+Organizer
+Manas Sawant
+manas_sawant@bradycorp.com
+
+Guests
+Manas Sawant - organizer
+Russell Simms
+Kendra Newton
+View all guest info  
+https://calendar.google.com/calendar/event?action=VIEW&eid=MjQwMTBhNWwzb2VkN3RuaWJiamZoc21wcjIgbWFuYXNfc2F3YW50QGJyYWR5Y29ycC5jb20&tok=MjYjbWFuYXNfc2F3YW50QGJyYWR5Y29ycC5jb21jYjUyMTZjYTZjNjZkNmJjYTIxYTg1OTJlN2QyMTMxNDY2NmJhMTlk&ctz=America%2FChicago&hl=en&es=1
+
+~~//~~
+Invitation from Google Calendar: https://calendar.google.com/calendar/
+
+You are receiving this email because you are subscribed to calendar  
+notifications. To stop receiving these emails, go to  
+https://calendar.google.com/calendar/r/settings, select thi
+================================================================================
+
+=== [49] ID: 1a1ea1a8d0346d13 | Thread: 1a1ea1a8d0346d13 ===
+Date: Tue, 17 Nov 2026 07:22:31 -0800
+From: noreply-apps-scripts-notifications@google.com
+To: manas_sawant@bradycorp.com
+Subject: Summary of failures for Google Apps Script: Intelligence URL Generator
+Snippet: Your script, Intelligence URL Generator, has recently failed to finish successfully. A summary of the failure(s) is shown below. To configure the triggers for this script, or change your setting for
+Body:
+
+Your script, Intelligence URL Generator, has recently failed to finish  
+successfully. A summary of the failure(s) is shown below. To configure the  
+triggers for this script, or change your setting for receiving future  
+failure notifications, click here.
+Summary:
+
+
+Error Message Count
+
+Script function not found: monitorDriveAndLog 25
+
+
+Start Function Error Message Trigger End
+
+11/16/26 9:22:30 AM CST monitorDriveAndLog Script function not found:  
+monitorDriveAndLog time-based 11/16/26 9:22:31 AM CST
+
+11/16/26 10:22:30 AM CST monitorDriveAndLog Script function not found:  
+monitorDriveAndLog time-based 11/16/26 10:22:31 AM CST
+
+11/16/26 11:22:30 AM CST monitorDriveAndLog Script function not found:  
+monitorDriveAndLog time-based 11/16/26 11:22:31 AM CST
+
+11/16/26 12:22:31 PM CST monitorDriveAndLog Script function not found:  
+monitorDriveAndLog time-based 11/16/26 12:22:32 PM CST
+
+11/16/26 1:22:30 PM CST monitorDriveAndLog Script function not found:  
+monitorDriveAndLog time-based 11/16/26 1:22:31 PM CST
+
+11/16/26 2:22:30 PM CST monitorDriveAndLog Script function not found:  
+monitorDriveAndLog time-based 11/16/26 2:22:31 PM CST
+
+11/16/26 3:22:30 PM CST monitorDriveAndLog Script function not found:  
+monitorDriveAndLog time-based 11/16/26 3:22:31 PM CST
+
+11/16/26 4:22:30 PM CST monitorDriveAndLog Script function not found:  
+monitorDriveAndLog time-based 11/16/26 4:22:31 PM CST
+
+11/16/26 5:22:30 PM CST monitorDriveAndLog Script functio
+================================================================================
+

@@ -1,0 +1,476 @@
+﻿Devin's Notes: PDC360 and OpIntel Comparison
+Andy Notes: OpIntel and PDC360
+Links to Beta Feedback:
+* McKay's Notes (Adding items from Devin's slides WIP):
+* 
+
+
+
+
+
+
+
+
+
+Feature
+	Op Intel
+	PDC 360
+	Notes
+	PDC Branding
+	❌
+	✅
+	
+
+	Push FW Update to Printers
+	✅
+	✅
+	
+
+	Push FW Update to Scanners
+	✅
+	✅
+	
+
+	Push FW Update to Mobile Computers
+	✅
+	❌
+	
+
+	Push Config to Printers
+	✅
+	✅
+	
+
+	Push Config to Scanners
+	✅
+	✅
+	
+
+	Push Config to Mobile Computers
+	✅
+	❌
+	
+
+	Onboard Printer
+	✅
+	✅
+	
+
+	Onboard Scanner
+	✅
+	✅
+	
+
+	Onboard Mobile
+	✅
+	❌
+	
+
+	Provisioning via Desktop Companion App
+	✅
+	✅
+	Per Femi, ease of provisioning wasn't a focus as HoneyWell only cared about huge enterprises that they would white-glove support.  Now they are refining onboarding to make it easier for the masses, not ready yet
+	Provisioning via Mobile Companion App
+	❌
+	✅
+	On roadmap
+	Localization/Multi-Lang
+	✅
+	❌
+	6 different languages in Op Intel (did we break sentences for Thai because no spaces) Chinese, English, French, German, Japanese, Korean, Spanish
+	SOC2
+	❌
+	✅
+	
+
+	Push ZPL Formats?
+	Maybe, can push files
+	✅
+	
+
+	Other (bulk updates, scheduled updates, link group scanner to base mapping, roles (read only vs admin)
+	
+
+	
+
+	
+
+	Tagging
+	✅
+	✅
+	
+
+	Push label library
+	✅
+	✅
+	Is there a BWS template concept in IPS?
+	ITSM Integration (Service Now?)
+	❌
+	❌
+	On PDC360 roadmap
+	Battery Management
+	✅
+	❌
+	
+
+	(Mobile specific) Device Finder/Recovery
+	✅
+	❌
+	For Mobile Computers, access points by name
+	RMA
+	✅
+	❌
+	Integrated with their internal support
+	Anomaly Detection
+	✅
+	❌
+	Is there but ppl don't know how to use it
+	Cert Management in-app, expiration management
+	Not yet
+	Not in PDC360, done through PDC Mobile App only for initial provisioning
+	
+
+	Auth - App-Owned
+	OpIntel is an identify broker, supports OIDC or SAML, if customer doesn't provide, they use a Honeywell provided identify
+	Auth0
+	Regarding TSA, Fabric's identify is Keycloak, could broker to R&D Auth0
+	Auth - Customer-Owned
+	SAML or OIDC
+	Auth0 (no customers leveraging it yet)
+	
+
+	Secure Device IoT Messaging
+	Public/Private Key pairs, register public key in Op Intel.  Private key is in secure storage on the device
+
+
+On Op Intel roadmap to add Cert mgmt to compete with SOTI
+	Certs, KeyFactor.  Devices don't have secure storage
+	New FW guidance is to use certs long-term
+	Start/Stop Printing
+	
+
+	✅
+	
+
+	Restart Printer 
+	✅
+	✅
+	
+
+	Proactive AI Insights
+	✅
+	❌
+	Maybe not released yet
+	Device Management on Mobile (or mobile responsiveness)
+	❌
+	❌
+	
+
+	Digital Twin in IoT
+	❌
+	✅
+	
+
+	Automation/Rules Engine
+	✅
+	❌
+	Abnormal device reboots, devices moving to new sites, abnormal device usage, disconnected from power too long, if up/down speed below a threshold, battery taken off of charge at a minimum threshold (if it goes to a low battery state after taken off charge at start of shift at 90, it's a bad battery "bad battery elimination") abnormal wifi, cellular, network outages.  Someone takes it off of power below threshold (too early), customer can configure these and get emails for these scenarios
+	Check in, Check out.  Assigning a device to a person
+	✅
+	❌
+	Mobile devices have some automation on the device to facilitate 
+	Leverage named access points for locating devices
+	✅
+	❌
+	
+
+	Move device based on network ranges
+	✅
+	❌
+	
+
+	Reassign devices based on GPS coordinates 
+	✅
+	❌
+	
+
+	Profiles, Smart Sync
+	✅
+	
+
+	Common configs, FW, for mobile: what apps you want.  All devices at this site use this tag
+	Audit Logs
+	✅
+	
+
+	Mobile specific 
+	Access Point Analytics
+	✅
+	❌
+	Avg signal strength, what devices are on it
+	Site Rankings
+	✅
+	❌
+	Top 5 printing sites, who's printing the lease, some stuff for scanning and mobile too
+	Mobile Computers upload logs Manual
+	✅
+	❌
+	
+
+	Mobile Computers upload logs Automatic
+	✅
+	❌
+	For Mobile
+	Device Performance
+	✅
+	❌
+	Battery trends for that device
+	Events/Telemetry Log
+	✅
+	✅
+	
+
+	Mobile Location History
+	✅
+	❌
+	
+
+	Supported Devices
+	LOADS Op Intel Device List.pdf
+	A handful:
+
+
+	
+
+	
+
+19NOV2026 - Device Management for Healthcare
+* Kirsten called us in, there was early DD
+   * Want a robust opportunity to go to market with device management with mobile, printers, and scanners
+   * Hard launch at HIMS in March/April timeframe
+* What does the timeframe look like to add devices?
+   * Brent - need to change they way they authenticate (use certificates)
+      * "Can onboard quickly then"
+   * Femi - need to make onboarding easy, we used to go after enterprises, hadn't tried to make it easy for the masses
+   * Legacy Brady helped them realize the revenue potential of non large enterprise customers
+   * Need to move for direct connect to printer
+* Kirk asking questions
+   * What do we need for next steps, do you need HW, need a firmware engineer available to answer questions
+* Taking a step back, what should we be launching at HIMs
+   * * And what should we provide today
+   * * What does the timeline look like
+   * My team contribute to the translatornator
+* Femi says q1-q2 as for when they could start
+   * * Setup a monthly
+   * 
+
+18NOV2026 - How to support Healthcare customers - Femi
+* Should customer go to Op Intel or PDC360?
+   * If they need SOC2, they to go to PDC360
+   * If they need cert security over device telemetry, they go to PDC360
+   * Otherwise see if they want Op Intel
+      * 1 healthcare customer didn't need SOC, use the zenon 1962 scanners
+* Device Matrix
+   * Op Intel
+      * Partial of HoneyWell devices
+      * No legacy Brady devices
+      * Op Intel Device List.pdf
+   * PDC360
+      * 3 legacy Brady devices
+      * No HoneyWell devices
+      * List
+         * C-130 Wristband Printer
+         * CR2700 Scanner Handset
+         * CR1500 Scanner Handset
+         * A271 Scanner Base
+* Timeframe 
+   * Merge when? 
+      * IPS Q1 2027 the work is starting on getting Brady HW devices onto Op Intel (kicking off with Brent Clagg ASAP)
+   * SOC2 report available in May 2027
+* Femi
+   * Needs list of devices and priority order of support (tackled one at a time)
+   * DEVICE LIST
+      *       * Get them test devices (some to India, Mexico, and Fort Mill)
+
+
+
+
+  
+
+
+
+21OCT2026
+* Got wrecked by extreme cold
+* Brent Clagg
+   * OI team a Senior Software Engineer
+* Brent can be our contact person who can lead the design and some of the work to get the integration work done
+* They want to see 
+* Brent can get us the Op Intel message formats
+* They could make an event listening off our IoT hub, then our printers will show in Op Intel design
+
+
+  
+
+
+
+* Stage 2 they want to match the look and feel for our web
+* Direction Op Intel is getting is
+   * They want Op Intel to be vertically aligned
+   * A retail version
+      * Ikea
+      * Home Depot
+      * Kohl's
+      * Amazon
+   * A health care version
+      * Neuron would be this
+   * A logistics & transport version
+      * UPS
+      * FedEx
+      * This is their big one
+* Not just the way it looks, they want it to be features that are enabled/disabled per vertical
+   * All stuff on top of base OpIntel functionality
+* What's the win condition?
+   * Focus on the integration first - Brent
+* What to do about the Cloud to Device?
+   * Have Op Intel switch hit IoTs for commands
+* How'd they end up with Kubernetes
+   * They had a vision that it could run on prem, or multi-cloud, so they containerized
+   * Problems Kubernetes
+
+
+
+
+* Tradeoffs
+   * Cutover devices communication to OpIntel IoT hub, vs switch hitting and translating
+      * Cutover blocked on cert auth
+      * Can McKay's team look at doing the cert stuff on the OpIntel IoT hub
+      * Still need the translator unless we do a bunch of firmware updates on IDS printers
+      * All OpIntel messages are gzipped, they get routed to an external event hub (built-in hub doesn't scale well).  They message route, have Kubernetes hubs, based on message type they fan out
+   * UI's, OpIntel over OpIntel backend vs leverage Neuron UI over OpIntel
+      * Brent's preference , OpIntel all the way down
+      * His people can start it in December/January
+* Timing
+   * December January, time them Brent's team can work on the priority list including Neuron
+   * Brent thinks get our devices into OpIntel, start selling, we can do the UI work later
+* Shalini wants to spend bookoo dollars on OpIntel
+   * She had an hour long discussion with Vineet, they also talk about Neuron
+
+
+
+
+* Next steps
+   * Chris and Brent 
+   * Brent/Jesse interested in the 
+      * KeyFactor
+      * Search
+      * Onboarding/provisioning
+   * 
+
+ 
+
+
+08OCT2026
+* PDC360 F27 & beyond List
+* The functions
+* ITSM not in OpIntel
+   * They don't have it, build it into Fabric
+   * Work with Delbert Joseph and Mohit Panwar
+      * Femi can say where Service Now integration is
+   * Shared service added to Fabric
+   * How does building into Fabric work, do you start in the platform or make it in the product and back port
+   * They hear, printer sends an out of media event so someone can go replace it.  Something fails or device issue
+   * Workforce Intelligence might have this functionality
+      * Op Intel is Device centric, WI is more people centric, they track how efficiently workers are moving about a distro center and performing their workflows, workflow steps are tagged
+         * Labor Management tool
+         * Ability to manage tasks (task management system built into WI), this printer is out of media, create ticket in 
+* Bloechl asks what's in or out of Fabric
+   * Fabric started as an engineering outfit, Brent saw everyone building the same shit, user mgmt, combined all the shared services, went with a micro-fronted UI so you can share without having to rewrite
+      * As it started to impact custies (because there were fewer things to go into for them to do their job)
+   * Went from Engineering to "Offering" or "Product"
+      * When Product was not involved it would get blamed, because it would take engineering resources, constantly under fire for delaying other things
+      * Now they're on board, and they get UX reviews and such
+* They have custies that want to use the cert-based auth
+* Resource constraints
+   * Launch OpIntel on Fabric
+   * Mystery project
+   * Neuron/PDC360 integration (can't get anyone on it from an IPS side)
+* Chris thinks OpIntel IoT would honor the KeyFactor certs 
+   * Brent supports, thinks we Op Intel can do Cert Auth (ours + new) and public/private key
+* Messaging would change
+   * Op Intel could have a listener off our IoT hub that could dump and reprocess in Op Intel 
+* OpIntel has C2D commands and D2C
+* Brent will follow up with Jesse
+   * Command languages (just don't have C2D)
+   * Translation in IoT land between our devices
+
+
+Appendix
+* Beta feedback summary from Cait Crowley, Blessing Health visit Quincy, IL:
+Hi team!
+Just to give an overview- anyone feel free to chime in if you think anything needs modification. I'll also put a note into Salesforce.
+
+
+Attendance: Cait Crowley (CSS), Tony Woodard (FSE),
+Jim Canoy (TM), Clint Roberts (SEM), Chris Schneider, Paul
+
+
+Met Kameron (IT) on-site at Blessing Health altogether.
+PDC360: Provided overview of PDC360 and its
+capabilities and granted login access. He’s looking forward to using it and giving
+us feedback on it. Requested integration with services like Help Desk (Jira) or
+ServiceNow. They currently use Help Desk (Jira), but he’s been pushing for them
+to move forward into ServiceNow which is the best of the available platforms.
+
+
+*Our Discussion: We should accelerate our integration with ServiceNow
+and similar IT platforms- the industry is moving towards fleet management that
+integrates under 1 roof into ServiceNow for end-users. Additionally, we should move
+towards physical ‘Ticket’ buttons on our hardware- which allow end-users to
+place a ticket within ServiceNow straight from the device that includes
+information like serial#, location, etc. LEDs would also be nice to beacon
+devices/identify them immediately for service (😊). Another feature that we should accelerate
+development on is the availability to see each device’s live ‘location’ by
+seeing which access points the device is connected to. This allows end-users to
+have some degree of live location tracking (ideally- we should move towards
+having RTLS installed in each hardware device of ours- but access points are a
+great start).
+
+
+Maverick: Overall feedback has been positive. He mentioned
+end-users have been asking when they’re all going to get it. He said let me
+know when they’ll be available for purchase- they will add them to the budget. We
+went onto the Women & Children’s unit to speak with the nurses who are
+actively trialing the scanner. Noted that the animal noises have slowed &
+degraded. Sent Stuart a video. However- they ABSOLUTELY LOVE the animal noises
+overall and think it’s an awesome feature. I’ve reached out to legal to see
+about patenting this if its possible to. They also gave positive feedback about
+the flashlight feature- I asked if they thought the flashlight use would prevent
+users from re-docking it (AKA they’d set it down on the table and walk away- forgetting
+to put it back on their charger). And they said they haven’t had that issue
+thus far, but will see as time goes on. They love the ergonomics, the weight,
+they think it’s the perfect size and easy to use. When Kameron mentioned they’d
+be rotating it out to another unit- the nurses said “nooo!”.
+
+
+Feedback moving forward: I’ve created Google Forms specific
+to Blessing Health to get feedback from RNs & the IT team. I’ve created a
+QR code that will bring end-users to the forms to provide their feedback. The
+feedback will automatically populate within a google spreadsheet that I’ll
+share access to our team and Kameron for full transparency. 
+
+
+Blessing - Google Form Responses        
+
+
+Original: https://chat.google.com/room/AAQA-XuAarc/WbU_fTfJf14/WbU_fTfJf14?cls=10        
+
+
+
+
+
+
+* Beta feedback from Chris Schneider/team after Asante visit, Oregon:
+   * Asante Beta Feedback Topics team notes
+   * 2026-01-13 RND-????? Neuron Ecosystem mckay notes
+   * 2026-01-13 RND-????? Neuron Ecosystem initial 
+   * Asante Beta Notes sheet gathered from custie

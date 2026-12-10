@@ -1,0 +1,22 @@
+{
+	"nodes":[
+		{"id":"node-template-ref","type":"file","file":"notes/bws-2027-planning/product_planning_brainstorm_template.md","x":-80,"y":680,"width":500,"height":300},
+		{"id":"node-title","type":"text","text":"# BWS 2027 Strategic Product Planning\n**Interactive Brainstorming & Architecture Canvas**\nTarget Release: 2027 Q1-Q4 Roadmap","x":-80,"y":-620,"width":500,"height":140,"color":"1"},
+		{"id":"node-pain-points","type":"text","text":"## User Pain Points & Needs\n- Slow print job setup time for high-volume batches\n- Lack of automated template validation before printing\n- Complex onboarding for non-technical shop floor technicians","x":-690,"y":-420,"width":380,"height":220,"color":"2"},
+		{"id":"node-target-personas","type":"text","text":"## Target Personas\n- Electrical & HVAC Contractors\n- Laser & Engraving Technicians\n- Supply Chain & Traceability Managers","x":-720,"y":160,"width":380,"height":180,"color":"3"},
+		{"id":"node-core-feature","type":"text","text":"## Core Strategic Feature\n**Automated Batch Print & Rule Engine**\n\n*Feature Summary:*\nEnable dynamic variable data insertion and real-time print preview validation to eliminate print errors.","x":-80,"y":-340,"width":420,"height":220,"color":"4"},
+		{"id":"node-ado-attributes","type":"text","text":"## ADO Planning Attributes\n- **Iteration:** Product Management\\2027\\Q1\n- **Tags:** BWS Desktop, Automation\n- **Priority:** P2\n- **Workspace:** Product Management","x":-60,"y":380,"width":420,"height":180,"color":"5"},
+		{"id":"node-step-1","type":"text","text":"### Step 1: Baseline Engine (MVP)\n- CSV/XLSX schema mapping\n- Local visual layout validation\n- Single-click print spooling","x":680,"y":-490,"width":340,"height":180},
+		{"id":"node-step-2","type":"text","text":"### Step 2: Advanced Rules & Automation\n- Conditional layer toggling\n- Automated serial number incrementation\n- Error detection pre-flight check","x":740,"y":-140,"width":340,"height":180},
+		{"id":"node-step-3","type":"text","text":"### Step 3: Enterprise Integration\n- Direct REST API data connector\n- ADO work item status sync\n- Audit trail & compliance logging","x":660,"y":250,"width":340,"height":180}
+	],
+	"edges":[
+		{"id":"edge-pain-to-feature","fromNode":"node-pain-points","fromSide":"right","toNode":"node-core-feature","toSide":"left","label":"Drives Requirements"},
+		{"id":"edge-personas-to-feature","fromNode":"node-target-personas","fromSide":"right","toNode":"node-core-feature","toSide":"left","label":"Target Audience"},
+		{"id":"edge-feature-to-step1","fromNode":"node-core-feature","fromSide":"right","toNode":"node-step-1","toSide":"left","label":"Decomposes To"},
+		{"id":"edge-step1-to-step2","fromNode":"node-step-1","fromSide":"bottom","toNode":"node-step-2","toSide":"top","label":"Next Iteration"},
+		{"id":"edge-step2-to-step3","fromNode":"node-step-2","fromSide":"bottom","toNode":"node-step-3","toSide":"top","label":"Next Iteration"},
+		{"id":"edge-feature-to-ado","fromNode":"node-core-feature","fromSide":"bottom","toNode":"node-ado-attributes","toSide":"top","label":"Mapped Attributes"},
+		{"id":"edge-ado-to-template","fromNode":"node-ado-attributes","fromSide":"bottom","toNode":"node-template-ref","toSide":"top"}
+	]
+}

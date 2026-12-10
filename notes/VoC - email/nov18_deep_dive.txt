@@ -1,0 +1,3747 @@
+=== [3] ID: 1a1ef1a078e070fe | Thread: 1a1ef1a078e070fe ===
+Date: Wed, 18 Nov 2026 06:40:19 -0800
+From: "'Operations Change Management' via ACO & NPI Notifications" <ACO_NPI_Notifications@bradycorp.com>
+To: aco_npi_notifications@bradycorp.com
+Subject: 15549 Obsolete of a part no longer available at vendor has been completed
+Body:
+
+High Level Summary of Request: Obsolete of a part no longer available at  
+vendor
+
+
+Change Type: Obsolete Make With Suggested Replacement
+
+
+ACO Requestor: paul_schneeberger@bradycorp.com
+
+
+Click the link below to see the ACO form for Operations Change Request  
+cbefeaa3.
+
+File 15549 Obsolete of a part no longer available at vendor:  
+cbefeaa3.File.144012
+
+
+Sent from AppSheet
+
+-- 
+This is a mass email group list. If you wish to unsubscribe from, or have someone added to this list, you can edit this in Google Group settings.
+
+================================================================================
+
+=== [4] ID: 1a1ef006ca829785 | Thread: 1a1a5da74ea9b3a5 ===
+Date: Wed, 18 Nov 2026 08:12:04 -0600
+From: Ed Smith III <edward_smith@bradycorp.com>
+To: Yama Ng <yama_ng@bradycorp.com>
+Subject: Re: Future Automation Capacity Needs and material challenges -A6500/A5500/A6200
+Body:
+
+
+Wes and Jack,
+
+What are we doing to close the gaps?  Are we looking at MSA's?  We are
+spending a massive amount on air shipping and need to get this
+settled down.  Please advise.
+
+On Wed, Nov 18, 2026 at 4:24 AM Yama Ng <yama_ng@bradycorp.com> wrote:
+
+> HI All,
+> Pls refer to the attached file for the material challenge and capacity
+> readiness for Wraptor.
+> With the improved delivery date for the Ametek motor, we can build a full
+> set of 43u Wraptors in Dec'26.
+> Capacity readiness is as follows:[image: image.png]
+>  January '27 -  We tentatively commit the output as 87u ( 25u full set,
+> 62u built in subassembly, gated by Y4447764 ETA 21 Jan'27).  We will review
+> again if we can build more than 87u in subassembly.
+>
+> Material challenge:
+> Based on the capacity planned above, below are the high risk material
+> challenges for the next 6 months.
+> CMTI - With the improvement of the Ametek motor of Y455539, this gear
+> motor needs to be pulled in to complete a full set.
+> Dynatect - Delivery commitment remains the same  , with a 1-month gap.
+> Expected shortage on March'27
+> Skygate -  Delivery commitment remains the same, with a 1-month gap. Expected
+> shortage on April '27.
+>
+> Component Description Supplier Qty Per Model Loading impact
+> (90u capacity monthly) Loading impact  ( 130u capacity monthly from
+> Apr'27 onwards) Concern Buyer Risk
+> Y4447764 GEAR MOTOR, RIBBON REWIND, LFT CMTI PTE LTD 1 LFT,AQL Dec'27
+> Jan'27 Long lead item from Ametek.
+> 475pcs ETA 21-Jan'27 TY high
+> Y362495 CLUTCH,DRIVE ROLLER PULLEY,BACK,WAM,RC DYNATECT MANUFACTURING INC
+> 1 LFT,AQL March'27 March'27 High risk of delivery decommit from supplier
+> 180u 23Apr'27. Working on pull in WL high
+> Y362449 CLUTCH,LABEL REWIND SPOOL,WAM,RC DYNATECT MANUFACTURING INC 1
+> LFT,AQL March'27 March'27 High risk of delivery decommit from supplier
+> 180u ETA 23 Apr'27. Working on pull in WL high
+> Y2346796 MOTOR-PULLEY ASSY,STEPPER, WRAPPER, WAM SKYGATE INTEGRATION SDN
+> BHD 1 LFT,AQL Jun'27 Apr'27 Main gated by the raw material Motor ( Sanyo
+> Denki). Sanyo denki 's motor lead time stretch form 43wks to 49wks and
+> demand increase from Wraptor. 500 ETA May'27. Work on pull in Queenie high
+>
+>
+> Best Regards
+> Yama Ng
+> Assistant Planning Manager
+> Printing Systems
+> *Brady Corporation*
+> Phone:  +604-8101657 <+60%204-810%201657>
+>
+>
+> On Wed, Nov 4, 2026 at 5:18 PM Yama Ng <yama_ng@bradycorp.com> wrote:
+>
+>> HI Emily/ Julie / Manas,
+>> Pls refer to the attached file for the material challenge capacity
+>> readiness for Wraptor.
+>>
+>> For capacity readiness, we will lower our capacity and output for Wraptor
+>> to 60-70u on Feb'26 to march'26 due to fasting months and few major public
+>> holidays (Chinese New Year/Hari Raya Puasa). Majority of the operators is
+>> Malay.  and OT is very subjective to the headcount availability during
+>> these two months.
+>>
+>> [image: image.png]
+>> Material challenge
+>> In addition to the 58 units for the build in Nov'26, we can still build
+>> 260 units of the A6500/A5500 base using the balance of on-hand
+>> inventory and raw material delivery commitments.  We will have a supply gap
+>> starting in March '27 onwards  The gated material in hight risk are listed
+>> as below:
+>> 1. 2 parts form from Dynatect - 1 month supply gap based on delivery
+>> commitment. Wes will visit Dynatect .
+>> 2. 1 part from Skygated -  1 month supply gap based on delivery
+>> commitment. This is due to a gated raw material motor from Sanyo Denki (
+>> lead time stretch). We are looking into MPN and will share the
+>> contact/address to Wes shortly.
+>> 3. 1 part from Solid Precision: unable to obtain shipment confirmation
+>> from the supplier. Escalation is in progress.
+>>
+>> Build starting Jan'27 Build starting Jan'27
+>> Component Description Supplier Qty Per Model Loading impact
+>> (90u capacity monthly) Loading impact
+>> (130u capacity monthly) Concern Buyer Risk
+>> Y362495 CLUTCH,DRIVE ROLLER PULLEY,BACK,WAM,RC DYNATECT MANUFACTURING INC
+>> 1 LFT,AQL Jun'27 March'27 High risk of delivery decommit from supplier
+>> 180u 23Apr'27. Working on pull in WL high
+>> Y362449 CLUTCH,LABEL REWIND SPOOL,WAM,RC DYNATECT MANUFACTURING INC 1
+>> LFT,AQL Apr'27 March'27 High risk of delivery decommit from supplier
+>> 180u ETA 23 Apr'27. Working on pull in WL high
+>> Y2346796 MOTOR-PULLEY ASSY,STEPPER, WRAPPER, WAM SKYGATE INTEGRATION SDN
+>> BHD 1 LFT,AQL Jun'27 Apr'27 Main gated by the raw material Motor ( Sanyo
+>> Denki). Sanyo denki 's motor lead time stretch form 43wks to 49wks and
+>> demand increase from Wraptor. 500 ETA May'27. Work on pull in Queenie
+>> high
+>> Y362518 ASSY,SLIDER,JAW,UPPER,WAM,RC SOLID PRECISION ENGINEERING SDN BHD
+>> 2 LFT,AQL Apr'27 March'27 Problematic supplier, Always last minute
+>> decommit the delivery commitment. Queenie high
+>>
+>>
+>> For A6200, gated material is in high risk
+>> 1. Hana - bare baord constraint. Quotation with Everstar s in progress.
+>> 2. Kyocera - 2months supply gap. Working on pull-in; Kyocera can always
+>> support partial delivery for the monthly build based on the past experience.
+>>
+>> Component Description Supplier Model Loading impact
+>> Concern Buyer Risk
+>> Y886271 PRINTHEAD,FUS,RC KYOCERA ASIA PACIFIC PTE LTD FUS,JNR,FLY Jan'27  Long
+>> lead item from Kyocera. Sharing with M710,Allocated 120u for Nov and Dec'26
+>> ETD to A6200.
+>> 1350u ETA 5th March'27. working on pull in. WL High
+>> Y4822076 PWA,WRAP SENSOR,JNR HANA MICROELECTRONICS PUBLIC CO., JNR Jan'27
+>> -March'27 Chekcing for the bare quotation with Everstar Angela high
+>>
+>>
+>> Best Regards
+>> Yama Ng
+>> Assistant Planning Manager
+>> Printing Systems
+>> *Brady Corporation*
+>> Phone:  +604-8101657 <+60%204-810%201657>
+>>
+>>
+>> On Wed, Oct 14, 2026 at 5:05 PM Yama Ng <yama_ng@bradycorp.com> wrote:
+>>
+>>> HI Emily/ Julie / Manas,
+>>> Pls refer to the attached file for the material challenge for Wraptor.
+>>>
+>>> @Emily Ralph <emily_ralph@bradycorp.com>  Below is the total order for
+>>> Wraptor ( Jul'26  - Dec'26)  breakdown by region .
+>>> Pls review and provide the allocation for the Nov'26 build based on the
+>>> availability quantity for motor (Y455539, 15u ETA 11/3).
+>>> Model Description Plant  Jul'26 Sep'26 Oct'26 Nov'26 Dec'26 Grand Total
+>>> Y4535020 WRAPTOR A6500 NA GH   52 47 86 81 266
+>>> Y4535020 WRAPTOR A6500 NA Penang   1     5 6
+>>> Y4535022 Wraptor A6500 EU Belgium     6 10 10 26
+>>> Y4688655 A5500-NA-WIFI GH   2 20 14 1 37
+>>> Y4688655 A5500-NA-WIFI Australia     2     2
+>>> Y4688657 A5500-EU-WIFI Belgium       1 5 6
+>>> Y4941471 A6500 Fiber Optic GH 18   7 43 42 110
+>>> Y4941471 A6500 Fiber Optic Singapore   2       2
+>>> Y5076204 A5500 Fiber Optic GH   4 6 3 11 24
+>>> Y8593230 WRAPTOR A6500 NA China     2     2
+>>> Y8593252 A6500 CHINA Fiber Optic China     10     10
+>>> Grand Total     18 61 100 157 155 491
+>>>
+>>>
+>>> Hi Jack/ Evelyn,
+>>> Below is the material challenge for the Wraptor build. Can you please
+>>> help look into this?
+>>> Challenge:
+>>> Hana: bare board issue (delivery commit delay)
+>>> CPI: Potential resin shortage due to delivery decommit from Sabic.
+>>> Dynatect - unable to obtain shipment delivery confirmation for the
+>>> following POs.
+>>> CMTI / Skygated: Long lead time for raw material; not flexible for
+>>> pull-ins.
+>>>
+>>> Component Description Supplier Model Loading impact
+>>> Risk Priority Challenge
+>>> Y4824066 PWA, WIRE DETECT SENSOR, JNR HANA MICROELECTRONICS PUBLIC CO.,
+>>> JNR Nov'26 high 1 Risk of Bare Board delivery . Checking quick turn
+>>> quotation with new supplier, Everstar
+>>> Y4822925 PWA,JAW SENSOR,JNR HANA MICROELECTRONICS PUBLIC CO., JNR Dec'26
+>>> high 2 Potential Risk of Bare Board delivery . Working on pull in with
+>>> supplier.
+>>> Y886264 PWA,PRINTER SATELLITE,FUS,RC HANA MICROELECTRONICS PUBLIC CO.,
+>>> FUS,JNR,FLY Nov'26 high 1 Risk of Bare Board delivery . Working on pull
+>>> in with supplier.
+>>> Y4681252th PWA, DRIVER, JNR HANA MICROELECTRONICS PUBLIC CO., JNR Nov'26
+>>> high 1 Risk of Bare Board delivery . Checking quick turn quotation with
+>>> new supplier, Everstar
+>>> Y4681255 PWA, MAIN, WIFI, JNR HANA MICROELECTRONICS PUBLIC CO., JNR
+>>> Nov'26 high 1 Risk of Bare Board delivery . Working on pull in with
+>>> supplier.
+>>> Y4743905 FRONT FACIA, JNR CPI (PENANG) SDN BHD JNR Dec'26 high 2 Sabic:
+>>> CYLY-6600-BL281 order decommit, this is problematic manufacturer which CPI
+>>> still work on pull in (impact Dec'26)
+>>> Y4743906 MEDIA DOOR, JNR CPI (PENANG) SDN BHD JNR Dec'26 high 2 Sabic:
+>>> CYLY-6600-BL281 order decommit, this is problematic manufacturer which CPI
+>>> still work on pull in (impact Dec'26)
+>>> Y4743908 LCD HOUSING , FRONT, JNR CPI (PENANG) SDN BHD JNR Jan'27
+>>> -March'27 high 3 Sabic: CYLY-6600-GY341 order decommit, this is
+>>> problematic manufacturer which CPI still work on pull in (impact Jan'27)
+>>> Y4743909 UPPER HOUSING, JNR CPI (PENANG) SDN BHD JNR Dec'26 high 2 Sabic:
+>>> CYLY-6600-BL281 order decommit, this is problematic manufacturer which CPI
+>>> still work on pull in (impact Dec'26)
+>>> Y4822076 PWA,WRAP SENSOR,JNR HANA MICROELECTRONICS PUBLIC CO., JNR
+>>> Dec'26 high 2 Risk of Bare Board delivery . Checking quick turn
+>>> quotation with new supplier
+>>> Y4826670 HOUSING, REWINDER, JNR CPI (PENANG) SDN BHD JNR Jan'27
+>>> -March'27 high 3 Sabic: CYLY-6600-GY341 order decommit, this is
+>>> problematic manufacturer which CPI still work on pull in (impact Jan'27)
+>>> Y4847104 SUBASSY, LOWER HOUSING, JNR CPI (PENANG) SDN BHD JNR Dec'26
+>>> high 2 Sabic: CYLY-6600-BL281 order decommit, this is problematic
+>>> manufacturer which CPI still work on pull in (impact Dec'26)
+>>> Y5080753 HOUSING, THICK LCD DISPLAY, JNR CPI (PENANG) SDN BHD JNR Jan'27
+>>> -March'27 high 3 Sabic: CYLY-6600-GY341 order decommit, this is
+>>> problematic manufacturer which CPI still work on pull in (impact Jan'27)
+>>> Y4447764 GEAR MOTOR, RIBBON REWIND, LFT CMTI PTE LTD LFT,AQL May'27 high
+>>> 4 Long lead item from Ametek.
+>>> Y455542 ASSY,SENSOR,PRINTER HOME,WAM,RC CMTI PTE LTD LFT,AQL May'27 high
+>>> 4 Long lead item from Omron.continue to monitor
+>>> Y455543 SUBASSY-RIBBON OUT SENSOR CMTI PTE LTD LFT,AQL Apr'27 high 4 Long
+>>> lead item from Omron. Limited stock in open market.
+>>> Y362230 CLUTCH,LABEL SUPPLY,WAM,RC DYNATECT MANUFACTURING INC LFT,AQL
+>>> March'27 high 2 No delivery commit form Dynatect
+>>> Y362495 CLUTCH,DRIVE ROLLER PULLEY,BACK,WAM,RC DYNATECT MANUFACTURING
+>>> INC LFT,AQL March'27 high 2 No delivery commit form Dynatect
+>>> Y362492 CLUTCH,LABEL DRIVE ROLLER,BACK,WAM,RC DYNATECT MANUFACTURING INC
+>>> LFT,AQL March'27 high 2 No delivery commit form Dynatect
+>>> Y362449 CLUTCH,LABEL REWIND SPOOL,WAM,RC DYNATECT MANUFACTURING INC
+>>> LFT,AQL March'27 high 2 No delivery commit form Dynatect
+>>> Y2346796 MOTOR-PULLEY ASSY,STEPPER, WRAPPER, WAM SKYGATE INTEGRATION
+>>> SDN BHD LFT,AQL Feb'27 high 1 Main gated by the raw material Motor (
+>>> Sanyo Denki). Sanyo denki 's motor lead time stretch form 43wks to 49wks
+>>> and demand increase from Wraptor. Current delivery commit : Mar'27 and
+>>> May'27
+>>>
+>>>
+>>>
+>>>
+>>> Best Regards
+>>> Yama Ng
+>>> Assistant Planning Manager
+>>> Printing Systems
+>>> *Brady Corporation*
+>>> Phone:  +604-8101657 <+60%204-810%201657>
+>>>
+>>>
+>>> On Tue, Oct 13, 2026 at 4:37 PM Yama Ng <yama_ng@bradycorp.com> wrote:
+>>>
+>>>> HI Emily,
+>>>> Below is the average monthly forecast demand retrieved from the SAP
+>>>> system, excluding APAC demand.
+>>>> For capacity readiness, we can increase the capacity from 90 units to
+>>>> 130 units monthly with overtime (OT) and hiring more people,
+>>>> Regarding material readiness, a few gated materials are critical and
+>>>> could potentially stop the continuous loading of the printer.  Let's talk
+>>>> more about it tomorrow.
+>>>>
+>>>>
+>>>>
+>>>> FY27 Needs (Global Monthly)
+>>>>
+>>>>    - A6500 = 59 pcs/mo - Yama - average monthly demand 86u (ETD from
+>>>>    Brady Pen Jan'27 - Jul'27)
+>>>>    - A5500 = 9 pcs/mo -  Yama - average monthly demand 11u  (ETD from
+>>>>    Brady Pen Jan'27 - Jul'27)
+>>>>    - A6200 = 37 pcs/mo -   Yama - average monthly demand 56u (ETD from
+>>>>    Brady Pen Jan'27 - Jul'27)
+>>>>
+>>>> FY28 Needs (Global Monthly)
+>>>>
+>>>>    - A6500/A6511 = 86 pcs/mo - Yama - average monthly demand 86u (ETD
+>>>>    from  Brady Penang Aug'27 - Jul'28)
+>>>>    - A5500/A5511 = 16 pcs/mo - Yama - average monthly demand 11u (ETD
+>>>>    from  Brady Penang Aug'27 - Jul'28)
+>>>>    - A6200/A6211 = 50 pcs/mo  - Yama - average monthly demand 52u
+>>>>    (ETD from  Brady Penang Aug'27 - Jul'28)
+>>>>
+>>>>
+>>>>
+>>>> Best Regards
+>>>> Yama Ng
+>>>> Assistant Planning Manager
+>>>> Printing Systems
+>>>> *Brady Corporation*
+>>>> Phone:  +604-8101657 <+60%204-810%201657>
+>>>>
+>>>>
+>>>> On Tue, Oct 13, 2026 at 5:53 AM Emily Ralph <emily_ralph@bradycorp.com>
+>>>> wrote:
+>>>>
+>>>>> Hi Yama,
+>>>>>
+>>>>> I wanted to share my updated forecast with you to get your thoughts on
+>>>>> global Wraptor needs for FY27 & FY28. We can discuss more at our Wednesday
+>>>>> meeting, but lots of conversations happening here on how to "catch up"
+>>>>> after the current supply chain disruptions are solved.
+>>>>>
+>>>>>
+>>>>> https://docs.google.com/spreadsheets/d/1gQdcT-16yQQldY08JUimZI59Osq4GZG0/edit?usp=sharing&ouid=114669679504738298452&rtpof=true&sd=true
+>>>>>
+>>>>> FY27 Needs (Global Monthly)
+>>>>>
+>>>>>    - A6500 = 59 pcs/mo
+>>>>>    - A5500 = 9 pcs/mo
+>>>>>    - A6200 = 37 pcs/mo
+>>>>>
+>>>>> FY28 Needs (Global Monthly)
+>>>>>
+>>>>>    - A6500/A6511 = 86 pcs/mo
+>>>>>    - A5500/A5511 = 16 pcs/mo
+>>>>>    - A6200/A6211 = 50 pcs/mo
+>>>>>
+>>>>> *-> Do these global numbers align with trends that you've been seeing?*
+>>>>>
+>>>>> Anticipated A6500 Backlog @ GHO
+>>>>> [image: image.png]
+>>>>>
+>>>>> Thanks!
+>>>>> Emily
+>>>>>
+>>>>> *Emily Ralph*
+>>>>> Sr. Product Manager
+>>>>>
+>>>>> *Brady Corporation*Mobile: 414-469-5865 <(414)%20469-5865>
+>>>>>
+>>>>
+
+-- 
+*Ed Smith III*
+Vice President of Operations
+*Brady Corporation*
+Phone: 414-358-5279
+Mobile: 262-337-0956
+
+================================================================================
+
+=== [6] ID: 1a1eed52dd30809c | Thread: 1a1eecf0823e453e ===
+Date: Wed, 18 Nov 2026 07:25:09 -0600
+From: Manas Sawant <manas_sawant@bradycorp.com>
+To: Russell Simms <uel_simms@bradycorp.com>, Kendra Newton <kendra_newton@bradycorp.com>
+Subject: Follow up: Email Blurb
+Body:
+
+You may want to modify the text in bold.
+
+------------------------------
+
+Hi [Customer Name],
+
+My product team is developing our next generation of *Label Design and
+Workflow software for Visual Workplace Safety and EHS*. Rather than
+building generic features, our goal is to laser-focus on solving the actual
+problems teams face every day.
+
+Because every facility’s processes are unique, we want to connect with
+industry leaders like you to understand your specific workflows and core
+"jobs to be done." We are at an inflection point where new technology is
+unlocking massive improvements in productivity, quality, and accuracy, and
+we want your input on what we should prioritize as we move forward.
+
+We’d love to share a few high-level proof-of-concept ideas with you to
+spark a meaningful, actionable conversation.
+Manas
+
+================================================================================
+
+=== [7] ID: 1a1eeca78053fdf6 | Thread: 1a1eebd9f86407af ===
+Date: Wed, 18 Nov 2026 07:13:28 -0600
+From: Manas Sawant <manas_sawant@bradycorp.com>
+To: Kamith Mirissage <kamith_mirissage@bradycorp.com>
+Subject: Structural-Signature Clustering
+Body:
+
+Here is something I tried last night.
+
+https://schemex-production-8d58.up.railway.app/doc/aa15933630/clusters
+
+Let's chat more when you are in the office today.
+
+1. Would be great if you could deploy the new release on our
+infrastructure. So we can continue gathering feedback
+2. Let's discuss how we can now get active user feedback and improve the
+results
+3. We could then think through how we can incorporate spatial signals
+4. Finally, we could discuss how to convert this into a reasonable output
+artefact. I am thinking allowing the user drag and drop classes into
+columns with page numbers
+
+
+AI assisted notes:
+Pipeline Stages
+
+The clustering logic operates in three main stages:
+
+   -
+
+   *Stage 0 (Normalization):* Character-level punctuation substitution
+   prior to tokenization. This is completely opt-in; no default
+   substitutions are assumed.
+   -
+
+   *Stage 1 (Dynamic Signature Extraction):* Tokenizes text and maps digit
+   runs to <NUM> and punctuation to user-defined classes. Frequencies are
+   counted, and any signature falling below min_support is flagged as an
+   anomaly. (Note: Punctuation remains atomic unless the caller opts into
+   specific classes).
+   -
+
+   *Stage 2 (Anomaly Folding - Opt-in):* Attempts to merge anomalies into
+   valid signatures. This uses whole-token Levenshtein distance. *Crucially*
+   , it only folds if the minimum distance is *exactly* 1.
+
+Spatial Proximity & Helpers
+
+   -
+
+   *Spatial Tie-Breaking:* If an anomaly is a distance-1 match to *multiple*
+   valid signatures, we can optionally use same-page bounding box centroid
+   distances to break the tie. Spatial proximity is *never* used to approve
+   a fold at a distance greater than 1.
+   -
+
+   *Analysis Helpers:* We are including read-only helpers like a 2D MDS
+   similarity map (for the UI's scatterplot) and a punctuation class
+   recommender that suggests groupings based on distance-1 punctuation swaps.
+
+Core Invariants to Preserve
+
+If you are tweaking the logic or helping developers on-board, please ensure
+these invariants are strictly upheld:
+
+   1.
+
+   *Purity:* cluster.py must remain completely pure (no side effects, disk,
+   or API imports).
+   2.
+
+   *Opt-In Abstraction:* Punctuation and digit-run abstractions must remain
+   default-empty. Every substitution is a deliberate, per-document claim.
+   3.
+
+   *Strict Token Distances:* token_edit_distance operates on whole tokens
+   only (e.g., <NUM> is atomic).
+   4.
+
+   *Strict Folding Rules:* fold_anomalies only folds at a distance of
+   exactly 1. Spatial logic is strictly for tie-breaking.
+   5.
+
+   *Fail-Safe Routes:* The /api/doc/{id}/clusters* routes must *never*
+   throw 500 errors; they must catch exceptions and return safe, empty
+   fallback structures.
+   6.
+
+   *Immutable Token Identity:* Token identities (page, id) must pass
+   through the clustering pipeline entirely unchanged.
+
+================================================================================
+
+=== [10] ID: 1a1ee52d5d116407 | Thread: 1a1ee52d5d116407 ===
+Date: Wed, 18 Nov 2026 05:02:18 -0600
+From: Manas <manas.sawant@gmail.com>
+To: "manas_sawant@bradycorp.com" <manas_sawant@bradycorp.com>
+Subject: Specs
+Body:
+
+I now have the full picture. Here's the specification.
+
+---
+
+# Spec: Structural-Signature Clustering (Pipeline + Review UI)
+
+## Purpose
+Group extracted OCR/text-layer strings by **shape** (not meaning) so a user
+can review a whole document's distinct label conventions (`MTR-101A`,
+`TB1:14`, `S03/00`...) without training data, find typos/OCR noise, and
+merge the same convention written with different punctuation.
+
+## Module boundaries
+- `app/cluster.py` — pure algorithm. No disk, no `app.store` import, no
+FastAPI. Dataclasses in, dataclasses/dicts out. This is the only file to
+touch to change clustering behavior.
+- `app/main.py` — thin HTTP wrapper: pulls tokens off a `Doc`, converts
+query params, calls into `cluster.py`, catches all exceptions (never 500 —
+this is an experimental analysis view).
+- `static/clusters.html` / `clusters.js` / `clusters.css` — standalone
+review page at `/doc/{id}/clusters`, independent of the main labeling UI
+(`app.js`). Every control just re-requests the API with new query params.
+
+## Data model
+
+```python
+ClusterInput(page: int, id: int, text: str, bbox: (x0,y0,x1,y1))   # input,
+PDF points
+ClusteredToken(page, id, text, bbox, sig_tuple, signature: str,
+               frequency: int, is_anomaly: bool,
+               resolution: "primary"|"folded"|"anomaly",
+               folded_into: str, folded_via: "text"|"spatial"|"")
+```
+`signature` is `"".join(sig_tuple)` — a display string. `sig_tuple` is the
+grouping key and is excluded from `repr`.
+
+## Pipeline stages
+
+### Stage 0 — `normalize_ocr_punctuation(tag, punc_map)`
+Character-level substitution applied **before** tokenizing (e.g. `_` →
+`-`). Default map is empty — no substitution is ever assumed; a character
+can be a real separator on one sheet and OCR noise on another, so this must
+be requested per document.
+
+### Stage 1 — `extract_dynamic_signature(tag, strict_lengths=False,
+punct_classes=None)`
+Tokenize with `re.findall(r"[A-Za-z]+|[0-9]+|[^A-Za-z0-9]", tag.strip())`,
+then map each token:
+- digit run → `<NUM>` (or `<NUM:len>` if `strict_lengths`)
+- punctuation char present as a key in `punct_classes` →
+`<{punct_classes[char]}>` (opt-in; lets e.g. `-` and `:` share a
+placeholder)
+- everything else → `token.upper()`
+- empty/non-str input → `("<EMPTY>",)`
+
+Punctuation stays as individual atomic tokens by default (never collapsed
+to a generic placeholder), so `TB1:14` and `TB1-14` are distinct signatures
+unless the caller opts into `punct_classes`.
+
+`cluster_tokens(items, min_support=2, strict_lengths=False, punc_map=None,
+punct_classes=None)` runs Stage 0 + 1 over every item, counts frequency per
+signature, and marks `resolution="anomaly"` / `is_anomaly=True` when
+`frequency < min_support`, else `"primary"`.
+
+### Stage 2 (opt-in) — `fold_anomalies(clustered, min_support=2,
+use_spatial=False, spatial_strength=0.5)`
+In-place, touches only rows already `"anomaly"`.
+1. Build `valid` (frequency ≥ min_support) and `anomalous` signature sets.
+2. For each anomalous signature, compute `token_edit_distance` (whole-token
+Levenshtein — one edit = insert/delete/substitute one whole token, never
+inside a token, so it never reaches inside `<NUM>`) to every valid
+signature.
+3. Fold **only** if the minimum distance is exactly 1.
+4. If exactly one valid signature is at distance 1 → fold into it,
+`folded_via="text"`.
+5. If more than one tie at distance 1:
+   - `use_spatial=False` (default): leave unresolved.
+   - `use_spatial=True`: break the tie by same-page bbox centroid distance
+(`_spatial_closeness`, 1/(1+d/150pt)). Cross-page candidates for a given
+anomaly token score 0, never "unknown". Only resolves if the best
+candidate's closeness lead over the runner-up exceeds `(1 -
+spatial_strength) * 0.3`; `spatial_strength=1` settles on any lead, `0`
+demands the full gap. Sets `folded_via="spatial"`.
+6. A fold sets `resolution="folded"`, `is_anomaly=False`,
+`folded_into=parent_signature`.
+
+Spatial proximity is **only** used to break a distance-1 tie — never to
+approve a fold at distance > 1.
+
+### Analysis helpers (no mutation)
+- `signature_similarity_map(clustered)` — one point per distinct signature,
+2D MDS (`sklearn.manifold.MDS`, precomputed dissimilarity = pairwise
+`token_edit_distance`) over all distinct signatures, O(n²) in
+distinct-signature count. `n<2` → trivial `(0,0)` points. Returns
+`[{signature, frequency, x, y}]` sorted by frequency desc. Drives the "Map"
+tab.
+- `suggest_punct_classes(clustered, limit=20)` — advisory only, never
+mutates. Among **already-valid** (non-anomalous) signatures, finds pairs of
+equal length differing in exactly one position where that position is a
+punctuation token on both sides (never a letter-run or `<NUM>`). Ranked by
+combined frequency, capped at `limit`. Feeds the UI's "suggest"
+punctuation-class button.
+- `punc_collisions(items, candidates, min_support, strict_lengths)` —
+previews, for each candidate Stage-0 substitution, how many valid
+signatures exist before/after and which ones would collapse into each other
+— without applying it.
+
+## HTTP layer (`app/main.py`)
+
+`_cluster_items(doc, roi_only, custom_roi=None)` gathers `ClusterInput`s
+from every already-extracted page of a `Doc`. If `roi_only`: restrict to
+tokens whose bbox center falls inside either a user-drawn `custom_roi`
+(same box reused on every page) or the auto-detected `roi_mod.page_roi(pd)`
+per page, with a 2pt pad so a token sitting on the frame line doesn't
+flip-flop.
+
+Routes (all GET, all wrapped in try/except → safe empty-result fallback,
+logged via `log.exception`):
+- `/api/doc/{id}/clusters` — params: `min_support, strict_lengths, fold,
+punc_map, use_spatial, spatial_strength, punct_classes, roi_only,
+custom_roi`. Runs Stage 1 (+ Stage 2 if `fold`). Returns `{tokens:
+[ClusteredToken.to_dict()...], signatures: [{signature, frequency,
+resolution, folded_into, folded_via}, ...]}` sorted by frequency desc.
+- `/api/doc/{id}/clusters/similarity-map` — same clustering params minus
+fold; returns `{points: [...]}`.
+- `/api/doc/{id}/clusters/punct-suggestions` — same params; returns
+`{suggestions: [...]}`.
+- `/api/doc/{id}/clusters/punc-check` — params `candidates, min_support,
+strict_lengths`; returns the raw `punc_collisions` dict.
+- `/doc/{id}/clusters` — serves `static/clusters.html`.
+
+`_parse_punc_map("_:-,~:-")` → `{"_": "-", "~": "-"}`, malformed pairs
+silently dropped. `_parse_roi("x0,y0,x1,y1")` → 4-tuple or `None` on any
+parse failure — both degrade silently, never raise.
+
+## Front-end (`static/clusters.js`)
+
+Single global state object `Z`. On load: fetch doc meta, render page 0, run
+clustering with defaults.
+
+- **Parameters panel**: min support, strict lengths, ROI-only checkbox +
+"draw custom ROI" drag tool (sets `Z.customRoi`, PDF points, overrides
+auto-ROI for every page), fold-anomalies checkbox gating a spatial-tiebreak
+checkbox + strength slider, punctuation-map text field with a "check"
+preview button (`punc-check`), punctuation-classes text field with a
+"suggest" button that lists advisory pairs (toggle-able into/out of the
+field as `char:GRPn` entries), and a "Run clustering" button. Any param
+change (`change` events on the listed inputs) auto-reruns.
+- Clustering result renders: overlay rectangles on the page image (`<rect
+class="cl {resolution}">`), color-coded by resolution
+(green=grouped/primary, amber-ish "sug" for folded, red/neg for anomaly —
+matches the project's CLAUDE.md color convention), a checklist of
+signatures with frequency, a resolution filter
+(all/grouped/folded/anomaly), "this page only" toggle,
+click-to-highlight-and-jump, and CSV export of all
+currently-selected/visible tokens.
+- **Map tab**: calls `/similarity-map`, renders an SVG scatter (point size
+& opacity = log-scaled frequency), click jumps back to Page view and
+selects that signature.
+- Caches: `Z.mapKey` invalidated whenever clustering params change, so the
+Map tab only refetches when stale.
+- "extract all pages" button walks every page calling the normal
+`/api/doc/{id}/page/{n}` extraction endpoint (OCR where needed) before
+re-running clustering, so counts are never partial.
+
+## Invariants a new dev must preserve
+1. `app/cluster.py` stays pure — no disk/store access, no FastAPI imports.
+2. Punctuation and digit-run abstraction are both opt-in/default-empty —
+never assume a global substitution; a `punc_map`/`punct_classes` entry is a
+per-document, deliberate claim.
+3. `token_edit_distance` operates over whole tokens, never characters
+inside a token (`<NUM>` is atomic).
+4. `fold_anomalies` only ever folds at edit distance exactly 1, and only
+touches rows already flagged anomaly; spatial proximity only breaks ties
+among distance-1 candidates, never approves a farther fold.
+5. `suggest_punct_classes` never mutates clustering — it's advisory,
+surfaced for the human to opt into via `punct_classes`.
+6. All three `/api/doc/{id}/clusters*` routes must never 500 — wrap in
+try/except and return an empty, typed shape on failure (same spirit as
+`/suggest`).
+7. Token identity (`page`, `id`) is preserved through clustering unchanged
+— clustering never renumbers or persists virtual ids.
+
+================================================================================
+
+=== [11] ID: 1a1ee2f6e084375c | Thread: 1a1a5da74ea9b3a5 ===
+Date: Wed, 18 Nov 2026 18:23:52 +0800
+From: Yama Ng <yama_ng@bradycorp.com>
+To: Emily Ralph <emily_ralph@bradycorp.com>, Manas Sawant <manas_sawant@bradycorp.com>, Julie McMahon <julie_mcmahon@bradycorp.com>
+Subject: Re: Future Automation Capacity Needs and material challenges -A6500/A5500/A6200
+Body:
+
+
+
+HI All,
+Pls refer to the attached file for the material challenge and capacity
+readiness for Wraptor.
+With the improved delivery date for the Ametek motor, we can build a full
+set of 43u Wraptors in Dec'26.
+Capacity readiness is as follows:[image: image.png]
+ January '27 -  We tentatively commit the output as 87u ( 25u full set, 62u
+built in subassembly, gated by Y4447764 ETA 21 Jan'27).  We will review
+again if we can build more than 87u in subassembly.
+
+Material challenge:
+Based on the capacity planned above, below are the high risk material
+challenges for the next 6 months.
+CMTI - With the improvement of the Ametek motor of Y455539, this gear motor
+needs to be pulled in to complete a full set.
+Dynatect - Delivery commitment remains the same  , with a 1-month gap.
+Expected shortage on March'27
+Skygate -  Delivery commitment remains the same, with a 1-month gap. Expected
+shortage on April '27.
+
+Component Description Supplier Qty Per Model Loading impact
+(90u capacity monthly) Loading impact  ( 130u capacity monthly from Apr'27
+onwards) Concern Buyer Risk
+Y4447764 GEAR MOTOR, RIBBON REWIND, LFT CMTI PTE LTD 1 LFT,AQL Dec'27
+Jan'27 Long
+lead item from Ametek.
+475pcs ETA 21-Jan'27 TY high
+Y362495 CLUTCH,DRIVE ROLLER PULLEY,BACK,WAM,RC DYNATECT MANUFACTURING INC 1
+LFT,AQL March'27 March'27 High risk of delivery decommit from supplier
+180u 23Apr'27. Working on pull in WL high
+Y362449 CLUTCH,LABEL REWIND SPOOL,WAM,RC DYNATECT MANUFACTURING INC 1
+LFT,AQL March'27 March'27 High risk of delivery decommit from supplier
+180u ETA 23 Apr'27. Working on pull in WL high
+Y2346796 MOTOR-PULLEY ASSY,STEPPER, WRAPPER, WAM SKYGATE INTEGRATION SDN BHD
+1 LFT,AQL Jun'27 Apr'27 Main gated by the raw material Motor ( Sanyo
+Denki). Sanyo denki 's motor lead time stretch form 43wks to 49wks and
+demand increase from Wraptor. 500 ETA May'27. Work on pull in Queenie high
+
+
+Best Regards
+Yama Ng
+Assistant Planning Manager
+Printing Systems
+*Brady Corporation*
+Phone:  +604-8101657
+
+
+On Wed, Nov 4, 2026 at 5:18 PM Yama Ng <yama_ng@bradycorp.com> wrote:
+
+> HI Emily/ Julie / Manas,
+> Pls refer to the attached file for the material challenge capacity
+> readiness for Wraptor.
+>
+> For capacity readiness, we will lower our capacity and output for Wraptor
+> to 60-70u on Feb'26 to march'26 due to fasting months and few major public
+> holidays (Chinese New Year/Hari Raya Puasa). Majority of the operators is
+> Malay.  and OT is very subjective to the headcount availability during
+> these two months.
+>
+> [image: image.png]
+> Material challenge
+> In addition to the 58 units for the build in Nov'26, we can still build
+> 260 units of the A6500/A5500 base using the balance of on-hand
+> inventory and raw material delivery commitments.  We will have a supply gap
+> starting in March '27 onwards  The gated material in hight risk are listed
+> as below:
+> 1. 2 parts form from Dynatect - 1 month supply gap based on delivery
+> commitment. Wes will visit Dynatect .
+> 2. 1 part from Skygated -  1 month supply gap based on delivery
+> commitment. This is due to a gated raw material motor from Sanyo Denki (
+> lead time stretch). We are looking into MPN and will share the
+> contact/address to Wes shortly.
+> 3. 1 part from Solid Precision: unable to obtain shipment confirmation
+> from the supplier. Escalation is in progress.
+>
+> Build starting Jan'27 Build starting Jan'27
+> Component Description Supplier Qty Per Model Loading impact
+> (90u capacity monthly) Loading impact
+> (130u capacity monthly) Concern Buyer Risk
+> Y362495 CLUTCH,DRIVE ROLLER PULLEY,BACK,WAM,RC DYNATECT MANUFACTURING INC
+> 1 LFT,AQL Jun'27 March'27 High risk of delivery decommit from supplier
+> 180u 23Apr'27. Working on pull in WL high
+> Y362449 CLUTCH,LABEL REWIND SPOOL,WAM,RC DYNATECT MANUFACTURING INC 1
+> LFT,AQL Apr'27 March'27 High risk of delivery decommit from supplier
+> 180u ETA 23 Apr'27. Working on pull in WL high
+> Y2346796 MOTOR-PULLEY ASSY,STEPPER, WRAPPER, WAM SKYGATE INTEGRATION SDN
+> BHD 1 LFT,AQL Jun'27 Apr'27 Main gated by the raw material Motor ( Sanyo
+> Denki). Sanyo denki 's motor lead time stretch form 43wks to 49wks and
+> demand increase from Wraptor. 500 ETA May'27. Work on pull in Queenie high
+> Y362518 ASSY,SLIDER,JAW,UPPER,WAM,RC SOLID PRECISION ENGINEERING SDN BHD 2
+> LFT,AQL Apr'27 March'27 Problematic supplier, Always last minute decommit
+> the delivery commitment. Queenie high
+>
+>
+> For A6200, gated material is in high risk
+> 1. Hana - bare baord constraint. Quotation with Everstar s in progress.
+> 2. Kyocera - 2months supply gap. Working on pull-in; Kyocera can always
+> support partial delivery for the monthly build based on the past experience.
+>
+> Component Description Supplier Model Loading impact
+> Concern Buyer Risk
+> Y886271 PRINTHEAD,FUS,RC KYOCERA ASIA PACIFIC PTE LTD FUS,JNR,FLY Jan'27  Long
+> lead item from Kyocera. Sharing with M710,Allocated 120u for Nov and Dec'26
+> ETD to A6200.
+> 1350u ETA 5th March'27. working on pull in. WL High
+> Y4822076 PWA,WRAP SENSOR,JNR HANA MICROELECTRONICS PUBLIC CO., JNR Jan'27
+> -March'27 Chekcing for the bare quotation with Everstar Angela high
+>
+>
+> Best Regards
+> Yama Ng
+> Assistant Planning Manager
+> Printing Systems
+> *Brady Corporation*
+> Phone:  +604-8101657 <+60%204-810%201657>
+>
+>
+> On Wed, Oct 14, 2026 at 5:05 PM Yama Ng <yama_ng@bradycorp.com> wrote:
+>
+>> HI Emily/ Julie / Manas,
+>> Pls refer to the attached file for the material challenge for Wraptor.
+>>
+>> @Emily Ralph <emily_ralph@bradycorp.com>  Below is the total order for
+>> Wraptor ( Jul'26  - Dec'26)  breakdown by region .
+>> Pls review and provide the allocation for the Nov'26 build based on the
+>> availability quantity for motor (Y455539, 15u ETA 11/3).
+>> Model Description Plant  Jul'26 Sep'26 Oct'26 Nov'26 Dec'26 Grand Total
+>> Y4535020 WRAPTOR A6500 NA GH   52 47 86 81 266
+>> Y4535020 WRAPTOR A6500 NA Penang   1     5 6
+>> Y4535022 Wraptor A6500 EU Belgium     6 10 10 26
+>> Y4688655 A5500-NA-WIFI GH   2 20 14 1 37
+>> Y4688655 A5500-NA-WIFI Australia     2     2
+>> Y4688657 A5500-EU-WIFI Belgium       1 5 6
+>> Y4941471 A6500 Fiber Optic GH 18   7 43 42 110
+>> Y4941471 A6500 Fiber Optic Singapore   2       2
+>> Y5076204 A5500 Fiber Optic GH   4 6 3 11 24
+>> Y8593230 WRAPTOR A6500 NA China     2     2
+>> Y8593252 A6500 CHINA Fiber Optic China     10     10
+>> Grand Total     18 61 100 157 155 491
+>>
+>>
+>> Hi Jack/ Evelyn,
+>> Below is the material challenge for the Wraptor build. Can you please
+>> help look into this?
+>> Challenge:
+>> Hana: bare board issue (delivery commit delay)
+>> CPI: Potential resin shortage due to delivery decommit from Sabic.
+>> Dynatect - unable to obtain shipment delivery confirmation for the
+>> following POs.
+>> CMTI / Skygated: Long lead time for raw material; not flexible for
+>> pull-ins.
+>>
+>> Component Description Supplier Model Loading impact
+>> Risk Priority Challenge
+>> Y4824066 PWA, WIRE DETECT SENSOR, JNR HANA MICROELECTRONICS PUBLIC CO.,
+>> JNR Nov'26 high 1 Risk of Bare Board delivery . Checking quick turn
+>> quotation with new supplier, Everstar
+>> Y4822925 PWA,JAW SENSOR,JNR HANA MICROELECTRONICS PUBLIC CO., JNR Dec'26
+>> high 2 Potential Risk of Bare Board delivery . Working on pull in with
+>> supplier.
+>> Y886264 PWA,PRINTER SATELLITE,FUS,RC HANA MICROELECTRONICS PUBLIC CO.,
+>> FUS,JNR,FLY Nov'26 high 1 Risk of Bare Board delivery . Working on pull
+>> in with supplier.
+>> Y4681252th PWA, DRIVER, JNR HANA MICROELECTRONICS PUBLIC CO., JNR Nov'26
+>> high 1 Risk of Bare Board delivery . Checking quick turn quotation with
+>> new supplier, Everstar
+>> Y4681255 PWA, MAIN, WIFI, JNR HANA MICROELECTRONICS PUBLIC CO., JNR
+>> Nov'26 high 1 Risk of Bare Board delivery . Working on pull in with
+>> supplier.
+>> Y4743905 FRONT FACIA, JNR CPI (PENANG) SDN BHD JNR Dec'26 high 2 Sabic:
+>> CYLY-6600-BL281 order decommit, this is problematic manufacturer which CPI
+>> still work on pull in (impact Dec'26)
+>> Y4743906 MEDIA DOOR, JNR CPI (PENANG) SDN BHD JNR Dec'26 high 2 Sabic:
+>> CYLY-6600-BL281 order decommit, this is problematic manufacturer which CPI
+>> still work on pull in (impact Dec'26)
+>> Y4743908 LCD HOUSING , FRONT, JNR CPI (PENANG) SDN BHD JNR Jan'27
+>> -March'27 high 3 Sabic: CYLY-6600-GY341 order decommit, this is
+>> problematic manufacturer which CPI still work on pull in (impact Jan'27)
+>> Y4743909 UPPER HOUSING, JNR CPI (PENANG) SDN BHD JNR Dec'26 high 2 Sabic:
+>> CYLY-6600-BL281 order decommit, this is problematic manufacturer which CPI
+>> still work on pull in (impact Dec'26)
+>> Y4822076 PWA,WRAP SENSOR,JNR HANA MICROELECTRONICS PUBLIC CO., JNR Dec'26
+>> high 2 Risk of Bare Board delivery . Checking quick turn quotation with
+>> new supplier
+>> Y4826670 HOUSING, REWINDER, JNR CPI (PENANG) SDN BHD JNR Jan'27 -March'27
+>> high 3 Sabic: CYLY-6600-GY341 order decommit, this is problematic
+>> manufacturer which CPI still work on pull in (impact Jan'27)
+>> Y4847104 SUBASSY, LOWER HOUSING, JNR CPI (PENANG) SDN BHD JNR Dec'26 high
+>> 2 Sabic: CYLY-6600-BL281 order decommit, this is problematic
+>> manufacturer which CPI still work on pull in (impact Dec'26)
+>> Y5080753 HOUSING, THICK LCD DISPLAY, JNR CPI (PENANG) SDN BHD JNR Jan'27
+>> -March'27 high 3 Sabic: CYLY-6600-GY341 order decommit, this is
+>> problematic manufacturer which CPI still work on pull in (impact Jan'27)
+>> Y4447764 GEAR MOTOR, RIBBON REWIND, LFT CMTI PTE LTD LFT,AQL May'27 high
+>> 4 Long lead item from Ametek.
+>> Y455542 ASSY,SENSOR,PRINTER HOME,WAM,RC CMTI PTE LTD LFT,AQL May'27 high
+>> 4 Long lead item from Omron.continue to monitor
+>> Y455543 SUBASSY-RIBBON OUT SENSOR CMTI PTE LTD LFT,AQL Apr'27 high 4 Long
+>> lead item from Omron. Limited stock in open market.
+>> Y362230 CLUTCH,LABEL SUPPLY,WAM,RC DYNATECT MANUFACTURING INC LFT,AQL
+>> March'27 high 2 No delivery commit form Dynatect
+>> Y362495 CLUTCH,DRIVE ROLLER PULLEY,BACK,WAM,RC DYNATECT MANUFACTURING INC
+>> LFT,AQL March'27 high 2 No delivery commit form Dynatect
+>> Y362492 CLUTCH,LABEL DRIVE ROLLER,BACK,WAM,RC DYNATECT MANUFACTURING INC
+>> LFT,AQL March'27 high 2 No delivery commit form Dynatect
+>> Y362449 CLUTCH,LABEL REWIND SPOOL,WAM,RC DYNATECT MANUFACTURING INC
+>> LFT,AQL March'27 high 2 No delivery commit form Dynatect
+>> Y2346796 MOTOR-PULLEY ASSY,STEPPER, WRAPPER, WAM SKYGATE INTEGRATION SDN
+>> BHD LFT,AQL Feb'27 high 1 Main gated by the raw material Motor ( Sanyo
+>> Denki). Sanyo denki 's motor lead time stretch form 43wks to 49wks and
+>> demand increase from Wraptor. Current delivery commit : Mar'27 and May'27
+>>
+>>
+>>
+>>
+>> Best Regards
+>> Yama Ng
+>> Assistant Planning Manager
+>> Printing Systems
+>> *Brady Corporation*
+>> Phone:  +604-8101657 <+60%204-810%201657>
+>>
+>>
+>> On Tue, Oct 13, 2026 at 4:37 PM Yama Ng <yama_ng@bradycorp.com> wrote:
+>>
+>>> HI Emily,
+>>> Below is the average monthly forecast demand retrieved from the SAP
+>>> system, excluding APAC demand.
+>>> For capacity readiness, we can increase the capacity from 90 units to
+>>> 130 units monthly with overtime (OT) and hiring more people,
+>>> Regarding material readiness, a few gated materials are critical and
+>>> could potentially stop the continuous loading of the printer.  Let's talk
+>>> more about it tomorrow.
+>>>
+>>>
+>>>
+>>> FY27 Needs (Global Monthly)
+>>>
+>>>    - A6500 = 59 pcs/mo - Yama - average monthly demand 86u (ETD from
+>>>    Brady Pen Jan'27 - Jul'27)
+>>>    - A5500 = 9 pcs/mo -  Yama - average monthly demand 11u  (ETD from
+>>>    Brady Pen Jan'27 - Jul'27)
+>>>    - A6200 = 37 pcs/mo -   Yama - average monthly demand 56u (ETD from
+>>>    Brady Pen Jan'27 - Jul'27)
+>>>
+>>> FY28 Needs (Global Monthly)
+>>>
+>>>    - A6500/A6511 = 86 pcs/mo - Yama - average monthly demand 86u (ETD
+>>>    from  Brady Penang Aug'27 - Jul'28)
+>>>    - A5500/A5511 = 16 pcs/mo - Yama - average monthly demand 11u (ETD
+>>>    from  Brady Penang Aug'27 - Jul'28)
+>>>    - A6200/A6211 = 50 pcs/mo  - Yama - average monthly demand 52u  (ETD
+>>>    from  Brady Penang Aug'27 - Jul'28)
+>>>
+>>>
+>>>
+>>> Best Regards
+>>> Yama Ng
+>>> Assistant Planning Manager
+>>> Printing Systems
+>>> *Brady Corporation*
+>>> Phone:  +604-8101657 <+60%204-810%201657>
+>>>
+>>>
+>>> On Tue, Oct 13, 2026 at 5:53 AM Emily Ralph <emily_ralph@bradycorp.com>
+>>> wrote:
+>>>
+>>>> Hi Yama,
+>>>>
+>>>> I wanted to share my updated forecast with you to get your thoughts on
+>>>> global Wraptor needs for FY27 & FY28. We can discuss more at our Wednesday
+>>>> meeting, but lots of conversations happening here on how to "catch up"
+>>>> after the current supply chain disruptions are solved.
+>>>>
+>>>>
+>>>> https://docs.google.com/spreadsheets/d/1gQdcT-16yQQldY08JUimZI59Osq4GZG0/edit?usp=sharing&ouid=114669679504738298452&rtpof=true&sd=true
+>>>>
+>>>> FY27 Needs (Global Monthly)
+>>>>
+>>>>    - A6500 = 59 pcs/mo
+>>>>    - A5500 = 9 pcs/mo
+>>>>    - A6200 = 37 pcs/mo
+>>>>
+>>>> FY28 Needs (Global Monthly)
+>>>>
+>>>>    - A6500/A6511 = 86 pcs/mo
+>>>>    - A5500/A5511 = 16 pcs/mo
+>>>>    - A6200/A6211 = 50 pcs/mo
+>>>>
+>>>> *-> Do these global numbers align with trends that you've been seeing?*
+>>>>
+>>>> Anticipated A6500 Backlog @ GHO
+>>>> [image: image.png]
+>>>>
+>>>> Thanks!
+>>>> Emily
+>>>>
+>>>> *Emily Ralph*
+>>>> Sr. Product Manager
+>>>>
+>>>> *Brady Corporation*Mobile: 414-469-5865 <(414)%20469-5865>
+>>>>
+>>>
+
+================================================================================
+
+=== [14] ID: 1a1ed01f630c960a | Thread: 1a1eb32661e6ecf5 ===
+Date: Wed, 18 Nov 2026 12:54:13 +0800
+From: Rendy Fu <rendy_fu@bradycorp.com>
+To: Manas Sawant <manas_sawant@bradycorp.com>
+Subject: Re: Canceled event: Hal-Free Wrap Results @ Tue Nov 17, 2026 2pm - 2:30pm (CST) (Jessica Arenz)
+Body:
+
+Hi Manas, all,
+
+Can you share the photos and video with me?
+
+I will run a trial ourselves once we receive the samples. Will keep you
+posted.
+
+Below is my address:
+
+Rendy Fu
++86 13681833792
+
+Brady Investment Management (Shanghai) Co, .Ltd.
+
+Unit D, 2nd floor, Lujiazui Finance Plaza, No.1217 Dongfang Road
+
+Pudong District, Shanghai, P.R. China 200127
+
+
+In case you need the DHL account: 969191232
+
+Thanks for all your support!
+
+BR
+
+On Wed, Nov 18, 2026 at 11:49 AM Manas Sawant <manas_sawant@bradycorp.com>
+wrote:
+
+> Hi Jessica,
+>
+> Thanks. Let us proceed.
+>
+> @Rendy Fu <rendy_fu@bradycorp.com>  Please review the samples when you
+> receive them. As you will see in the images and video Colby sends, there is
+> some wrinkling, but this may be acceptable to the customer at this point.
+>
+> Best regards,
+> Manas
+>
+>
+> On Tue, Nov 17, 2026 at 2:28 PM Jessica Arenz <jessica_arenz@bradycorp.com>
+> wrote:
+>
+>> Hi Emily,
+>> While you were out, we managed to schedule Manas for a viewing. @Manas
+>> Sawant <manas_sawant@bradycorp.com> - Kindly reply all with your
+>> approval as discussed.
+>>
+>> @Colby Barker <colby_barker@bradycorp.com> -
+>> 1. Please send photos of the dowels and cables along with a video of the
+>> jamming to Emily and Manas.
+>> 2. Please reach out to Rendy for an address to send the cables and dowels
+>> from our lean lab work.
+>>
+>> @Tom Rex <tom_rex@bradycorp.com> Regarding the limited material we
+>> currently have (and Product Management request to have raw material here),
+>> how many more rolls should we request? (Please give us double the amount
+>> you need as requested by Manas)?
+>>
+>> @Manas Sawant <manas_sawant@bradycorp.com> / @Emily Ralph
+>> <emily_ralph@bradycorp.com> - If I missed anything or if you need
+>> anything else please let me know.
+>>
+>> Thanks!
+>>
+>> *Jessica Arenz, PMP®  (She/Her/Hers)*
+>> R&D Project Manager
+>> WID Materials & Process Engineering Coated Products
+>> *Brady Corporation*
+>> Office: 414-380-1812 <(414)%20380-1812>
+>> Mobile:  414-810-7408 <(414)%20810-7408>
+>>
+>>
+>> ---------- Forwarded message ---------
+>> From: Colby Barker <colby_barker@bradycorp.com>
+>> Date: Tue, Nov 17, 2026 at 2:04 PM
+>> Subject: Canceled event: Hal-Free Wrap Results @ Tue Nov 17, 2026 2pm -
+>> 2:30pm (CST) (Jessica Arenz)
+>> To: Jessica Arenz <jessica_arenz@bradycorp.com>
+>>
+>>
+>> Hal-Free Wrap Results
+>>
+>>
+>> This event has been canceled and removed from your calendar.
+>>
+>> Join with Google Meet <https://meet.google.com/qcg-ocbt-ava?hs=224>
+>>
+>> Meeting link
+>> meet.google.com/qcg-ocbt-ava
+>> <https://meet.google.com/qcg-ocbt-ava?hs=224>
+>> Join by phone(US) +1 470-242-8289 <+1-470-242-8289%3B817557794%23>
+>> PIN: 817557794
+>>
+>> More phone numbers <https://tel.meet/qcg-ocbt-ava?pin=7212217198341&hs=0>
+>> WhenTuesday Nov 17, 2026 ⋅ 2pm – 2:30pm (Central Time - Chicago)
+>> LocationCMD-1-Room-G (Gravotech) (3) [Google Meet Box]
+>> View map
+>> <https://www.google.com/maps/search/CMD-1-Room-G+%28Gravotech%29+%283%29+%5BGoogle+Meet+Box%5D?hl=en>
+>> Guests
+>> Colby Barker <colby_barker@bradycorp.com> - organizer
+>> Emily Ralph <emily_ralph@bradycorp.com>
+>> Krista Turnage <krista_turnage@bradycorp.com> - optional
+>> Jessica Arenz <jessica_arenz@bradycorp.com> - optional
+>>
+>> Invitation from Google Calendar <https://calendar.google.com/calendar/>
+>>
+>> You are receiving this email because you are subscribed to calendar
+>> notifications. To stop receiving these emails, go to Calendar settings
+>> <https://calendar.google.com/calendar/r/settings>, select this calendar,
+>> and change "Other notifications".
+>>
+>> Forwarding this invitation could allow any recipient to send a response
+>> to the organizer, be added to the guest list, invite others regardless of
+>> their own invitation status, or modify your RSVP. Learn more
+>> <https://support.google.com/calendar/answer/37135#forwarding>
+>>
+>
+
+-- 
+Rendy Fu
+Senior Product Manager
+Brady China
+Direct line：021-60137893
+Mobile：13681833792
+
+================================================================================
+
+=== [15] ID: 1a1ecd0738e310fb | Thread: 1a1ec7ce3524c717 ===
+Date: Tue, 17 Nov 2026 22:00:45 -0600
+From: Manas Sawant <manas_sawant@bradycorp.com>
+To: Emily Ralph <emily_ralph@bradycorp.com>
+Subject: Re: Wraptor builds @ GHO?
+Body:
+
+Thanks Emily.
+
+Could
+
+On Tue, Nov 17, 2026 at 8:29 PM Emily Ralph <emily_ralph@bradycorp.com> 
+wrote:
+
+> FYI 
+>
+>
+> *Emily Ralph*
+> Sr. Product Manager
+>
+> *Brady Corporation*Mobile: 414-469-5865 <(414)%20469-5865>
+>
+> ---------- Forwarded message ---------
+> From: Robb Smith <robb_smith@bradycorp.com>
+> Date: Tue, Nov 10, 2026 at 11:14 AM
+> Subject: Re: Wraptor builds @ GHO?
+> To: Emily Ralph <emily_ralph@bradycorp.com>
+> CC: Pius Mchomvu <pius_mchomvu@bradycorp.com>, Julie McMahon <
+> julie_mcmahon@bradycorp.com>
+>
+>
+> Good morning.
+>
+> This is something we have been curious about for quite some time. (Some of 
+> our Service & Repair Techs were amongst the assembly team that used to be 
+> at GH.
+>
+> Trying to brainstorm what a build of Wraptors would look like at GHO... 
+>
+>    - Do we still have the equipment needed to build Wraptors at GHO 
+>    (manufacturing jigs/fixtures, test equipment, etc.)
+>       - I know we have most, if not all available at GHO
+>    - Is the full BoM extended to GHO (i.e. could we procure components if 
+>    needed)
+>       - Parts procurement is amongst our greatest challenges for Service, 
+>       I anticipate the same issue for Assembly.
+>    - Do we have the people/skills needed to build at GHO?
+>       - Yes, we absolutely do, and they are expensive. (Obviously, we are 
+>       seeking ways to fulfill exceptional demand and a hit to the margin is a 
+>       long-term investment.)
+>    - Do we have the space to build at GHO?
+>       - Certainly some number could be built at GHO. I am not certain of 
+>       the scale, but I will find out more.
+>    - Do we have the time/labor to build at GHO (or how much would this 
+>    disrupt repairs)?
+>       - Strictly speaking, no. If we added headcount, it is possible, but 
+>    - How long would it take for 1 Wraptor build / what do we think we 
+>    could do in a week/month?
+>       - Will find out.
+>    - Do we even want to entertain building Wraptors at GHO?
+>       - I believe having the option has value.
+>    - Other comments/concerns?
+>
+>
+> On Tue, Nov 10, 2026 at 9:31 AM Emily Ralph <emily_ralph@bradycorp.com> 
+> wrote:
+>
+>> Hi Pius, 
+>>
+>> As we try to figure out creative strategies to boost our qty of Wraptor 
+>> builds once we get components in (currently line down in Penang), I was 
+>> asked to look into the possibility of building some QTY here at GHO as 
+>> well. 
+>>
+>> Trying to brainstorm what a build of Wraptors would look like at GHO... 
+>>
+>>    - Do we still have the equipment needed to build Wraptors at GHO 
+>>    (manufacturing jigs/fixtures, test equipment, etc.)
+>>    - Is the full BoM extended to GHO (i.e. could we procure components 
+>>    if needed)
+>>    - Do we have the people/skills needed to build at GHO?
+>>    - Do we have the space to build at GHO?
+>>    - Do we have the time/labor to build at GHO (or how much would this 
+>>    disrupt repairs)?
+>>    - How long would it take for 1 Wraptor build / what do we think we 
+>>    could do in a week/month?
+>>    - Do we even want to entertain building Wraptors in GHO?
+>>    - Other comments/concerns?
+>>
+>>
+>> Thanks!
+>> Emily
+>>  
+>> *Emily Ralph*
+>> Sr. Product Manager
+>>
+>> *Brady Corporation*Mobile: 414-469-5865 <(414)%20469-5865>
+>>
+>
+>
+> -- 
+>
+> Kind Regards,
+>
+>
+> Robb Smith
+>
+> *Manager of **Technical Service and Repair *
+>
+> Brady Corporation
+>
+> Phone: 414-438-6809 <(414)%20438-6809>
+>
+> Mobile: 414-813-8779 <(414)%20813-8779>
+>
+> Customer Support: 1-866-241-1397 <(866)%20241-1397>
+>
+> Technical Support: 1-800-643-8766 <(800)%20643-8766>
+>
+>
+> [image: Brady_Logo_Blue_Tall_No_Tagline.eps] 
+>
+>
+
+================================================================================
+
+=== [16] ID: 1a1eccfaf8f657b6 | Thread: 1a1ca4e84bce814e ===
+Date: Tue, 17 Nov 2026 21:59:56 -0600
+From: Manas Sawant <manas_sawant@bradycorp.com>
+To: Dustin Stumpf <dustin_stumpf@bradycorp.com>
+Subject: Re: Automation Supply Chain update
+Body:
+
+
+Dustin, we have raised the capacity concern with Penang. They are meeting
+internally to explore options as well. I hope to have an update this week.
+
+On Tue, Nov 17, 2026 at 3:34 PM Dustin Stumpf <dustin_stumpf@bradycorp.com>
+wrote:
+
+> Couple wild ideas...assuming we can actually get parts. Thoughts?
+>
+>    1. We previously moved Wraptor manufacturing from GHO to Penang. Is
+>    there opportunity for us to build some units in GHO in Feb/Mar to make
+>    up for the decrease from Penang while they are on holiday?
+>    2. IPS uses ODMs to manufacture many of their printers. Should we
+>    explore leveraging Venture (in Malaysia also) to manufacture additional
+>    wraptors?
+>
+>
+> Thanks,
+>
+> *Dustin Stumpf*
+> Director Global Product Management - Systems
+> 920-284-4684 <(920)%20284-4684>
+>
+>
+> On Wed, Nov 11, 2026 at 8:19 AM Emily Ralph <emily_ralph@bradycorp.com>
+> wrote:
+>
+>> FYI - There's another variable that hasn't been factored in yet. If
+>> Clutch launches in October 2027, we will need time on the line for
+>> engineering builds & inventory build-up (some QTY of the final xx00 units &
+>> the new xx11 units) in advance of the launch. Evan & I are meeting w/ Julie
+>> today to work backwards towards some dates, but I'm concerned about Clutch
+>> timing given current line capacity.
+>>
+>> Thanks,
+>> Emily
+>>
+>> *Emily Ralph*
+>> Sr. Product Manager
+>>
+>> *Brady Corporation*Mobile: 414-469-5865 <(414)%20469-5865>
+>>
+>>
+>> On Wed, Nov 11, 2026 at 6:28 AM Manas Sawant <manas_sawant@bradycorp.com>
+>> wrote:
+>>
+>>> Dustin,
+>>>
+>>> Quick update.
+>>>
+>>> *Production Capacity Update:*
+>>> Penang updated their capacity schedule as follows: Note that the *Feb &
+>>> March capacity is reduced from 130 down to 60. *This was done to
+>>> accommodate the regional vacation schedule.
+>>> [image: image.png]
+>>>
+>>> The result of this update is:
+>>> - backlog accumulation gets worse (Feb 2027 -> May 2027)
+>>> - The analysis only covers Americas due to 70% demand from the region.
+>>>
+>>> Assuming we were on track for the original target of 130 units/month
+>>> starting in January, this capacity reduction would push $1.2M in revenue
+>>> out of FY Q3 and into FY Q4. We would still recover with the FY.
+>>>
+>>> *Build Status:*
+>>> - Penang is building 43 assemblies in Decemember to support the January
+>>> plan.
+>>>
+>>> *Supply Chain Status:*
+>>> *- Dynatect (clutch):* Wes Block met with Dynatect. Long lead time
+>>> parts are arriving and Dynatect is working on acceleration options. They
+>>> have requested 6 or 12 month blanket PO's, and possibly a MSA to cover
+>>> inventory in case of demand shifts.
+>>>
+>>> *Actions:*
+>>> - I will discuss options with Penang to maintain the available capacity
+>>> per original schedule, assuming raw materials will arrive in time.
+>>>
+>>>
+>>>
+>>> [image: image.png]
+>>>
+>>
+
+================================================================================
+
+=== [17] ID: 1a1eccd490739fe7 | Thread: 1a1ea60aa0d0b0aa ===
+Date: Tue, 17 Nov 2026 21:57:18 -0600
+From: Manas Sawant <manas_sawant@bradycorp.com>
+To: Dustin Stumpf <dustin_stumpf@bradycorp.com>
+Subject: Re: Loftware acquires Seagull Scientific
+Body:
+
+
+Agree Dustin. I am digging into this.
+
+On Tue, Nov 17, 2026 at 10:39 AM Dustin Stumpf <dustin_stumpf@bradycorp.com>
+wrote:
+
+> Manas and Brian,
+>
+> Loftware just announced its acquisition of Seagull Scientific (BarTender).
+> This acquisition significantly shakes up our software competitive
+> landscape. You can read about it here:
+> https://www.loftware.com/resources/seagull-bartender-acquisition
+>
+>
+>
+> [image: image.png]
+>
+>
+> Thanks,
+>
+> *Dustin Stumpf*
+> Director Global Product Management - Systems
+> 920-284-4684 <(920)%20284-4684>
+>
+
+================================================================================
+
+=== [18] ID: 1a1ecc5b3f1bb092 | Thread: 1a1eb32661e6ecf5 ===
+Date: Tue, 17 Nov 2026 21:49:01 -0600
+From: Manas Sawant <manas_sawant@bradycorp.com>
+To: Jessica Arenz <jessica_arenz@bradycorp.com>, Rendy Fu <rendy_fu@bradycorp.com>
+Subject: Re: Canceled event: Hal-Free Wrap Results @ Tue Nov 17, 2026 2pm - 2:30pm (CST) (Jessica Arenz)
+Body:
+
+Hi Jessica,
+
+Thanks. Let us proceed.
+
+@Rendy Fu <rendy_fu@bradycorp.com>  Please review the samples when you
+receive them. As you will see in the images and video Colby sends, there is
+some wrinkling, but this may be acceptable to the customer at this point.
+
+Best regards,
+Manas
+
+
+On Tue, Nov 17, 2026 at 2:28 PM Jessica Arenz <jessica_arenz@bradycorp.com>
+wrote:
+
+> Hi Emily,
+> While you were out, we managed to schedule Manas for a viewing. @Manas
+> Sawant <manas_sawant@bradycorp.com> - Kindly reply all with your approval
+> as discussed.
+>
+> @Colby Barker <colby_barker@bradycorp.com> -
+> 1. Please send photos of the dowels and cables along with a video of the
+> jamming to Emily and Manas.
+> 2. Please reach out to Rendy for an address to send the cables and dowels
+> from our lean lab work.
+>
+> @Tom Rex <tom_rex@bradycorp.com> Regarding the limited material we
+> currently have (and Product Management request to have raw material here),
+> how many more rolls should we request? (Please give us double the amount
+> you need as requested by Manas)?
+>
+> @Manas Sawant <manas_sawant@bradycorp.com> / @Emily Ralph
+> <emily_ralph@bradycorp.com> - If I missed anything or if you need
+> anything else please let me know.
+>
+> Thanks!
+>
+> *Jessica Arenz, PMP®  (She/Her/Hers)*
+> R&D Project Manager
+> WID Materials & Process Engineering Coated Products
+> *Brady Corporation*
+> Office: 414-380-1812 <(414)%20380-1812>
+> Mobile:  414-810-7408 <(414)%20810-7408>
+>
+>
+> ---------- Forwarded message ---------
+> From: Colby Barker <colby_barker@bradycorp.com>
+> Date: Tue, Nov 17, 2026 at 2:04 PM
+> Subject: Canceled event: Hal-Free Wrap Results @ Tue Nov 17, 2026 2pm -
+> 2:30pm (CST) (Jessica Arenz)
+> To: Jessica Arenz <jessica_arenz@bradycorp.com>
+>
+>
+> Hal-Free Wrap Results
+>
+>
+> This event has been canceled and removed from your calendar.
+>
+> Join with Google Meet <https://meet.google.com/qcg-ocbt-ava?hs=224>
+>
+> Meeting link
+> meet.google.com/qcg-ocbt-ava <https://meet.google.com/qcg-ocbt-ava?hs=224>
+> Join by phone(US) +1 470-242-8289 <+1-470-242-8289%3B817557794%23>
+> PIN: 817557794
+>
+> More phone numbers <https://tel.meet/qcg-ocbt-ava?pin=7212217198341&hs=0>
+> WhenTuesday Nov 17, 2026 ⋅ 2pm – 2:30pm (Central Time - Chicago)
+> LocationCMD-1-Room-G (Gravotech) (3) [Google Meet Box]
+> View map
+> <https://www.google.com/maps/search/CMD-1-Room-G+%28Gravotech%29+%283%29+%5BGoogle+Meet+Box%5D?hl=en>
+> Guests
+> Colby Barker <colby_barker@bradycorp.com> - organizer
+> Emily Ralph <emily_ralph@bradycorp.com>
+> Krista Turnage <krista_turnage@bradycorp.com> - optional
+> Jessica Arenz <jessica_arenz@bradycorp.com> - optional
+>
+> Invitation from Google Calendar <https://calendar.google.com/calendar/>
+>
+> You are receiving this email because you are subscribed to calendar
+> notifications. To stop receiving these emails, go to Calendar settings
+> <https://calendar.google.com/calendar/r/settings>, select this calendar,
+> and change "Other notifications".
+>
+> Forwarding this invitation could allow any recipient to send a response to
+> the organizer, be added to the guest list, invite others regardless of
+> their own invitation status, or modify your RSVP. Learn more
+> <https://support.google.com/calendar/answer/37135#forwarding>
+>
+
+================================================================================
+
+=== [19] ID: 1a1ec8ebec57245f | Thread: 1a1e4e7f820b13f6 ===
+Date: Wed, 18 Nov 2026 10:48:21 +0800
+From: Rendy Fu <rendy_fu@bradycorp.com>
+To: Dustin Stumpf <dustin_stumpf@bradycorp.com>
+Subject: Re: Asia Trip - Systems & Software Follow Ups
+Body:
+
+Hi Dustin,
+
+I think you should already known. But still want to share it with you.
+
+*Loftware has agreed to acquire Seagull Software, the developer of the
+widely used BarTender enterprise labeling and supply chain traceability
+platform. *
+
+https://www.loftware.com/resources/press-release/2026/seagull-software-acquisition
+
+So Loftware is now the major software provider.
+
+Thanks!
+
+BR
+
+On Tue, Nov 17, 2026 at 6:11 PM Rendy Fu <rendy_fu@bradycorp.com> wrote:
+
+> Hi Dustin,
+>
+> Here are my answers to your questions.
+>
+> BBP12: You heard rumors that TSC will soon obsolete the printer we private
+> label for the BBP12. Share contact details for whom you heard this from.
+> We work with the TSC Tianjin plant directly. For the BBP12 printers,
+> Brady China directly orders from TSC Tianjin. The TSC key account sales
+> manager is Fred Bian.
+> Early this calendar year, we were told that Brady US was working with TSC
+> on a private label for the new generation clamshell printer.  We were
+> advised to spare the BBP12 printer because TSC won't continue the BBP12
+> once the new private label unit is ready.
+>
+> i7100 print heads: You mentioned TSC 600 dpi printers now use Toshiba
+> print heads. Where did you heard this from?
+> I heard from our technical support colleague, Mason Shih. He worked for
+> TSC for seven more years. He is a very experienced technical support
+> professional. We recruited him about 8 months ago, and he is now based in
+> Taiwan.
+>
+> i7500: CIGtech shared that our i7500 is missing some ZPL commands and
+> needs a better open core material printing experience. Which specific
+> commands are missing?  Define "better open core experience".
+> As we saw in the CIGtech plant, the customer is using many third-party
+> labels. And a significant portion of these labels are provided by their
+> customers, such as the BPS label from Cisco. Therefore, the i75 custom
+> label is not an option.
+>
+> The label size is very small and Cisco has specified the printing
+> template for that label. One of the difficulties is printing a 1D barcode
+> within the specific label area, ensuring the barcode is centered within
+> that area. No obvious displacement of labels up, down, left, or right. Using
+> the ZT-610 is acceptable; the qualified rate is about 99%.
+>
+> We have tried the i7500 and i7100. The i7500 is totally unable to handle
+> this. The i7100 recorded a much lower qualified rate.
+> CIGtech wants the rate to be 99.5% or even higher. As you already
+> understand, the 99.5% qualified rate is the bottom line of the China
+> industrial standard rate.
+>
+> We still have this opportunity. I will work with our pre-sales team to try
+> E68. If we solve this issue, we can replace all the ZT-610s, which is
+> another dozen of printers. Will keep you posted.
+>
+> i7500 Driver: Jabil shared that our driver has Loftware gaps. What ZPL
+> commands are missing?  What specific gaps does our i7500 driver have with
+> Loftware?
+> Loftware, Bartender, or CodeSoft—these types of label editor software use
+> two methods to be compatible with barcode printers.
+>
+> 1) The most common way is using the drivers built-in the software. It
+> named "Loftware NiceLabel Drivers" under Loftware/Nicelabel. Loftware works
+> with printer manufacturers to merge the printer drivers into Loftware
+> NiceLabel Drivers. It is the most recommended way, resulting in almost Zero
+> errors.
+> I heard we are working with Teklynx to add the i7500 driver into CodeSoft,
+> but it's not ready yet. However, we do not have any plans for Bartender or
+> Loftware.
+>
+> 2) Window driver. It is not the recommended way. In many cases, the
+> page/print parameters of the label editor software (Loftware, Bartender,
+> CodeSoft) conflict with the underlying settings of the Windows driver. It
+> will cause errors including content deviation, incomplete printing, extra
+> blank pages, jagged barcodes, distorted or garbled text, missing
+> printing, lagging, or data retention during continuous printing, etc.
+> Jabil case refers to this issue. Jabil's MES system is tightly bound to
+> Loftware; I was told Loftware made many custom modifications for Jabil. These
+> customizations involve multiple code-level modifications, which make it
+> even more difficult for our printers.
+> But if the region can get quick problem-solving from the NA software team,
+> then it won't be a big problem.
+>
+> ZT411: The PM46 launching in July could be a printer option to compete
+> against the ZT411. Please share your MRD draft for a ZT411 competitor so I
+> can review it with Dana Haulica from IPS.
+> I am still working on the MRD and BC. I will share it with you once
+> complete.
+>
+> Verification: We heard the need to verify small labels (3x3mm) and small
+> 2D barcodes (2x2mm). What is the largest label size your market desires to
+> verify? Share E68 CIS verification specs.
+>
+> Let me know if there is other info you need from me.
+>
+> Thanks!
+>
+> BR
+>
+> On Mon, Nov 16, 2026 at 11:09 PM Dustin Stumpf <
+> dustin_stumpf@bradycorp.com> wrote:
+>
+>> Rendy,
+>> During my visit I documented the following items that I hope you can
+>> follow-up on for me:
+>>
+>>    - *BBP12*: You heard rumors that TSC will soon obsolete the printer
+>>    we private label for the BBP12. Share contact details for whom you
+>>    heard this from.
+>>    - *i7100 print heads*: You mentioned TSC 600 dpi printers now use
+>>    Toshiba print heads. Where did you heard this from?
+>>    - *i7500*: CIGtech shared that our i7500 is missing some ZPL commands
+>>    and needs a better open core material printing experience. Which
+>>    specific commands are missing?  Define "better open core experience".
+>>    - *i7500 Driver*: Jabil shared that our driver has Loftware gaps.
+>>    What ZPL commands are missing?  What specific gaps does our i7500
+>>    driver have with Loftware?
+>>    - *ZT411*: The PM46 launching in July could be a printer option to
+>>    compete against the ZT411. Please share your MRD draft for a ZT411
+>>    competitor so I can review it with Dana Haulica from IPS.
+>>    - *Verification*: We heard the need to verify small labels (3x3mm)
+>>    and small 2D barcodes (2x2mm). What is the largest label size your
+>>    market desires to verify? Share E68 CIS verification specs.
+>>
+>>
+>> Manas,
+>> Here are a couple of items for you related to software and automation:
+>>
+>>    - *Verification*: Some customers will prefer to design their labels
+>>    using Bartender, Codesoft, Nicelabel, or ZPL. Should we accommodate
+>>    these in our verification software workflow? If so, how?
+>>    - *AI Deep Learning: *Jabil chose a competitor verification solution
+>>    by asking (1) what the accuracy of the solution is, and (2) whether it
+>>    offers AI Deep Learning to improve accuracy over time (e.g., distinguishing
+>>    0 from O). Please consider this for our SW offering.
+>>    - *Open Core Wraptor*: Molex uses ~50 local open core Wraptors that
+>>    sell for ~$9,000. It wraps 0.4 - 12mm OD cables using the standard jaw. You
+>>    can swap a different jaw to wrap cables up to 20mm OD. How should we
+>>    compete against this offering?
+>>
+>>
+>>
+>> Thanks!
+>>
+>> *Dustin Stumpf*
+>> Director of Global Product Management - Systems & Software
+>> 920-284-4684
+>>
+>
+>
+> --
+> Rendy Fu
+> Senior Product Manager
+> Brady China
+> Direct line：021-60137893 <021%206013%207893>
+> Mobile：13681833792 <136%208183%203792>
+>
+
+
+-- 
+Rendy Fu
+Senior Product Manager
+Brady China
+Direct line：021-60137893
+Mobile：13681833792
+
+================================================================================
+
+=== [20] ID: 1a1ec7ce3524c717 | Thread: 1a1ec7ce3524c717 ===
+Date: Tue, 17 Nov 2026 20:29:17 -0600
+From: Emily Ralph <emily_ralph@bradycorp.com>
+To: Manas Sawant <manas_sawant@bradycorp.com>
+Subject: Fwd: Wraptor builds @ GHO?
+Body:
+
+FYI
+
+
+*Emily Ralph*
+Sr. Product Manager
+
+*Brady Corporation*Mobile: 414-469-5865
+
+---------- Forwarded message ---------
+From: Robb Smith <robb_smith@bradycorp.com>
+Date: Tue, Nov 10, 2026 at 11:14 AM
+Subject: Re: Wraptor builds @ GHO?
+To: Emily Ralph <emily_ralph@bradycorp.com>
+CC: Pius Mchomvu <pius_mchomvu@bradycorp.com>, Julie McMahon <
+julie_mcmahon@bradycorp.com>
+
+
+Good morning.
+
+This is something we have been curious about for quite some time. (Some of
+our Service & Repair Techs were amongst the assembly team that used to be
+at GH.
+
+Trying to brainstorm what a build of Wraptors would look like at GHO...
+
+   - Do we still have the equipment needed to build Wraptors at GHO
+   (manufacturing jigs/fixtures, test equipment, etc.)
+      - I know we have most, if not all available at GHO
+   - Is the full BoM extended to GHO (i.e. could we procure components if
+   needed)
+      - Parts procurement is amongst our greatest challenges for Service, I
+      anticipate the same issue for Assembly.
+   - Do we have the people/skills needed to build at GHO?
+      - Yes, we absolutely do, and they are expensive. (Obviously, we are
+      seeking ways to fulfill exceptional demand and a hit to the margin is a
+      long-term investment.)
+   - Do we have the space to build at GHO?
+      - Certainly some number could be built at GHO. I am not certain of
+      the scale, but I will find out more.
+   - Do we have the time/labor to build at GHO (or how much would this
+   disrupt repairs)?
+      - Strictly speaking, no. If we added headcount, it is possible, but
+   - How long would it take for 1 Wraptor build / what do we think we could
+   do in a week/month?
+      - Will find out.
+   - Do we even want to entertain building Wraptors at GHO?
+      - I believe having the option has value.
+   - Other comments/concerns?
+
+
+On Tue, Nov 10, 2026 at 9:31 AM Emily Ralph <emily_ralph@bradycorp.com>
+wrote:
+
+> Hi Pius,
+>
+> As we try to figure out creative strategies to boost our qty of Wraptor
+> builds once we get components in (currently line down in Penang), I was
+> asked to look into the possibility of building some QTY here at GHO as
+> well.
+>
+> Trying to brainstorm what a build of Wraptors would look like at GHO...
+>
+>    - Do we still have the equipment needed to build Wraptors at GHO
+>    (manufacturing jigs/fixtures, test equipment, etc.)
+>    - Is the full BoM extended to GHO (i.e. could we procure components if
+>    needed)
+>    - Do we have the people/skills needed to build at GHO?
+>    - Do we have the space to build at GHO?
+>    - Do we have the time/labor to build at GHO (or how much would this
+>    disrupt repairs)?
+>    - How long would it take for 1 Wraptor build / what do we think we
+>    could do in a week/month?
+>    - Do we even want to entertain building Wraptors in GHO?
+>    - Other comments/concerns?
+>
+>
+> Thanks!
+> Emily
+>
+> *Emily Ralph*
+> Sr. Product Manager
+>
+> *Brady Corporation*Mobile: 414-469-5865 <(414)%20469-5865>
+>
+
+
+-- 
+
+Kind Regards,
+
+
+Robb Smith
+
+*Manager of **Technical Service and Repair *
+
+Brady Corporation
+
+Phone: 414-438-6809
+
+Mobile: 414-813-8779
+
+Customer Support: 1-866-241-1397
+
+Technical Support: 1-800-643-8766
+
+
+[image: Brady_Logo_Blue_Tall_No_Tagline.eps]
+
+================================================================================
+
+=== [21] ID: 1a1eb6ea7f32931b | Thread: 1a1ca4e84bce814e ===
+Date: Tue, 17 Nov 2026 15:34:06 -0600
+From: Dustin Stumpf <dustin_stumpf@bradycorp.com>
+To: Emily Ralph <emily_ralph@bradycorp.com>
+Subject: Re: Automation Supply Chain update
+Body:
+
+
+Couple wild ideas...assuming we can actually get parts. Thoughts?
+
+   1. We previously moved Wraptor manufacturing from GHO to Penang. Is
+   there opportunity for us to build some units in GHO in Feb/Mar to make
+   up for the decrease from Penang while they are on holiday?
+   2. IPS uses ODMs to manufacture many of their printers. Should we
+   explore leveraging Venture (in Malaysia also) to manufacture additional
+   wraptors?
+
+
+Thanks,
+
+*Dustin Stumpf*
+Director Global Product Management - Systems
+920-284-4684
+
+
+On Wed, Nov 11, 2026 at 8:19 AM Emily Ralph <emily_ralph@bradycorp.com>
+wrote:
+
+> FYI - There's another variable that hasn't been factored in yet. If Clutch
+> launches in October 2027, we will need time on the line for engineering
+> builds & inventory build-up (some QTY of the final xx00 units & the new
+> xx11 units) in advance of the launch. Evan & I are meeting w/ Julie today
+> to work backwards towards some dates, but I'm concerned about Clutch timing
+> given current line capacity.
+>
+> Thanks,
+> Emily
+>
+> *Emily Ralph*
+> Sr. Product Manager
+>
+> *Brady Corporation*Mobile: 414-469-5865 <(414)%20469-5865>
+>
+>
+> On Wed, Nov 11, 2026 at 6:28 AM Manas Sawant <manas_sawant@bradycorp.com>
+> wrote:
+>
+>> Dustin,
+>>
+>> Quick update.
+>>
+>> *Production Capacity Update:*
+>> Penang updated their capacity schedule as follows: Note that the *Feb &
+>> March capacity is reduced from 130 down to 60. *This was done to
+>> accommodate the regional vacation schedule.
+>> [image: image.png]
+>>
+>> The result of this update is:
+>> - backlog accumulation gets worse (Feb 2027 -> May 2027)
+>> - The analysis only covers Americas due to 70% demand from the region.
+>>
+>> Assuming we were on track for the original target of 130 units/month
+>> starting in January, this capacity reduction would push $1.2M in revenue
+>> out of FY Q3 and into FY Q4. We would still recover with the FY.
+>>
+>> *Build Status:*
+>> - Penang is building 43 assemblies in Decemember to support the January
+>> plan.
+>>
+>> *Supply Chain Status:*
+>> *- Dynatect (clutch):* Wes Block met with Dynatect. Long lead time parts
+>> are arriving and Dynatect is working on acceleration options. They have
+>> requested 6 or 12 month blanket PO's, and possibly a MSA to cover inventory
+>> in case of demand shifts.
+>>
+>> *Actions:*
+>> - I will discuss options with Penang to maintain the available capacity
+>> per original schedule, assuming raw materials will arrive in time.
+>>
+>>
+>>
+>> [image: image.png]
+>>
+>
+
+================================================================================
+
+=== [29] ID: 1a1eb0621d483c39 | Thread: 1a1eb0621d483c39 ===
+Date: Tue, 17 Nov 2026 19:39:53 +0000
+From: Gemini <gemini-notes@google.com>
+To: manas_sawant@bradycorp.com
+Subject: Notes: “BWS CLI | Prototype” Nov 17, 2026
+Body:
+
+Notes from “BWS CLI | Prototype”
+
+These notes have been sent to invited guests in your organization and can  
+be edited for accuracy.
+
+
+Open meeting notes
+
+
+The content was auto-generated on November 17, 2026, 1:38 PM CST and may  
+contain errors.
+
+
+Quick Notes
+
+
+AI-driven BWS file generation and workflow
+
+Ben developed a CLI tool leveraging AI to convert images into JSON scripts  
+for BWS file generation.
+The CLI tool extracts text and pictograms from source documents to build  
+native label files.
+Ben generated a database and a sample set of 50 label files as a proof of  
+concept.
+
+
+Printer memory constraints and label storage strategies
+
+Storing 3000 BWS files directly on the printer exceeds memory limits due to  
+existing assets.
+Generating label files dynamically using the CLI engine bypasses severe  
+hardware memory limitations.
+Teams can offer the generated label collections as downloadable packs  
+within BWS.
+
+
+Accessing SDS data and reference resources
+
+Teams can use the beaker 2.0 repository in octa dev to download SDS  
+documents for testing.
+The company can also obtain PDF exports from Velocity for real-world SDS  
+workflow testing.
+
+
+Suggested next steps
+
+
+
+[Devin Martens] Evaluate the AI label generation zip files: created by Ben  
+to determine production feasibility and share findings.
+
+[Devin Martens] Start getting some of these investigations into backlogs:  
+to track the new workflow and file conversion findings.
+
+[Unassigned] Work through the flash drive detection issue: to enable  
+creating and testing the batch of 3,000 BWS files.
+
+
+Meeting records Document Notes by Gemini
+
+
+Is the content of this email helpful?
+Not Useful Email Useful Email
+
+
+Google LLC, 1600 Ampitheatre Parkway, Mountain View, CA 94043, USA
+
+You have received this email because meeting artifacts were initiated in  
+Google Meet.
+
+
+
+================================================================================
+
+=== [30] ID: 1a1eaf7d7f49107d | Thread: 1a1cbba39dd70b96 ===
+Date: Tue, 17 Nov 2026 13:25:04 -0600
+From: Ryan Shortt <ryan_shortt@bradycorp.com>
+To: Marte De Alejandro <mdealejandro@rshughes.com>
+Subject: Re: Confirming Corning Reynosa Trip
+Body:
+
+Good afternoon Marte,
+
+
+
+I am replying on behalf of the Brady/Corning team to you.  We would like to
+first thank you for all of your hard work, cooperation, and communication
+with us thus far.  I would next point out that we have included Manas
+Sawant, the global product manager for the Brady Wraptor, on this email.
+If you recall, he will also be present for the meeting.  You should already
+have his passport information.  I’ll explain his presence further below
+when laying out the meeting agenda.
+
+ The agenda/purpose includes a few objectives.  The first is to understand
+Corning’s build process.  More specifically, we want to learn more about
+their labeling applications and potential needs.  Next, we would like to
+discuss any service gaps on the Wraptor machines.  This is where Manas
+comes into play.  His expertise will help navigate this portion of our
+visit.  Third, we want to go over material forecasting.  In doing so, we
+want to align with RS Hughes to level set expectations and understand how
+we can support the increase in demand, if applicable.  Lastly we want to
+get all user feedback as we go.
+
+Again, thank you so much for your efforts here.  If anyone feels I have
+missed something, please let me know.  Otherwise, if anyone has any
+questions, please let me know.
+
+On Mon, Nov 16, 2026 at 8:56 PM Marte De Alejandro <
+mdealejandro@rshughes.com> wrote:
+
+> Hi Daniel,
+>
+>
+>
+> Corning has agreed to meeting them this coming December 9th.
+>
+>
+>
+> Please confirm you and Ryan are the only USA citizens visiting with
+> Corning to begin drafting the sponsoring Mexico permit letter.
+>
+>
+>
+> Finally, I need to let them know what are this meeting specific
+> objectives.
+>
+>
+>
+> Thanks,
+>
+>
+>
+>
+> *Marte De Alejandro | Sales Manager R.S. Hughes McAllen - Reynosa*
+> Mobile:  (956) 607-2848
+> Reynosa: (899) 926-0045
+> McAllen:  (956) 618-0900
+> *mdealejandro@rshughes.com <mdealejandro@rshughes.com>*
+>
+> *www.rshughes.com
+> <https://protect.checkpoint.com/v2/r01/___http://www.rshughes.com/___.YzJ1OmJyYWR5Y29ycDpjOmc6MGM3YWNjNzJkZWVkMTgzOGVhZGFlZTgwN2JhZTE5NmE6Nzo2MWQ2OmMzYTIwZjFmMzI0MzAwODg4ZTZjODI4NTc0MDhhMjlmMDYzN2QzNDg2ZDhkMjVlMDY0YjdmYWQwMjM2NmFkODQ6aDpUOkY>*
+>
+> *www.rshughes.mx
+> <https://protect.checkpoint.com/v2/r01/___http://www.rshughes.mx/___.YzJ1OmJyYWR5Y29ycDpjOmc6MGM3YWNjNzJkZWVkMTgzOGVhZGFlZTgwN2JhZTE5NmE6Nzo5ZTFmOjJjOWQwZjUwZDVkMmJkMWNjNWY2NTdlMjI3ZDU5YmRiODQyZWQ2YmU5YjI0ZThlZmU0OWU2YWFlNDQ5NjUxYzY6aDpUOkY>*
+>
+>
+>
+>
+>
+>
+>
+> *From:* Daniel Pfaller <daniel_pfaller@bradycorp.com>
+> *Sent:* Wednesday, November 11, 2026 11:49 AM
+> *To:* Marte De Alejandro <mdealejandro@rshughes.com>
+> *Cc:* Oswaldo Ramirez <oswaldo_ramirez@bradycorp.com>; Manas Sawant <
+> manas_sawant@bradycorp.com>; Ryan Shortt <ryan_shortt@bradycorp.com>
+> *Subject:* Confirming Corning Reynosa Trip
+>
+>
+>
+> Hi Marte,
+>
+>
+>
+>         I hope this email finds you well! I am reaching out to confirm our
+> 12/9 trip to Corning Reynosa. I would be happy to grab dinner in McAllen on
+> Tuesday, 12/8 if your schedule allows. Unfortunately I cannot extend my
+> trip and need to focus solely on Corning during this trip (NOT Vertiv). All
+> of our passports are attached. Please let me know if you need anything else
+> at this time. We greatly appreciate the assistance in logistics and
+> hospitality.
+>
+>
+>
+> Thanks again!
+>
+> --
+>
+> Daniel Pfaller
+>
+> Regional Manager - Product and Wire Identification Solutions
+>
+> *Brady Corporation*
+>
+> Cell: 414-399-3470 <(414)%20399-3470>
+>
+> daniel_pfaller@bradycorp.com
+>
+
+
+-- 
+
+
+
+*Ryan Shortt*
+Territory Manager - South Texas
+Product and Wire Identification
+*Brady Corporation*
+Mobile:  (210) 480-1804
+
+
+Did you know that you can look up your pricing and lead times on Brady's
+distributor portal - https://www.bradyserve.com/myaccount/requestaccount
+<https://www.bradyserve.com/myaccount/requestaccount> you can also look up
+order status, tracking information, product information, enter orders and
+so much more.  Save yourself the response wait time and create an account
+today.
+
+================================================================================
+
+=== [31] ID: 1a1eaee0453daee1 | Thread: 1a1eaee0453daee1 ===
+Date: Tue, 17 Nov 2026 13:13:36 -0600
+From: Russell Simms <uel_simms@bradycorp.com>
+To: Manas Sawant <manas_sawant@bradycorp.com>
+Subject: Fwd: Pretensioned/Precoiled Pipe Markers TXST HT2
+Body:
+
+
+In real time , this email
+Just came across the desk. I'll make sure to find his take off and send you
+that when I have a moment
+
+
+Uel "Russell" Simms
+
+VWS Territory Manager
+
+South and Central Texas
+
+Brady Corporation
+
+Mobile:  713-253-1430
+
+
+
+Visual Communication <https://catalogs.bradyid.com/> is fundamental in
+sustaining safety, processes, training and compliance.
+
+Click here <https://p.widencdn.net/lsa0w1/Brady_Link360Cloud_NA_Video> to
+learn more about Brady's LINK360 tool to help with Confined Space, Lockout
+Tagout, and Minor Servicing regulatory compliance. This tool will help keep
+your employees safe, help with OSHA record keeping, tracks MOC and is a
+sustainable solution for visual procedures. Calculate your ROI
+<https://www.bradyid.com/en-us/solutions/link360>today!
+
+
+
+---------- Forwarded message ---------
+From: Dayton Ahlsted-Barnes <dayton.ahlsted-barnes@5fmech.com>
+Date: Tue, Nov 17, 2026 at 1:12 PM
+Subject: Re: Pretensioned/Precoiled Pipe Markers TXST HT2
+To: Brady US Quotes <bradyusaquotes@bradycorp.com>
+CC: James Cooper <james.cooper@5fmech.com>, Jason Horton <jason@5fmech.com>,
+Russell Simms <uel_simms@bradycorp.com>, Russell_simms@bradycorp.com <
+Russell_simms@bradycorp.com>
+
+
+Good Afternoon,
+
+Could you please provide a more detailed breakdown of the quote ?
+
+We also need clarification on the custom markers, is that due to the
+takeoff sheet sent over having lowercase text? The lettering needs to be *ALL
+UPPERCASE*, consistent with the Refrigerant Liquid and Refrigerant Suction
+markers. Please update the quote to reflect this.
+
+Lastly, our 3/4" chilled-water markers were listed as Style C/D based on
+the specifications and insulation outside diameters. Could you confirm
+whether the quoted Style D is appropriate?
+
+
+
+On Tue, Nov 17, 2026 at 12:01 PM Brady US Quotes <
+bradyusaquotes@bradycorp.com> wrote:
+
+> Hello,
+>
+> I have attached a PDF copy of your quote to this email, please reach out
+> if there if anything else we can help with!
+>
+>
+> Best,
+> *Sebastian Pesquera*
+> Custom Quote Specialist
+> Brady US: 888-250-3082 <(888)%20250-3082>
+> Brady Canada: 800-263-6179 <(800)%20263-6179>
+> Brady Mexico: 800-262-7777 <(800)%20262-7777>
+> Seton US: 800-243-6624 <(800)%20243-6624>
+> Seton Canada: 800-263-1623 <(800)%20263-1623>
+> Emedco US: 800-442-3633 <(800)%20442-3633>
+>
+> Brady Corporation
+> www.BradyID.com <http://www.bradyid.com>
+>
+>
+>
+>
+>
+> --------------- Original Message ---------------
+> *From:* Dayton Ahlsted-Barnes [dayton.ahlsted-barnes@5fmech.com]
+> *Sent:* 11/17/2026 11:52 AM
+> *To:* bradyusaquotes@bradycorp.com
+> *Subject:* Re: Pretensioned/Precoiled Pipe Markers TXST HT2
+>
+> Okay thank you! When is it expected to be sent over?
+>
+> On Tue, Nov 17, 2026 at 10:32?AM Brady US Quotes <
+> bradyusaquotes@bradycorp.com> wrote:
+>
+>> Hello Dayton,
+>>
+>> Thank you for the opportunity to quote your request. You will receive
+>> Brady quote number 28335507 in a separate email with your quote details.
+>>
+>> Please review your quote and any associated disclaimers with careful
+>> attention. If any changes are required, please let us know *prior* to
+>> order placement. All changes will be subject to review and may impact lead
+>> time, price, or minimums. Submission of a purchase order will serve as the
+>> acceptance of provided product specifications.
+>>
+>> Thank you.
+>> *Sebastian Pesquera*
+>> Custom Quote Specialist
+>> Brady US: 888-250-3082 <(888)%20250-3082>
+>> Brady Canada: 800-263-6179 <(800)%20263-6179>
+>> Brady Mexico: 800-262-7777 <(800)%20262-7777>
+>> Seton US: 800-243-6624 <(800)%20243-6624>
+>> Seton Canada: 800-263-1623 <(800)%20263-1623>
+>> Emedco US: 800-442-3633 <(800)%20442-3633>
+>>
+>> Brady Corporation
+>> www.BradyID.com <http://www.bradyid.com>
+>>
+>>
+>>
+>>
+>>
+>> --------------- Original Message ---------------
+>> *From:* Dayton Ahlsted-Barnes [dayton.ahlsted-barnes@5fmech.com]
+>> *Sent:* 11/16/2026 9:25 AM
+>> *To:* bradyusaquotes@bradycorp.com
+>> *Cc:* uel_simms@bradycorp.com
+>> *Subject:* Re: Pretensioned/Precoiled Pipe Markers TXST HT2
+>>
+>> Good Morning Brady Team,
+>>
+>> I was wondering if there has been an update and when we can expect this
+>> quote?
+>>
+>> On Wed, Nov 11, 2026 at 8:11?AM Dayton Ahlsted-Barnes <
+>> dayton.ahlsted-barnes@5fmech.com> wrote:
+>>
+>>> Russell and Quote Team,
+>>>
+>>> Can we please get these Pretensioned/Precoiled B-915 on order as soon as
+>>> possible?
+>>>
+>>>
+>>>
+>>> On Tue, Nov 10, 2026 at 10:27?AM Russell Simms <uel_simms@bradycorp.com>
+>>> wrote:
+>>>
+>>>> Quotes please send Dayton with 5F Mechanical a quote as soon as
+>>>> possible for the following attached
+>>>>
+>>>>
+>>>> Uel "Russell" Simms
+>>>>
+>>>> VWS Territory Manager
+>>>>
+>>>> South and Central Texas
+>>>>
+>>>> Brady Corporation
+>>>>
+>>>> Mobile:  713-253-1430 <(713)%20253-1430>
+>>>>
+>>>>
+>>>> Visual Communication <https://catalogs.bradyid.com/> is fundamental in
+>>>> sustaining safety, processes, training and compliance.
+>>>>
+>>>> Click here
+>>>> <https://protect.checkpoint.com/v2/r01/___https://p.widencdn.net/lsa0w1/Brady_Link360Cloud_NA_Video___.YzJ1OmJyYWR5Y29ycDpjOmc6ODRhMmU4YjI1ZmQ5OTQzNTZlM2RkMzZmODQyNjMwNjA6NzozOWYxOmM4YWQ4NWUxYWUxZWM3NTI2OGVhNTRhNzAwMTJjYzdhNmViNzc4MDA5OGJjNDdiNWJlZWVmOTU5Yzg1MDU2YjM6aDpUOkY> to
+>>>> learn more about Brady's LINK360 tool to help with Confined Space, Lockout
+>>>> Tagout, and Minor Servicing regulatory compliance. This tool will help keep
+>>>> your employees safe, help with OSHA record keeping, tracks MOC and is a
+>>>> sustainable solution for visual procedures. Calculate your ROI
+>>>> <https://www.bradyid.com/en-us/solutions/link360>today!
+>>>>
+>>>>
+>>>>
+>>>> ---------- Forwarded message ---------
+>>>> From: Dayton Ahlsted-Barnes <dayton.ahlsted-barnes@5fmech.com>
+>>>> Date: Tue, Nov 10, 2026 at 8:02?AM
+>>>> Subject: Pretensioned/Precoiled Pipe Markers TXST HT2
+>>>> To: Russell_simms@bradycorp.com <Russell_simms@bradycorp.com>
+>>>> CC: Russell Simms <uel_simms@bradycorp.com>, James Cooper <
+>>>> james.cooper@5fmech.com>, Kendell Cordova <kendell@5fmech.com>, Jason
+>>>> Horton <jason@5fmech.com>, Danny Pruitt <danny.pruitt@5fmech.com>
+>>>>
+>>>>
+>>>> Good Morning Russell,
+>>>>
+>>>> Could you please provide pricing/lead times for the Brady B-915
+>>>> pretensioned/precoiled pipe markers?
+>>>>
+>>>> I have attached the project specifications for mechanical
+>>>> identification, the product submittal we submitted, and the quantities
+>>>> provided by our field staff.
+>>>>
+>>>> Please let me know if you have any questions or need additional
+>>>> information.
+>>>>
+>>>> --
+>>>>
+>>>> Thank you,
+>>>>
+>>>> *Dayton Ahlsted-Barnes*
+>>>>
+>>>> 5F Mechanical Group Inc.
+>>>>
+>>>> Physical Address: 8009 Old Bastrop Hwy #203, New Braunfels, Texas,
+>>>> 78130
+>>>> <https://protect.checkpoint.com/v2/r01/___https://www.google.com/maps/search/8009+Old+Bastrop+Hwy+*23203,+New+Braunfels,+Texas,+78130?entry=gmail&source=g___.YzJ1OmJyYWR5Y29ycDpjOmc6ODRhMmU4YjI1ZmQ5OTQzNTZlM2RkMzZmODQyNjMwNjA6Nzo4YWRmOjNmMjFiYmY5OTE5MGY1MDBmNjViM2Y5N2ZlMDIwYzExNjBlOTUzOGYxYTMyZmM5OTRkMDIyZGI4ZmEzMDQ4ZWM6aDpUOkY>
+>>>>
+>>>> Mailing address: P.O. Box 549 Elgin, TX 78621-0549
+>>>>
+>>>> Mobile: 817.798.4120 <(817)%20798-4120>
+>>>>
+>>>> Office:  512.251.6880 <(512)%20251-6880>
+>>>>
+>>>> www.5fmech.com
+>>>> <https://protect.checkpoint.com/v2/r01/___http://www.5fmech.com/___.YzJ1OmJyYWR5Y29ycDpjOmc6MDkwZDcyOWVkYzkxZDQ5YTFmOWVhZmJjMDJmZjYzZmQ6Nzo1YjcwOmZiNWMxMzg5ZmUxZjYzZDhhNTc3ZmZhZmY5MTI1NmQxOGZiNzk1ZTk2OGI0OGUyMjRiMzYyYWEzZTllMDdkZmI6aDpUOkY>
+>>>>
+>>>>
+>>>>
+>>>
+>>>
+>>> --
+>>>
+>>> Thank you,
+>>>
+>>> *Dayton Ahlsted-Barnes*
+>>>
+>>> 5F Mechanical Group Inc.
+>>>
+>>> Physical Address: 8009 Old Bastrop Hwy #203, New Braunfels, Texas, 78130
+>>> <https://protect.checkpoint.com/v2/r01/___https://www.google.com/maps/search/8009+Old+Bastrop+Hwy+*23203,+New+Braunfels,+Texas,+78130?entry=gmail&source=g___.YzJ1OmJyYWR5Y29ycDpjOmc6ZTQ4MmJmZGUzZWU4MTg2NjJiZGExNjI1ZWViNGExNWI6NzoyZDU3OjhhYjYyMjY0ZDdkYWY0ZDNlNzA4ODc2NjIzYjc5OTRiN2I0MzQ0NWFhMDU4YzEzNjI0OGQ1MTc0NDQ1OTg0N2I6aDpUOkY>
+>>>
+>>> Mailing address: P.O. Box 549 Elgin, TX 78621-0549
+>>>
+>>> Mobile: 817.798.4120 <(817)%20798-4120>
+>>>
+>>> Office:  512.251.6880 <(512)%20251-6880>
+>>>
+>>> www.5fmech.com
+>>> <https://protect.checkpoint.com/v2/r01/___http://www.5fmech.com/___.YzJ1OmJyYWR5Y29ycDpjOmc6ODRhMmU4YjI1ZmQ5OTQzNTZlM2RkMzZmODQyNjMwNjA6Nzo5ZWQwOjRiYjkwNjMwZmIxZTNjOTc3NzY2OGQzODc1ZDIyYjY3M2Y3MTEyNmVjZDk1NzA5YjhkMTEyNmYyYzE2MDlkOWQ6aDpUOkY>
+>>>
+>>>
+>>>
+>>
+>>
+>> --
+>>
+>> Thank you,
+>>
+>> *Dayton Ahlsted-Barnes*
+>>
+>> 5F Mechanical Group Inc.
+>>
+>> Physical Address: 8009 Old Bastrop Hwy #203, New Braunfels, Texas, 78130
+>> <https://protect.checkpoint.com/v2/r01/___https://www.google.com/maps/search/8009+Old+Bastrop+Hwy+*23203,+New+Braunfels,+Texas,+78130?entry=gmail&source=g___.YzJ1OmJyYWR5Y29ycDpjOmc6ZTQ4MmJmZGUzZWU4MTg2NjJiZGExNjI1ZWViNGExNWI6Nzo4YTUzOjE3MjYyOTc5YWM1NWI3MDgxY2I2ZThhMGZiZjUxZGVkMGI1ZmNiMTQyZjI5NmQ0MmRmYTA5NzI2ZmNiMTI2NzY6aDpUOkY>
+>>
+>> Mailing address: P.O. Box 549 Elgin, TX 78621-0549
+>>
+>> Mobile: 817.798.4120 <(817)%20798-4120>
+>>
+>> Office:  512.251.6880 <(512)%20251-6880>
+>>
+>> www.5fmech.com
+>> <https://protect.checkpoint.com/v2/r01/___http://www.5fmech.com/___.YzJ1OmJyYWR5Y29ycDpjOmc6ODRhMmU4YjI1ZmQ5OTQzNTZlM2RkMzZmODQyNjMwNjA6NzphNGQ0OjRlZjJlN2IxM2IyMWU2NjM0ODQyYTQ2NzMzZmE2MzViMjdkNjI3ZWViODUxMDA5MWIzNDZhMDZmNTk4MGE5NGQ6aDpUOkY>
+>>
+>>
+>>
+>>
+>> thread::mcSlsLiCctGc--MfuCwYalI::
+>>
+>
+>
+> --
+>
+> Thank you,
+>
+> *Dayton Ahlsted-Barnes*
+>
+> 5F Mechanical Group Inc.
+>
+> Physical Address: 8009 Old Bastrop Hwy #203, New Braunfels, Texas, 78130
+> <https://protect.checkpoint.com/v2/r01/___https://www.google.com/maps/search/8009+Old+Bastrop+Hwy+*23203,+New+Braunfels,+Texas,+78130?entry=gmail&source=g___.YzJ1OmJyYWR5Y29ycDpjOmc6OTM3ZjQwYzMzN2E0ZGY3MGVlZGJhODMzNzlkODEwYWQ6NzoyODVlOjljMGE0ZjM2YjRjMDZlMzc5YWZlNzdlYjNkMDE2MWNjYzBlMGE3ZGVmNDkzODNkOWYyMDAzOGZlNmQ3OWQ4NDI6aDpUOkY>
+>
+> Mailing address: P.O. Box 549 Elgin, TX 78621-0549
+>
+> Mobile: 817.798.4120 <(817)%20798-4120>
+>
+> Office:  512.251.6880 <(512)%20251-6880>
+>
+> www.5fmech.com
+> <https://protect.checkpoint.com/v2/r01/___http://www.5fmech.com/___.YzJ1OmJyYWR5Y29ycDpjOmc6ZTQ4MmJmZGUzZWU4MTg2NjJiZGExNjI1ZWViNGExNWI6NzpmNzhlOmNlYzcyYjQ5OGE1ZGYzMGUzODYzN2YwYWNjMWFiOGRkZWU1NTM3MTdkMzk4NDVmZGI3OTkwMTM5NjRiNjViMWE6aDpUOkY>
+>
+>
+>
+
+
+-- 
+
+Thank you,
+
+*Dayton Ahlsted-Barnes*
+
+5F Mechanical Group Inc.
+
+Physical Address: 8009 Old Bastrop Hwy #203, New Braunfels, Texas, 78130
+<https://www.google.com/maps/search/8009+Old+Bastrop+Hwy+%23203,+New+Braunfels,+Texas,+78130?entry=gmail&source=g>
+
+Mailing address: P.O. Box 549 Elgin, TX 78621-0549
+
+Mobile: 817.798.4120 <(817)%20798-4120>
+
+Office:  512.251.6880 <(512)%20251-6880>
+
+www.5fmech.com
+<https://protect.checkpoint.com/v2/r01/___http://www.5fmech.com/___.YzJ1OmJyYWR5Y29ycDpjOmc6OTM3ZjQwYzMzN2E0ZGY3MGVlZGJhODMzNzlkODEwYWQ6Nzo0OWNjOjU5ZmE2NjQ2YzUzMzVkZmYxZTExZjU0YmY0N2NmNmE4YTNmYzY3Y2YxOTg0NTNiYjcyYmEzNWEwYmQyOWRlOGM6aDpUOkY>
+
+================================================================================
+
+=== [32] ID: 1a1eaeab849c1858 | Thread: 1a1e5ee94c4456a9 ===
+Date: Tue, 17 Nov 2026 13:10:00 -0600
+From: Daniel Pfaller <daniel_pfaller@bradycorp.com>
+To: Manas Sawant <manas_sawant@bradycorp.com>
+Subject: Re: Eplan Summit Confirmation
+Body:
+
+Hi Manas,
+
+Yes, please go ahead and reserve your travel for the Eplan tech summit.
+Just a correction: it is 12/2-4. I arrive at 3:41 PM Wednesday and depart
+at 1:40 PM Friday. Would you be comfortable leading our connectivity
+session? Please let me know your thoughts and if I can help.
+
+Thank you!
+
+Thank you!
+
+On Mon, Nov 16, 2026 at 1:58 PM Manas Sawant <manas_sawant@bradycorp.com>
+wrote:
+
+> Dan,
+>
+> Can I go ahead and reserve my travel for the EPLAN tech summit?
+>
+> Arrival: Houston - Dec 3rd afternoon
+> Depart: Houston - Dec 5th evening.
+>
+> Manas
+>
+
+
+-- 
+Daniel Pfaller
+Regional Manager - Product and Wire Identification Solutions
+*Brady Corporation*
+Cell: 414-399-3470 <(414)%20399-3470>
+daniel_pfaller@bradycorp.com
+
+================================================================================
+
+=== [33] ID: 1a1eae56187617e9 | Thread: 1a1cbba39dd70b96 ===
+Date: Tue, 17 Nov 2026 13:04:08 -0600
+From: Daniel Pfaller <daniel_pfaller@bradycorp.com>
+To: 
+Subject: Re: Confirming Corning Reynosa Trip
+Body:
+
+Sending internally for Ryan to send to Marte:
+
+   - Be sure to thank them for doing the heavy lifting
+   - Add Manas (passports already provided)
+   - Meeting Agenda: Understand build processes, labeling applications, get
+   user feedback, address any service gaps, *short term and long term
+   forecasting, aligning a RSH stocking strategy to support increase in demand*
+
+Feel free to buzz me if you want to workshop further.
+
+Thanks!
+
+Daniel Pfaller
+Regional Manager - Product and Wire Identification Solutions
+*Brady Corporation*
+Cell: 414-399-3470 <(414)%20399-3470>
+daniel_pfaller@bradycorp.com
+
+On Mon, Nov 16, 2026 at 8:56 PM Marte De Alejandro <
+mdealejandro@rshughes.com> wrote:
+
+> Hi Daniel,
+>
+>
+>
+> Corning has agreed to meeting them this coming December 9th.
+>
+>
+>
+> Please confirm you and Ryan are the only USA citizens visiting with
+> Corning to begin drafting the sponsoring Mexico permit letter.
+>
+>
+>
+> Finally, I need to let them know what are this meeting specific
+> objectives.
+>
+>
+>
+> Thanks,
+>
+>
+>
+>
+> *Marte De Alejandro | Sales Manager R.S. Hughes McAllen - Reynosa*
+> Mobile:  (956) 607-2848
+> Reynosa: (899) 926-0045
+> McAllen:  (956) 618-0900
+> *mdealejandro@rshughes.com <mdealejandro@rshughes.com>*
+>
+> *www.rshughes.com
+> <https://protect.checkpoint.com/v2/r01/___http://www.rshughes.com/___.YzJ1OmJyYWR5Y29ycDpjOmc6ZDg1MWZkYThjM2I0YTNhMTM2ZGE0YzhmNjE4Njg1NDc6Nzo1Mzc1OmUyZTZlNmU2OGExZDJiZWEzYmY1NDZhOTBiYTE2MTUyNmY2YzRkYmI3NDc3MmFiM2VhY2U4ZjJiZWI0ZjE4MzI6aDpUOkY>*
+>
+> *www.rshughes.mx
+> <https://protect.checkpoint.com/v2/r01/___http://www.rshughes.mx/___.YzJ1OmJyYWR5Y29ycDpjOmc6ZDg1MWZkYThjM2I0YTNhMTM2ZGE0YzhmNjE4Njg1NDc6Nzo5NTIwOmIwYzRkNWE4NjdhMmZhYWY2NzZhZGNlY2NkZjZkMTFmODRlY2VhMjBkODM3ODZkOGY1OWZhNzY2MGNiZDZhZWE6aDpUOkY>*
+>
+>
+>
+>
+>
+>
+>
+> *From:* Daniel Pfaller <daniel_pfaller@bradycorp.com>
+> *Sent:* Wednesday, November 11, 2026 11:49 AM
+> *To:* Marte De Alejandro <mdealejandro@rshughes.com>
+> *Cc:* Oswaldo Ramirez <oswaldo_ramirez@bradycorp.com>; Manas Sawant <
+> manas_sawant@bradycorp.com>; Ryan Shortt <ryan_shortt@bradycorp.com>
+> *Subject:* Confirming Corning Reynosa Trip
+>
+>
+>
+> Hi Marte,
+>
+>
+>
+>         I hope this email finds you well! I am reaching out to confirm our
+> 12/9 trip to Corning Reynosa. I would be happy to grab dinner in McAllen on
+> Tuesday, 12/8 if your schedule allows. Unfortunately I cannot extend my
+> trip and need to focus solely on Corning during this trip (NOT Vertiv). All
+> of our passports are attached. Please let me know if you need anything else
+> at this time. We greatly appreciate the assistance in logistics and
+> hospitality.
+>
+>
+>
+> Thanks again!
+>
+> --
+>
+> Daniel Pfaller
+>
+> Regional Manager - Product and Wire Identification Solutions
+>
+> *Brady Corporation*
+>
+> Cell: 414-399-3470 <(414)%20399-3470>
+>
+> daniel_pfaller@bradycorp.com
+>
+
+================================================================================
+
+=== [36] ID: 1a1eaa7d66f7a35a | Thread: 1a1eaa7d66f7a35a ===
+Date: Tue, 17 Nov 2026 12:56:49 -0500
+From: Joseph Ysasi <joseph_ysasi@bradycorp.com>
+To: "Li, Fina" <Fina.Li@molex.com>
+Subject: Re: BRM meeting--Brady
+Body:
+
+
+
+Hi Fina,
+
+It was a pleasure meeting you all virtually yesterday!  Brady looks forward
+to our collaboration and partnership as we continue to grow together.  See
+my responses below in RED regarding the action items.  We can have separate
+conversations on these with our relevant team members.
+
+I'll plan a follow-up review at a regional level with you and your team
+early in CY27.  Please stay in touch with me in the meantime for any
+assistance needed.
+
+P.S.  I've attached a copy of Brady IDS team's global capabilities for your
+reference.  Feel free to share with your teams and use this as a resource
+overall.
+
+Thanks and best regards,
+
+*Joe Ysasi*
+Global Account Manager
+Identification. Automation. Traceability.
+Brady Corporation
+Mobile: +1.617.429.2007
+Email: j <andy_crook@bradycorp.com>oseph_ysasi@bradycorp.com
+www.bradyid.com
+*Automate your Identification <https://www.bradyid.com/automated-labeling>*
+
+On Tue, Nov 17, 2026 at 5:18 AM Li, Fina <Fina.Li@molex.com> wrote:
+
+> Hi Brady Team,
+>
+> Thank you for coming to Molex and joining online for business review
+> meeting!
+>
+>
+>
+> The attached two are scorecard and details.
+>
+> The first one is for Brady Thailand, and the second PDF we just showed is
+> for August, as this month includes a more complete picture of Brady plants
+> performances.
+>
+>
+>
+> This is the open lists we discussed in the meeting ,we would like to track
+> on the follow-ups. Thank you!
+>
+> *To-do List*
+>
+> *Owner*
+>
+> Adjust the shorter payment terms to meet consistency. JY: Currently
+> reviewing the MSA with all Brady businesses for approval which includes
+> harmonizing on payment terms.
+>
+> Brady Joe
+>
+> Compile a pipeline of new part numbers or new projects for all Brady
+> plants to Molex identify. JY:  I've requested this from all the Brady
+> team members involved with NPI projects.
+>
+> Brady Joe
+>
+> Verify Global DSI RFQs, ensuring that annual RFQs for all Brady vendor
+> codes are sent to Joe and Joe responses asap. JY:  Dinesh at Molex has
+> sent me over all open items to be quoted.  I've disseminated this to the
+> Brady regions to quote asap.
+>
+> Molex & Brady Joe
+>
+> Evaluate heat-shrink tubing products. JY: I've copied our global product
+> managers involved with this product.  Let's set up a meeting here soon to
+> discuss and review.
+>
+> Molex & Brady
+>
+> Training on the supplier portal for scorecard. JY:  Keep me updated on
+> training details and information.
+>
+> Molex & Brady
+>
+>
+>
+>
+>
+>
+>
+> Best Regards!
+>
+>
+>
+> *Fina Li*
+>
+> Manager, Category
+>
+> MP: (86) 186 2511 1056
+>
+> fina.li@molex.com
+>
+>  [image: 文本 描述已自动生成]
+>
+>
+>
+> -----Original Appointment-----
+> *From:* Zhang, Leo <leo.zhang@molex.com>
+> *Sent:* Monday, November 9, 2026 10:11 AM
+> *To:* Zhang, Leo; Zhang, Leo; Leon Nie; Atto, Jerry; Li, Fina; Zhuo, Juan
+> Juan; Teng, Timothy; Peng, Irene; Tabanao, Julius Cesar Lumacang; Pham, Thi
+> Hien Thao; Wen, Eric; Luo, Sky; Conde, Salvador; Cuellar, Mayra Elizabeth;
+> Berducido, Frank; M R, Rakesh; A, Sachin; D, Logeshwaran
+> *Subject:* BRM meeting--Brady
+> *When:* Tuesday, November 17, 2026 2:00 PM-5:00 PM (UTC+08:00) Beijing,
+> Chongqing, Hong Kong, Urumqi.
+> *Where:* DG2.1F ZhuHai Room (CN)
+>
+>
+>
+> Update the attendees
+>
+>
+>
+>
+>
+>
+>
+> *Date & Time:* Tuesday, Nov. 17th 2026, 2:00 PM – 5:00 PM
+>
+>
+>
+> *Type:* Face to face
+>
+>
+>
+> *Location:* Dongguan Molex Interconnect Co., Ltd. – Plant 2, C Zone,
+> Minghua Road, No. 3 Industrial Area, Juzhou, Shijie Town, Dongguan City
+>
+>
+>
+> *Agenda:*
+>
+>
+>
+>    - Welcome & Introductions
+>    - Supplier Update and Presentation
+>    - Molex Update
+>    - Open Discussion
+>
+> *Molex Attendees (On-site):*
+>
+>
+>
+>    - Jerry Atto – Global Category Manager
+>    - Fina Li – Category Manager
+>    - Leo Zhang – Category Management Engineer
+>    - Juanjuan Zhuo – MXDG RCM Senior Manager
+>    - Timothy Teng – MXDG RCM Manager
+>    - Irene Peng – MXDG RCM Sr. Engineer
+>
+> *Molex Attendees (Online):*
+>
+>
+>
+> · Salvador.conde - Category Management Engineer
+>
+> · Julius Cesar Lumacang - Molex PH NPD Sr. Engineer
+>
+> · Mayra.cuellarchavez- CCS NA NPD Sourcing Supervisor
+>
+> · Frank.berducido-ISBU NPD Sourcing Engineer
+>
+> · Rakesh.mr - Molex India RCM Lead
+>
+> · Sachin.a -Molex India RCM Sr. Engineer
+>
+> · Logeshwaran.d- Molex India RCM Sr. Engineer
+>
+> · Eric Wen - GSQ Sr. Manager
+>
+> · Sky Luo - GSQ Sr. Engineer
+>
+>
+>
+>
+>
+>
+>
+> Best Regards,
+>
+>
+>
+>
+>
+>
+> ________________________________________________________________________________
+>
+> *Microsoft Teams **会议*
+>
+> *加入**: *
+> https://teams.microsoft.com/meet/2313501523762673?p=fIEOBs77OdRWK1hbxD
+>
+> 会议 ID: 231 350 152 376 267 3
+>
+> 密码: tG3hx3TS
+> ------------------------------
+>
+> 是否需要帮助?
+> <https://protect.checkpoint.com/v2/r01/___https://aka.ms/JoinTeamsMeeting?omkt=zh-CN___.YzJ1OmJyYWR5Y29ycDpjOmc6NTFjMWRhNDg4ZDYwODkzYjk4NmZmMjI1ZWQzNDdmNjc6NzpkODA3OjgxOThiNWM0YWUyZjdhZTVmNzQzYmQzNWU0ZTYwZjA0ZTQ5YWQwNzY2ZWY1MDI5MjgzODk0OTk0NzFmZWE4N2U6aDpUOkY>
+> | 系统引用
+> <https://teams.microsoft.com/l/meetup-join/19%3ameeting_ZTgzODQ0MTctZmYxZC00Y2U2LWFlZWEtZTM3MDRkNTQwMTUx%40thread.v2/0?context=%7b%22Tid%22%3a%22101ce67d-13f2-447a-bb65-0989b89dfdb4%22%2c%22Oid%22%3a%222d79a6c7-db72-4348-bab1-771adb6b73fd%22%7d>
+>
+> *通过电话拨入*
+>
+> +86 10 5697 1350,,39439326# <+861056971350,,39439326> 中国, 北京
+>
+> 010 800 140 2227,,39439326# <0108001402227,,39439326> 中国 (免费电话)
+>
+> 查找本地号码
+> <https://protect.checkpoint.com/v2/r01/___https://dialin.teams.cloud.microsoft/db5ee277-38e2-4e11-8833-2d9fb1c68906?id=39439326___.YzJ1OmJyYWR5Y29ycDpjOmc6NTFjMWRhNDg4ZDYwODkzYjk4NmZmMjI1ZWQzNDdmNjc6NzpkNjc4OmFjMGY3ODNiNTIwZGViMDk2MTcyZmUzZjU5YTZhNDk4MTA1MTU2MDM1M2IyYTZjMjQ5MDVkZTE5YzY4YWI0MzE6aDpUOkY>
+>
+> 电话会议 ID: 394 393 26#
+>
+> 对于组织者: 会议选项
+> <https://teams.microsoft.com/meetingOptions/?organizerId=2d79a6c7-db72-4348-bab1-771adb6b73fd&tenantId=101ce67d-13f2-447a-bb65-0989b89dfdb4&threadId=19_meeting_ZTgzODQ0MTctZmYxZC00Y2U2LWFlZWEtZTM3MDRkNTQwMTUx@thread.v2&messageId=0&language=zh-CN>
+> | 重置拨入 PIN
+> <https://protect.checkpoint.com/v2/r01/___https://dialin.teams.cloud.microsoft/usp/pstnconferencing___.YzJ1OmJyYWR5Y29ycDpjOmc6NTFjMWRhNDg4ZDYwODkzYjk4NmZmMjI1ZWQzNDdmNjc6NzpmOGJjOjM3NTc2OTI1MjZjMzU1NGNlNjI5N2U1ODc5NjE3NDIxZjdlYzNiYWJkZDhiY2E5MWM0N2VjNTVmY2Y2ZDc1Y2I6aDpUOkY>
+>
+>
+> ________________________________________________________________________________
+>
+> ------------------------------
+>
+>
+>
+> CONFIDENTIALITY NOTICE: This message (including any attachments) may
+> contain Molex confidential information, protected by law. If this message
+> is confidential, forwarding it to individuals, other than those with a need
+> to know, without the permission of the sender, is prohibited.
+>
+> This message is also intended for a specific individual. If you are not
+> the intended recipient, you should delete this message and are hereby
+> notified that any disclosure, copying, or distribution of this message or
+> taking of any action based upon it, is strictly prohibited.
+>
+> English | Chinese | Japanese
+>
+> https://protect.checkpoint.com/v2/r01/___www.molex.com/confidentiality.html___.YzJ1OmJyYWR5Y29ycDpjOmc6NTFjMWRhNDg4ZDYwODkzYjk4NmZmMjI1ZWQzNDdmNjc6NzowZDQ4OmE2MGVhYjA0MmIzMWFiMjVjNTc0MzM2NmJhZmM1M2I4ZWJjMmQ5OWVkZDA5Yzk5Yjk3MjNlOTM1NDBhNWMwNWU6dDpUOkY
+>
+
+================================================================================
+
+=== [37] ID: 1a1ea88dadf07e50 | Thread: 1a1ea88dadf07e50 ===
+Date: Tue, 17 Nov 2026 09:23:03 -0800
+From: SKM Help Desk <helpdesk@skm.com>
+To: manas_sawant@bradycorp.com
+Subject: Missed Chat : #20060 | Support | I would like to undrestand how to convert from SKM to arc flash and other safety labels. {544090}
+Body:
+
+--reply above this line--
+
+Hi,
+
+Thank you for contacting Technical Support.
+
+SKM Power*Tools doesn’t automatically convert a project into labels. The usual workflow is to model the electrical system, run an arc-flash study, then create and print labels from the result. You can also customize the design. 
+Could you clarify what you mean by “convert” please? Do you have an existing SKM project or study you want to turn into labels or are you asking how to create labels in SKM? Also, which safety labels besides arc flash do you need?
+Best Regards,
+Medvin Martinez
+SKM System Analysis, Inc.
+1 Pearl Street
+Redondo Beach, CA 90277
+Sign up for training!  Live web-based and in-person available!
+https://protect.checkpoint.com/v2/r01/___https://support.skm.com/Ticket/544090___.YzJ1OmJyYWR5Y29ycDpjOmc6ODU1YzNhMDE3NTY2ODc2YTg5YjhkOGU5NzlmOTI5ODg6Nzo4OTFlOjBmODFkMmUzNTg4ZmZiNzIxZmZlNWJhMjhkMGRiOGU2MmM0ZWRiMmMwNmFkZjA4NmQ4NTM0NTgyYThkZDBjMGE6cDpUOkY (This email sent to:  manas_sawant@bradycorp.com)
+
+Missed Visitor Alert
+
+Visitor Details
+
+12 Nov 2026, 1:47 PM 
+
+#20060 manas_sawant
+Email: manas_sawant@bradycorp.com
+
+Department: Support
+
+Website: https://protect.checkpoint.com/v2/r01/___https://www.skm.com/Product.html___.YzJ1OmJyYWR5Y29ycDpjOmc6ODU1YzNhMDE3NTY2ODc2YTg5YjhkOGU5NzlmOTI5ODg6NzowZTc5OmFlNTZhMmQ3ZjE1YTRjYmRjYzQzMzZjNjFiYTc3MWFjMGQwYzEyMmJiZDI4ZWJmNDA1MzY3M2FkN2MxZmRjYjQ6cDpUOkY
+To know more about this visitor  click here 
+Note : Sender's email address can't be set as the  From Address , as the DMARC policy implemented might block the emails that aren't sent via client servers. However, when the recipient tries to reply to this email, it would automatically be re-directed to the sender's mailbox. Learn More
+
+Visitor's message
+
+ I would like to undrestand how to convert from SKM to arc flash and other safety labels.
+
+Never miss a single chat. Every chat counts.
+
+Technical Support / General Support | In progress | Normal priority
+NOTE: When replying to this email please leave the subject-line intact.
+
+{JBHDREF:544090}
+
+    --  --
+reply above this line
+--  
+ 
+	  Hi,   
+ Thank you for contacting Technical Support. 
+   
+  SKM Power*Tools doesn’t automatically convert a project into labels. The usual workflow is to model the electrical system, run an arc-flash study, then create and print labels from the result. You can also customize the design.&nbsp;  Could you clarify what you mean by “convert” please? Do you have an existing SKM project or study you want to turn into labels or are you asking how to create labels in SKM? Also, which safety labels besides arc flash do you need?  
+   Best Regards, Medvin Martinez SKM System Analysis, Inc. 1 Pearl Street Redondo Beach, CA 90277  Sign up for training!  Live web-based and in-person available!     https://support.skm.com/Ticket/544090  (This email sent to:  manas_sawant@bradycorp.com)      
+
+
+
+
+ 
+ 
+ 
+ 
+ 
+ 
+  
+  
+  
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Missed Visitor Ale rt  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  Visitor Details  
+ 
+12 Nov 2026, 1:47 PM 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+ #20060 manas_sawant 
+  Email:  manas_sawant@bradycorp.com 
+
+  Department:  Support 
+
+  Website:   https://www.skm.com/Product.html  
+ To know more about this visitor   click here   
+  Note : Sender's email address can't be set as the &quot;From Address&quot;, as the DMARC policy implemented might block the emails that aren't sent via client servers. However, when the recipient tries to reply to this email, it would automatically be re-directed to the sender's mailbox.  Learn More   
+  
+ 
+ 
+
+
+ 
+ 
+ 
+  Visitor's message  
+   
+ 
+ 
+  I would like to undrestand how to convert from SKM to arc flash and other safety labels. 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+     
+ 
+ 
+ 
+ 
+ 
+  
+ 
+ 
+ 
+ Never miss a single chat. Every chat counts. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+    Technical Support / General Support | In progress | Normal priority  NOTE: When replying to this email please leave the subject-line intact.  
+	
+ 
+================================================================================
+
+=== [40] ID: 1a1ea7b7a0565150 | Thread: 1a1ea7b7a0565150 ===
+Date: Tue, 17 Nov 2026 17:08:32 +0000
+From: "Kaene Connington (via Google Sheets)" <drive-shares-dm-noreply@google.com>
+To: manas_sawant@bradycorp.com
+Subject: Spreadsheet shared with you: "NOVA/NEBULA **SOFTWARE** FORM-11234 Rev 3 Systems MRD-PRD-DVPR"
+Body:
+
+I've shared an item with you:
+
+NOVA/NEBULA **SOFTWARE** FORM-11234 Rev 3 Systems MRD-PRD-DVPR
+https://protect.checkpoint.com/v2/r01/___https://docs.google.com/spreadsheets/d/1M_B4t35aJ6URh13EpkeL6GQ_9HWgZtUA7wSV_leWF9I/edit?usp=sharing&ts=6afc8a10___.YzJ1OmJyYWR5Y29ycDpjOmc6NjQ5MmJlZWU1MWY3ODEwZTIzNWFkMmQzZTcyN2Y0ODc6NzpmOWRjOjZkZDczZWM5YzEyNWJkMzNlYjFiODhkZWIxN2U4MmZmZWE0OTdkYTA2NTQ4M2YwYmZjNDNjYjQxOThhNmRlNzg6cDpUOkY
+
+It's not an attachment -- it's stored online. To open this item, just click  
+the link above.
+
+Here's the software MRD for Nova/Nebula
+
+================================================================================
+
+=== [41] ID: 1a1ea6d318f19cba | Thread: 1a1ea6d318f19cba ===
+Date: Tue, 17 Nov 2026 16:52:54 +0000
+From: Gemini <gemini-notes@google.com>
+To: manas_sawant@bradycorp.com
+Subject: Notes: “Weekly Salesforce Review - BWS” Nov 17, 2026
+Body:
+
+Notes from “Weekly Salesforce Review - BWS”
+
+These notes have been sent to invited guests in your organization and can  
+be edited for accuracy.
+
+
+Open meeting notes
+
+
+The content was auto-generated on November 17, 2026, 10:51 AM CST and may  
+contain errors.
+
+
+Summary
+
+Software testing and bug tracking reviewed with printer rendering issues  
+and installation errors prioritized.
+
+
+Software version and testing
+Older software versions remain in active use while release candidate  
+testing proceeds. Image import problems require reproduction to isolate  
+rendering differences.
+
+Tool support and stability
+Editing workspace files causes application stability issues requiring  
+upgrades. Data automation printing failures are targeted as priority items.
+
+Printing and installation errors
+QR code sequence discrepancies emerge from combined fields during print  
+previews. Installation errors involving unverified publisher dynamic link  
+library files generate logs for knowledge bases.
+
+
+Suggested next steps
+
+
+
+Verify the label mark file bug: for attachments in the test release to test  
+and review after moving the item to Donna.
+
+Check the repository: to locate the source code and visibility of custom  
+and extension applications for apps engineering.
+
+Write up the Salesforce case: for the Brady workstation unverified  
+publisher DLL blocking error and tag Alex to review it before tomorrow.
+
+
+Please share your feedback on the meeting notes.
+
+
+Meeting records Document Notes by Gemini
+
+
+Is the content of this email helpful?
+Not Useful Email Useful Email
+
+
+Google LLC, 1600 Ampitheatre Parkway, Mountain View, CA 94043, USA
+
+You have received this email because meeting artifacts were initiated in  
+Google Meet.
+
+
+
+================================================================================
+
+=== [42] ID: 1a1ea688f34b6440 | Thread: 1a1ea688f34b6440 ===
+Date: Tue, 17 Nov 2026 10:47:50 -0600
+From: Dustin Stumpf <dustin_stumpf@bradycorp.com>
+To: Matt Luger <matt_luger@bradycorp.com>
+Subject: for i7500 refresh project (3rd party driver feedback)
+Body:
+
+Matt, some feedback on i7500 driver during my Asia trip.
+
+
+[Dustin] i7500 Driver: Jabil shared that our driver has Loftware gaps. What
+specific gaps does our i7500 driver have with Loftware?
+
+[Rendy] Loftware, Bartender, or CodeSoft—these types of label editor
+software use two methods to be compatible with barcode printers.
+
+   1. The most common way is using the drivers built-in the software. It
+   named "Loftware NiceLabel Drivers" under Loftware/Nicelabel. Loftware works
+   with printer manufacturers to merge the printer drivers into Loftware
+   NiceLabel Drivers. It is the most recommended way, resulting in almost Zero
+   errors. I heard we are working with Teklynx to add the i7500 driver into
+   CodeSoft, but it's not ready yet. However, we do not have any plans for
+   Bartender or Loftware.
+
+   2. Window driver. It is not the recommended way. In many cases, the
+   page/print parameters of the label editor software (Loftware, Bartender,
+   CodeSoft) conflict with the underlying settings of the Windows driver. It
+   will cause errors including content deviation, incomplete printing,
+   extra blank pages, jagged barcodes, distorted or garbled text, missing
+   printing, lagging, or data retention during continuous printing, etc. Jabil
+   case refers to this issue. Jabil's MES system is tightly bound to Loftware;
+   I was told Loftware made many custom modifications for Jabil. These
+   customizations involve multiple code-level modifications, which make it
+   even more difficult for our printers. But if the region can get quick
+   problem-solving from the NA software team, then it won't be a big problem.
+
+
+
+Thanks,
+
+*Dustin Stumpf*
+Director Global Product Management - Systems
+920-284-4684
+
+================================================================================
+
+=== [44] ID: 1a1ea65177ff0608 | Thread: 1a1ea65177ff0608 ===
+Date: Tue, 17 Nov 2026 11:44:02 -0500
+From: Joseph Ysasi <joseph_ysasi@bradycorp.com>
+To: Hannah Brakke <hannahb@labkey.com>
+Subject: Re: Brady SDK - LabKey
+Body:
+
+Hi Hannah:
+
+I hope all is well on your end!  I'm circling back on our previous
+conversation below.  I'd like to set up a follow-up call with our team
+(Tommy and Manas) to touch base again.  Let us know your availability in
+the next few days.
+
+Thanks!
+Joe
+
+On Thu, May 7, 2026 at 4:39 PM Joseph Ysasi <joseph_ysasi@bradycorp.com>
+wrote:
+
+> Hi Hannah,
+>
+> You're welcome and appreciate the follow up!  Yes I can do that and will
+> make a note to do so.  Let me know how your small pilot works out as well.
+> Thanks and reach out to me with any questions in the time being as well.
+>
+> Cheers,
+> Joe
+>
+> On Thu, May 7, 2026 at 3:08 PM Hannah Brakke <hannahb@labkey.com> wrote:
+>
+>> Hi Joe,
+>> Thanks so much for reaching out! We still haven't gotten to this. Mind
+>> checking in in a couple months and I'll try and priortize a small effort
+>> here in the meantime.
+>> Thanks!
+>> Hannah
+>>
+>> On Wed, Apr 29, 2026 at 5:18 AM Joseph Ysasi <joseph_ysasi@bradycorp.com>
+>> wrote:
+>>
+>>> Hi Hannah,
+>>>
+>>> I hope you're doing well and just circling back here again to see if
+>>> you're ready to re-engage with us on our printer conversations.  Have you
+>>> and your team been able to look at the Brady SDK
+>>> <https://www.bradyid.com/software/software_development_kit> yet?  Let
+>>> me know and I'll be happy to schedule a follow-up call in the next 1-2
+>>> weeks with you if so.
+>>>
+>>> Thanks!
+>>> Joe
+>>>
+>>> On Wed, Jan 28, 2026 at 1:15 PM Joseph Ysasi <joseph_ysasi@bradycorp.com>
+>>> wrote:
+>>>
+>>>> Great and talk to you then!  Thanks and hope its not too cold either.
+>>>> I've already have had enough of that where I am right now!
+>>>>
+>>>> On Wed, Jan 28, 2026 at 1:04 PM Hannah Brakke <hannahb@labkey.com>
+>>>> wrote:
+>>>>
+>>>>> Nope, that works! Thanks and have a great time in Boston (hope it's
+>>>>> not too cold!)
+>>>>> Hannah
+>>>>>
+>>>>> On Wed, Jan 28, 2026 at 10:00 AM Joseph Ysasi <
+>>>>> joseph_ysasi@bradycorp.com> wrote:
+>>>>>
+>>>>>> Okay no problem!  I can send out an invite now.  Let me know if you
+>>>>>> can't meet via Google Meet for some reason.
+>>>>>>
+>>>>>> Thanks,
+>>>>>> Joe
+>>>>>>
+>>>>>> On Wed, Jan 28, 2026 at 12:55 PM Hannah Brakke <hannahb@labkey.com>
+>>>>>> wrote:
+>>>>>>
+>>>>>>> Yes, I sure did! Thanks, Joe. Want me to send an invite or do you
+>>>>>>> want to?
+>>>>>>>
+>>>>>>> On Wed, Jan 28, 2026 at 9:49 AM Joseph Ysasi <
+>>>>>>> joseph_ysasi@bradycorp.com> wrote:
+>>>>>>>
+>>>>>>>> Hi Hannah,
+>>>>>>>>
+>>>>>>>> Yes that day would work for me and do you mean Thursday 2/26?
+>>>>>>>> Please advise and I've copied our product manager Kaene Connington on this
+>>>>>>>> message as well if he's available too.
+>>>>>>>>
+>>>>>>>> Thank you,
+>>>>>>>> Joe
+>>>>>>>>
+>>>>>>>> On Wed, Jan 28, 2026 at 11:58 AM Hannah Brakke <hannahb@labkey.com>
+>>>>>>>> wrote:
+>>>>>>>>
+>>>>>>>>> Hi Joe,
+>>>>>>>>> I'm out of town that week, but would Thursday 2/27 at 1pm (PT)
+>>>>>>>>> work for you?
+>>>>>>>>> Hannah
+>>>>>>>>>
+>>>>>>>>> On Tue, Jan 27, 2026 at 9:10 AM Joseph Ysasi <
+>>>>>>>>> joseph_ysasi@bradycorp.com> wrote:
+>>>>>>>>>
+>>>>>>>>>> Hi Hannah,
+>>>>>>>>>>
+>>>>>>>>>> You're welcome and I appreciate you letting me know you won't be
+>>>>>>>>>> at SLAS this year.  That's understandable and I'll be happy to let you know
+>>>>>>>>>> how this year's conference went.  Let's schedule a call for the week after
+>>>>>>>>>> if that works (week of Feb. 16).  I'm pretty available as of now and let me
+>>>>>>>>>> know some time and dates that work for you.
+>>>>>>>>>>
+>>>>>>>>>> Thanks!
+>>>>>>>>>> Joe
+>>>>>>>>>>
+>>>>>>>>>> On Tue, Jan 27, 2026 at 11:43 AM Hannah Brakke <
+>>>>>>>>>> hannahb@labkey.com> wrote:
+>>>>>>>>>>
+>>>>>>>>>>> Hi Joe,
+>>>>>>>>>>>
+>>>>>>>>>>> Thanks for reaching out! Unfortunately, we won’t be attending
+>>>>>>>>>>> SLAS this year. I’d love to hear how your experience has been with the
+>>>>>>>>>>> larger conferences, though. As a small company, we tend to be pretty
+>>>>>>>>>>> selective about which events we attend.
+>>>>>>>>>>>
+>>>>>>>>>>> It’s great to hear there have been improvements, I'd definitely
+>>>>>>>>>>> be interested in learning more when you have the chance. Would you like to
+>>>>>>>>>>> connect after you’re back from Boston?
+>>>>>>>>>>>
+>>>>>>>>>>> Hannah
+>>>>>>>>>>>
+>>>>>>>>>>> On Fri, Jan 23, 2026 at 10:45 AM Joseph Ysasi <
+>>>>>>>>>>> joseph_ysasi@bradycorp.com> wrote:
+>>>>>>>>>>>
+>>>>>>>>>>>> Hi Hannah,
+>>>>>>>>>>>>
+>>>>>>>>>>>> I hope all is well and having a great start to the new year!
+>>>>>>>>>>>> Are you attending SLAS coming up on February 9-11 in Boston?  Let me know
+>>>>>>>>>>>> and we'll be happy to meet up with you to continue our discussions on
+>>>>>>>>>>>> finding ways to help our mutual customers be compatible with our respective
+>>>>>>>>>>>> solutions.
+>>>>>>>>>>>>
+>>>>>>>>>>>> Brady has even been expanding our printing and scanning
+>>>>>>>>>>>> solutions, since the first time we talked in the not too distant past.  We
+>>>>>>>>>>>> can continue to discuss what mutual customers we can start working towards
+>>>>>>>>>>>> to keep the momentum going.
+>>>>>>>>>>>>
+>>>>>>>>>>>> Please advise your availability and we can meet during the
+>>>>>>>>>>>> show, or offsite if that's easier.  Brady will be exhibiting at booth #735
+>>>>>>>>>>>> and look forward to reconnecting with you.
+>>>>>>>>>>>>
+>>>>>>>>>>>> Thanks and best regards,
+>>>>>>>>>>>>
+>>>>>>>>>>>> Joe Ysasi
+>>>>>>>>>>>>
+>>>>>>>>>>>> On Thu, Oct 23, 2025 at 2:53 PM Joseph Ysasi <
+>>>>>>>>>>>> joseph_ysasi@bradycorp.com> wrote:
+>>>>>>>>>>>>
+>>>>>>>>>>>>> Hi Hannah,
+>>>>>>>>>>>>>
+>>>>>>>>>>>>> You're welcome and appreciate the follow up on your end!  That
+>>>>>>>>>>>>> works for me and keep me posted.  Likewise we can check on our end too as
+>>>>>>>>>>>>> needed for the same.
+>>>>>>>>>>>>>
+>>>>>>>>>>>>> Take care and I'll make a note to circle back again in the
+>>>>>>>>>>>>> not too distant future.
+>>>>>>>>>>>>>
+>>>>>>>>>>>>> Thanks!
+>>>>>>>>>>>>> Joe
+>>>>>>>>>>>>>
+>>>>>>>>>>>>> On Wed, Oct 22, 2025 at 11:52 PM Hannah Brakke <
+>>>>>>>>>>>>> hannahb@labkey.com> wrote:
+>>>>>>>>>>>>>
+>>>>>>>>>>>>>> Hi Joe,
+>>>>>>>>>>>>>> Thanks so much for reaching out! This fall has been pretty
+>>>>>>>>>>>>>> busy, I apologize for the delay in response.
+>>>>>>>>>>>>>> I'm thinking the best way to drive this might be to work with
+>>>>>>>>>>>>>> a mutual customer that would be interested in getting our system integrated
+>>>>>>>>>>>>>> with Brady printers directly. Let me ask around internally to see if our
+>>>>>>>>>>>>>> services team have good ideas and I'll circle back in a couple weeks.
+>>>>>>>>>>>>>> Thanks!
+>>>>>>>>>>>>>> Hannah
+>>>>>>>>>>>>>>
+>>>>>>>>>>>>>> On Mon, Oct 20, 2025 at 10:21 AM Joseph Ysasi <
+>>>>>>>>>>>>>> joseph_ysasi@bradycorp.com> wrote:
+>>>>>>>>>>>>>>
+>>>>>>>>>>>>>>> Hi Hannah,
+>>>>>>>>>>>>>>>
+>>>>>>>>>>>>>>> Happy Monday!  I'm circling back on my previous email and
+>>>>>>>>>>>>>>> let me know your thoughts.  I'll be happy to schedule a brief call as
+>>>>>>>>>>>>>>> needed too.  Take care and look forward to further collaborating!
+>>>>>>>>>>>>>>>
+>>>>>>>>>>>>>>> Thanks,
+>>>>>>>>>>>>>>> Joe
+>>>>>>>>>>>>>>>
+>>>>>>>>>>>>>>> On Tue, Oct 7, 2025 at 11:06 AM Joseph Ysasi <
+>>>>>>>>>>>>>>> joseph_ysasi@bradycorp.com> wrote:
+>>>>>>>>>>>>>>>
+>>>>>>>>>>>>>>>> Hi Hannah,
+>>>>>>>>>>>>>>>>
+>>>>>>>>>>>>>>>> I hope all is well and checking in again on our previous
+>>>>>>>>>>>>>>>> conversation.  We've had some further developments with our printers, SDKs
+>>>>>>>>>>>>>>>> and let us know if it's a good time to review this.  Take care and look
+>>>>>>>>>>>>>>>> forward to connecting again!
+>>>>>>>>>>>>>>>>
+>>>>>>>>>>>>>>>> Thanks,
+>>>>>>>>>>>>>>>> Joe
+>>>>>>>>>>>>>>>>
+>>>>>>>>>>>>>>>> On Tue, Jul 8, 2025 at 11:38 AM Joseph Ysasi <
+>>>>>>>>>>>>>>>> joseph_ysasi@bradycorp.com> wrote:
+>>>>>>>>>>>>>>>>
+>>>>>>>>>>>>>>>>> Hi Hannah,
+>>>>>>>>>>>>>>>>>
+>>>>>>>>>>>>>>>>> You're welcome and appreciate the update and response!
+>>>>>>>>>>>>>>>>> Sounds good and we can circle back at that time.
+>>>>>>>>>>>>>>>>>
+>>>>>>>>>>>>>>>>> Thanks!
+>>>>>>>>>>>>>>>>> Joe
+>>>>>>>>>>>>>>>>>
+>>>>>>>>>>>>>>>>> On Tue, Jul 8, 2025 at 11:07 AM Hannah Brakke <
+>>>>>>>>>>>>>>>>> hannahb@labkey.com> wrote:
+>>>>>>>>>>>>>>>>>
+>>>>>>>>>>>>>>>>>> Hi Joe,
+>>>>>>>>>>>>>>>>>> Thanks for checking in! I think we'll be in a better
+>>>>>>>>>>>>>>>>>> position in a couple months, I'll add it to my calendar to reach out closer
+>>>>>>>>>>>>>>>>>> to the end of summer.
+>>>>>>>>>>>>>>>>>> Hannah
+>>>>>>>>>>>>>>>>>>
+>>>>>>>>>>>>>>>>>> On Tue, Jul 8, 2025 at 7:02 AM Joseph Ysasi <
+>>>>>>>>>>>>>>>>>> joseph_ysasi@bradycorp.com> wrote:
+>>>>>>>>>>>>>>>>>>
+>>>>>>>>>>>>>>>>>>> Hi Hannah,
+>>>>>>>>>>>>>>>>>>>
+>>>>>>>>>>>>>>>>>>> I hope your summer is going well so far!  Just want to
+>>>>>>>>>>>>>>>>>>> see if you guys are in a position to further our discussion on
+>>>>>>>>>>>>>>>>>>> compatibility with your software and Brady printers.  Let us know and will
+>>>>>>>>>>>>>>>>>>> be happy to set up a call here soon if so.
+>>>>>>>>>>>>>>>>>>>
+>>>>>>>>>>>>>>>>>>> Thanks!
+>>>>>>>>>>>>>>>>>>>
+>>>>>>>>>>>>>>>>>>> *Joe Ysasi*
+>>>>>>>>>>>>>>>>>>> Strategic Account Manager
+>>>>>>>>>>>>>>>>>>> *Brady Corporation*
+>>>>>>>>>>>>>>>>>>> Phone:  +1.888.250.3082 <(888)%20250-3082>
+>>>>>>>>>>>>>>>>>>> Mobile:  +1.617.429.2007 <(617)%20429-2007>
+>>>>>>>>>>>>>>>>>>>
+>>>>>>>>>>>>>>>>>>>
+>>>>>>>>>>>>>>>>>>> On Thu, Apr 24, 2025 at 1:36 PM Joseph Ysasi <
+>>>>>>>>>>>>>>>>>>> joseph_ysasi@bradycorp.com> wrote:
+>>>>>>>>>>>>>>>>>>>
+>>>>>>>>>>>>>>>>>>>> Hi Hannah,
+>>>>>>>>>>>>>>>>>>>>
+>>>>>>>>>>>>>>>>>>>> Fantastic and see you then!
+>>>>>>>>>>>>>>>>>>>>
+>>>>>>>>>>>>>>>>>>>> Joe
+>>>>>>>>>>>>>>>>>>>>
+>>>>>>>>>>>>>>>>>>>> On Thu, Apr 24, 2025 at 12:25 PM Hannah Brakke <
+>>>>>>>>>>>>>>>>>>>> hannahb@labkey.com> wrote:
+>>>>>>>>>>>>>>>>>>>>
+>>>>>>>>>>>>>>>>>>>>> Hi Joe,
+>>>>>>>>>>>>>>>>>>>>> Yes, I will be! We'll make sure to stop by.
+>>>>>>>>>>>>>>>>>>>>>
+>>>>>>>>>>>>>>>>>>>>> On Thu, Apr 24, 2025 at 6:24 AM Joseph Ysasi <
+>>>>>>>>>>>>>>>>>>>>> joseph_ysasi@bradycorp.com> wrote:
+>>>>>>>>>>>>>>>>>>>>>
+>>>>>>>>>>>>>>>>>>>>>> Hi Hannah,
+>>>>>>>>>>>>>>>>>>>>>>
+>>>>>>>>>>>>>>>>>>>>>> We appreciate the updates and head's up from your
+>>>>>>>>>>>>>>>>>>>>>> end.  Yes, let us know and we'll be happy to further discuss soon.
+>>>>>>>>>>>>>>>>>>>>>>
+>>>>>>>>>>>>>>>>>>>>>> FYI I'll be at the ISBER Annual Meeting in Montreal
+>>>>>>>>>>>>>>>>>>>>>> in a few weeks.  Let me know if you or someone on your team will be there.
+>>>>>>>>>>>>>>>>>>>>>> Feel free to stop by and say hello if you are!
+>>>>>>>>>>>>>>>>>>>>>>
+>>>>>>>>>>>>>>>>>>>>>> Thanks,
+>>>>>>>>>>>>>>>>>>>>>>
+>>>>>>>>>>>>>>>>>>>>>> *Joe Ysasi*
+>>>>>>>>>>>>>>>>>>>>>> Strategic Account Manager
+>>>>>>>>>>>>>>>>>>>>>> *Brady Corporation*
+>>>>>>>>>>>>>>>>>>>>>> Phone:  +1.888.250.3082 <(888)%20250-3082>
+>>>>>>>>>>>>>>>>>>>>>> Mobile:  +1.617.429.2007 <(617)%20429-2007>
+>>>>>>>>>>>>>>>>>>>>>>
+>>>>>>>>>>>>>>>>>>>>>> *Brady Laboratory Identification Solutions
+>>>>>>>>>>>>>>>>>>>>>> <https://protect.checkpoint.com/v2/r01/___https://brady.widen.net/s/w5bxrqdrgg/brady_laboratory_material_guide___.YzJ1OmJyYWR5Y29ycDpjOmc6MTg1OGE0MGMwMzE5YjY4NWI3MzBjZDcxZmQwMjQxNTI6Nzo5ODQyOmUwZmU0YmU1NzgzY2E1Mzk3YjhlMDg3MGMyMmMyOWE0YzBiZjFiNGYyZWE1NWExOTAyMDM5ZjUxOTEwZDg1MWY6aDpUOkY>*
+>>>>>>>>>>>>>>>>>>>>>>
+>>>>>>>>>>>>>>>>>>>>>> On Thu, Apr 24, 2025 at 12:00 AM Hannah Brakke <
+>>>>>>>>>>>>>>>>>>>>>> hannahb@labkey.com> wrote:
+>>>>>>>>>>>>>>>>>>>>>>
+>>>>>>>>>>>>>>>>>>>>>>> Thanks, Tommy, this is great! Give me a few weeks to
+>>>>>>>>>>>>>>>>>>>>>>> check in with a dev here, they're tied up with other story priorities at
+>>>>>>>>>>>>>>>>>>>>>>> the moment, and then I'll reach out to schedule something once we've had
+>>>>>>>>>>>>>>>>>>>>>>> time to have a look!
+>>>>>>>>>>>>>>>>>>>>>>> Thanks,
+>>>>>>>>>>>>>>>>>>>>>>> Hannah
+>>>>>>>>>>>>>>>>>>>>>>>
+>>>>>>>>>>>>>>>>>>>>>>>
+>>>>>>>>>>>>>>>>>>>>>>> On Tue, Apr 22, 2025 at 11:33 AM Tommy Swartz <
+>>>>>>>>>>>>>>>>>>>>>>> thomas_swartz@bradycorp.com> wrote:
+>>>>>>>>>>>>>>>>>>>>>>>
+>>>>>>>>>>>>>>>>>>>>>>>> Hi Hannah,
+>>>>>>>>>>>>>>>>>>>>>>>>
+>>>>>>>>>>>>>>>>>>>>>>>> Thanks again for taking the time this morning to
+>>>>>>>>>>>>>>>>>>>>>>>> chat about integrating Brady printers with LabKey sample management
+>>>>>>>>>>>>>>>>>>>>>>>> software. I've included Joe and Aman  here to get started with next
+>>>>>>>>>>>>>>>>>>>>>>>> steps on a scoping call.
+>>>>>>>>>>>>>>>>>>>>>>>>
+>>>>>>>>>>>>>>>>>>>>>>>> Here is a link with an overview on our SDK
+>>>>>>>>>>>>>>>>>>>>>>>> capabilities and the printers that are compatible: Brady
+>>>>>>>>>>>>>>>>>>>>>>>> SDK Overview
+>>>>>>>>>>>>>>>>>>>>>>>> <https://www.bradyid.com/software/software_development_kit>
+>>>>>>>>>>>>>>>>>>>>>>>>
+>>>>>>>>>>>>>>>>>>>>>>>> Let us know who on your side you want to connect
+>>>>>>>>>>>>>>>>>>>>>>>> with for a call and we can find a good time from there!
+>>>>>>>>>>>>>>>>>>>>>>>>
+>>>>>>>>>>>>>>>>>>>>>>>> Thanks,.
+>>>>>>>>>>>>>>>>>>>>>>>> Tommy
+>>>>>>>>>>>>>>>>>>>>>>>>
+>>>>>>>>>>>>>>>>>>>>>>>> --
+>>>>>>>>>>>>>>>>>>>>>>>> *Tommy Swartz*
+>>>>>>>>>>>>>>>>>>>>>>>> Sales Manager - West
+>>>>>>>>>>>>>>>>>>>>>>>> Based in: Seattle, WA
+>>>>>>>>>>>>>>>>>>>>>>>> *Brady Corporation*
+>>>>>>>>>>>>>>>>>>>>>>>> Phone:  425-922-2404 <(425)%20922-2404>
+>>>>>>>>>>>>>>>>>>>>>>>> Customer Service: 888-272-3946 <(888)%20272-3946>
+>>>>>>>>>>>>>>>>>>>>>>>> Tech Support: 800-643-8766 <(800)%20643-8766>
+>>>>>>>>>>>>>>>>>>>>>>>>
+>>>>>>>>>>>>>>>>>>>>>>>>
+>>>>>>>>>>>>>>>>>>>>>>>>
+
+================================================================================
+
+=== [45] ID: 1a1ea60aa0d0b0aa | Thread: 1a1ea60aa0d0b0aa ===
+Date: Tue, 17 Nov 2026 10:39:13 -0600
+From: Dustin Stumpf <dustin_stumpf@bradycorp.com>
+To: Manas Sawant <Manas_Sawant@bradycorp.com>, Brian Gmach <brian_gmach@bradycorp.com>
+Subject: Loftware acquires Seagull Scientific
+Body:
+
+
+Manas and Brian,
+
+Loftware just announced its acquisition of Seagull Scientific (BarTender).
+This acquisition significantly shakes up our software competitive
+landscape. You can read about it here:
+https://www.loftware.com/resources/seagull-bartender-acquisition
+
+
+
+[image: image.png]
+
+
+Thanks,
+
+*Dustin Stumpf*
+Director Global Product Management - Systems
+920-284-4684
+
+================================================================================
+
+=== [46] ID: 1a1ea6079d596726 | Thread: 1a0ee994b933a7b6 ===
+Date: Tue, 17 Nov 2026 11:39:00 -0500
+From: Joseph Ysasi <joseph_ysasi@bradycorp.com>
+To: Wanting Ren <wanting_ren@bradycorp.com>
+Subject: Re: Small Diameter, Self Lam w/ Wraptor
+Body:
+
+Hi Wanting & Shawn:
+
+I know most of you are aware that Manas and myself weren't able to travel
+to China this week due to the US travel issues.  We still want to make sure
+this project stays active and in the forefront from a customer and
+organizational perspective.  Please provide a brief update here and we can
+set up an internal call to review in the next few days.
+
+Thanks and best regards,
+
+*Joe Ysasi*
+Global Account Manager
+*Brady Corporation*
+Phone:  +1.888.250.3082 <(888)%20250-3082>
+Mobile:  +1.617.429.2007 <(617)%20429-2007>
+
+On Wed, Oct 14, 2026 at 8:31 AM Wanting Ren <wanting_ren@bradycorp.com>
+wrote:
+
+> Hi Emily,
+>
+> I got feedback from China sales team that, apart from the listed sizes,
+> there are two often-used sizes 25mm x 30mm and 25.4mm x 36.5mm.
+>
+> Many Thanks!
+>
+> *Wanting Ren*
+> PhD & R&D Manager
+> APAC R&D Material
+> *Brady Corporation*
+> Phone:  +86-10-84760552 <+86%2010%208476%200552>
+> Mobile:  +86-13911907574 <+86%20139%201190%207574>
+>
+>
+>
+>
+> On Mon, Oct 12, 2026 at 11:02 PM Emily Ralph <emily_ralph@bradycorp.com>
+> wrote:
+>
+>> Hi All,
+>>
+>> Please see deck below to guide next week's conversation. Feel free to
+>> change/update as needed.
+>>
+>>
+>> https://docs.google.com/presentation/d/1IikGKcb6AgRfIK2d0B8X16BPlcnMhcnlDMVxojnycdY/edit?usp=sharing
+>>
+>> @Wanting Ren <wanting_ren@bradycorp.com> die sizes for the Wraptor are
+>> linked here
+>> <https://docs.google.com/spreadsheets/d/1uhqazEK-6-Tq2EnD4s2uwkyhVqiNx3wqeZtWWLiqwAQ/edit?usp=sharing>.
+>> Please confirm what die sizes should be in scope for the new S#s or if
+>> additional sizes are needed.
+>>
+>> Thanks,
+>> Emily
+>>
+>> *Emily Ralph*
+>> Sr. Product Manager
+>>
+>> *Brady Corporation*Mobile: 414-469-5865 <(414)%20469-5865>
+>>
+>>
+>> On Tue, Sep 29, 2026 at 3:27 PM Emily Ralph <emily_ralph@bradycorp.com>
+>> wrote:
+>>
+>>> Hi All,
+>>>
+>>> First draft of MRD linked here
+>>> <https://docs.google.com/spreadsheets/d/16WPxUErAiP9Wv1b0Xo7MJ_GF7Eea9DKGOMM3zkBOnwo/edit?usp=sharing>.
+>>> Information needed from Stone/Wanting (correspond to red highlighted MRD
+>>> requirements):
+>>>
+>>>    - Confirm specific die sizes or label LxW needed in S3209 + S3470
+>>>    (required to populate "Materials List" tab)
+>>>    - Confirm target landed cost for WRAP type rolls in China
+>>>    - Confirm target landed cost for A62 type rolls in China
+>>>    - Confirm incremental units for A6200 (per year) -> should align to
+>>>    NPV worksheet
+>>>    - Confirm incremental units for A6500 (per year) -> should align to
+>>>    NPV worksheet
+>>>    - Confirm incremental units for A6500-FO (per year) -> should align
+>>>    to NPV worksheet
+>>>    - Confirm any new label sizes (0.75" is shortest down-web allowed,
+>>>    how does this change with smaller OD)
+>>>    - Confirm customer spec for label lifting
+>>>    - Confirm customer spec for telescoping
+>>>    - + any additional comments or desired changes to other MRD items
+>>>
+>>> **Please note that the A6200 is currently qualified down to 1.2mm OD
+>>> Fiber Optic. The A6500 is not**
+>>>
+>>> This information will help R&D to provide an accurate estimate.
+>>>
+>>> Thanks,
+>>> Emily
+>>>
+>>> *Emily Ralph*
+>>> Sr. Product Manager
+>>>
+>>> *Brady Corporation*Mobile: 414-469-5865 <(414)%20469-5865>
+>>>
+>>>
+>>> On Tue, Sep 29, 2026 at 2:26 PM Manas Sawant <manas_sawant@bradycorp.com>
+>>> wrote:
+>>>
+>>>> Sending notes from our meeting today.
+>>>>
+>>>> *Must-Haves*
+>>>>
+>>>>    -
+>>>>
+>>>>    *Material Properties:* Halogen-free and self-laminating.
+>>>>    -
+>>>>
+>>>>    *Target Diameter:* 1.3 mm – 1.6 mm.
+>>>>    -
+>>>>
+>>>>    *Financials (Landed in China):*
+>>>>    -
+>>>>
+>>>>       Cost: < $1.50 USD / sq.m.
+>>>>       -
+>>>>
+>>>>       Target Margin: 60%.
+>>>>       -
+>>>>
+>>>>    *Performance & Compliance:*
+>>>>    -
+>>>>
+>>>>       Temperature Range: -40°C to 80°C.
+>>>>       -
+>>>>
+>>>>       Chemical Resistance: Match B-427 standards.
+>>>>       -
+>>>>
+>>>>       Technical Data: Meet S-3209 and S-3470 TDS requirements.
+>>>>       -
+>>>>
+>>>>       UV Testing: Include ASTM compliance claims on the TDS.
+>>>>       -
+>>>>
+>>>>    *System Compatibility:* Must be compatible with Wraptor.
+>>>>
+>>>> *Nice-to-Haves*
+>>>>
+>>>>    -
+>>>>
+>>>>    *Expanded Diameter Range:* 0.8 mm – 1.5 mm.
+>>>>
+>>>> *Gate 1 Deliverables*
+>>>>
+>>>>    -
+>>>>
+>>>>    *October 7 (China):* Complete NPV worksheet for China. Focus on
+>>>>    hardware only, assuming material is available. *(Owner: Stone)*Assume
+>>>>    the label business is already won (no new materials development needed;
+>>>>    existing S#s have sufficient performance).
+>>>>    -
+>>>>       -
+>>>>
+>>>>       Only include consumable volume if a Wraptor sale guarantees an
+>>>>       *increase* in consumable volume (count incremental account
+>>>>       volume only; base volume is assumed won).
+>>>>       -
+>>>>
+>>>>       Account for cannibalization risks (e.g., global accounts
+>>>>       switching away from existing SKUs).
+>>>>       -
+>>>>       -
+>>>>
+>>>>       Use landed cost in APAC and the current APAC average sales price
+>>>>       (e.g., standard distributor discount or other measure).
+>>>>       -
+>>>>
+>>>>       Include only the *incremental* unit volume to be gained from
+>>>>       this development (exclude current Wraptor forecasts/growth not dependent on
+>>>>       this project).
+>>>>       -
+>>>>
+>>>>       Include both A6200 & A6500 models (if dictated by project specs).
+>>>>       -
+>>>>
+>>>>       Include Fiber Optic or Standard versions (if dictated by project
+>>>>       specs).
+>>>>       -
+>>>>
+>>>>    *October 9 (US):* Draft Market Requirements Document (MRD). *(Owner:
+>>>>    Emily)*
+>>>>
+>>>>
+>>>>    -
+>>>>
+>>>>    *October 15 (US):* Review the business case with Leadership.
+>>>>
+>>>>
+>>>> @Stone Ren <stone_ren@bradycorp.com> , @Wanting Ren
+>>>> <wanting_ren@bradycorp.com>, if you need any support with the NPV
+>>>> worksheet, please set up a working meeting with Emily and me. Walking
+>>>> through it together will give you a clear overview of the process for
+>>>> future reference. Our goal is to ensure we have the best analysis to guide
+>>>> development investments.
+>>>>
+>>>>
+>>>> Manas
+>>>>
+>>>
+
+================================================================================
+
+=== [47] ID: 1a1ea57b1d9d6d95 | Thread: 1a1ea57b1d9d6d95 ===
+Date: Tue, 17 Nov 2026 10:29:15 -0600
+From: Dustin Stumpf <dustin_stumpf@bradycorp.com>
+To: Ben Caccese <benjamin_caccese@bradycorp.com>, Austin Klingner <austin_klingner@bradycorp.com>, Kaene Connington <kaene_connington@bradycorp.com>, Manas Sawant <Manas_Sawant@bradycorp.com>, Emily Ralph <emily_ralph@bradycorp.com>, Nicole Nelson <nicole_nelson@bradycorp.com>, Andrew Roberts <andrew_roberts@bradycorp.com>, Dana Haulica <dana_haulica@bradycorp.com>, Brian Schumacher <brian_schumacher@bradycorp.com>, Alexis Poellinger <alexis_poellinger@bradycorp.com>, Krista Turnage <krista_turnage@bradycorp.com>, Todd Kessel <todd_kessel@bradycorp.com>, Brian Stelter <scot_stelter@bradycorp.com>
+Subject: Asia Trip Recap
+Body:
+
+
+Good Morning All,
+
+Last week I had the privilege of traveling to Seoul, Korea and Shanghai,
+China where I visited with 4 IDS customers, 2 IPS customers, our IPS
+manufacturing plant, and the IDS Wuxi manufacturing site. Below are my key
+takeaways across Systems, Software, and Materials GPM categories. The
+full recap
+of my trip can befound here
+<https://docs.google.com/document/d/1N65J6YWa1gJ079fk8_aaE-dJcfxk6yy_OARro1su6_A/edit?tab=t.0>.
+Attached are a few random photos.
+
+   - *Electronics Market Potential*: We seem underpenetrated, there may be
+   new material potential, and we could better market our unique offering to
+   this key vertical.
+   - *E68 works for E&E*: This printer is meeting the China E&E market
+   need, positioned well against the ZT610. PD45/46 may compete well against
+   the Zebra ZT411.
+   - *IPS & IDS Overlap*: The IPS China printer business is 80%
+   manufacturing, but they lack material knowledge. Strong partnership
+   potential exists between IDS & IPS in the region.
+   - *Chip Programming*: Wuxi already locally programs M6 & M7 smart chips,
+   though some restrictions are in place. I approve Wuxi doing this for S-3638
+   in B85 roll format.
+   - *Open Core Wraptor*: The local wraptor sells for $9,000 and wraps 0.4
+   - 20mm OD. We continue to explore our automation portfolio gaps on small
+   and large diameters.
+   - *Custom Materials*: Wuxi custom team produces quotes in 1-2 days. I
+   suspect Asia has process improvement suggestions if they reviewed the US
+   process.
+   - *Lower Cost Materials*: Could we better compete on cost if we
+   developed non-differentiated B# material development locally in Penang for
+   our non-differentiated materials (e.g. B-423) using the same suppliers we
+   use in Florist, but draw from the suppliers' local Asia plants for cost
+   savings?
+
+
+Thanks,
+
+*Dustin Stumpf*
+Director Global Product Management - Systems
+920-284-4684
+
+================================================================================
+

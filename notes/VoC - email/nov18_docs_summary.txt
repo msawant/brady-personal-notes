@@ -1,0 +1,239 @@
+=== DOCS (6) ===
+
+Doc ID: 1-RdQz3w0W2Ie9VboHPpTkodU7KsBzkrf7qjr7odyfk0
+Title: Weekly Salesforce Review - BWS - 2026/11/17 10:31 CST - Notes by Gemini
+Content Length: 4581
+Content:
+
+Weekly Salesforce Review - BWS
+Invited         
+Attachments 
+Meeting records  
+
+
+Summary
+Software testing and bug tracking reviewed with printer rendering issues and installation errors prioritized.Software version and testingOlder software versions remain in active use while release candidate testing proceeds. Image import problems require reproduction to isolate rendering differences.Tool support and stabilityEditing workspace files causes application stability issues requiring upgrades. Data automation printing failures are targeted as priority items.Printing and installation errorsQR code sequence discrepancies emerge from combined fields during print previews. Installation errors involving unverified publisher dynamic link library files generate logs for knowledge bases.
+
+
+Next steps
+Verify the label mark file bug: for attachments in the test release to test and review after moving the item to Donna.
+Check the repository: to locate the source code and visibility of custom and extension applications for apps engineering.
+Write up the Salesforce case: for the Brady workstation unverified publisher DLL blocking error and tag Alex to review it before tomorrow.
+
+
+Details
+Software Version Discussions and Meeting Attendance: A home computer version of Finale from 2014 remains in use, which originally cost approximately 150 dollars. Meeting attendance was reviewed to confirm participant acceptances (00:00:35).
+
+RC1 Testing and Label Mark File Verification: Testing candidate release one includes a bug verification for the label mark file (00:00:59). Because attachments are present, they will be tested with zero effort and no code required (00:01:15).
+
+Image Import and Print Quality Troubleshooting: An issue was noted regarding images not importing in good quality Portable Network Graphics format with poor print quality compared to direct Portable Network Graphics printing (00:01:37). The problem may be related to the 5300 printer utilizing different rendering methods compared to other printers, potentially involving direct two-dimensional rendering differences, and requires reproduction (00:02:26).
+
+XMT Tool Support and Application Stability: Issues involving editing label index labels created with the XMT tool were discussed regarding administrative permissions (00:03:33). Editing workspace files created from XMT causes application stability issues (00:04:00). The source code is present in the repository but hidden in custom and extensions applications, being handled directly by apps engineering for specific customers (00:04:47). The component has not yet been ported to .NET Core, with plans for apps engineering to try an upgrade to .NET 10 first (00:05:34). Several XMT bugs are tracked in the application engineering Azure DevOps backlog (00:06:08).
+
+Data Automation Black Custom Label Printing: An issue was identified where printing black custom labels in data automation templates works correctly in print partner but fails in data automation, with white placeholder text failing to print (00:06:57). This issue is targeted as a priority one item for February with an estimated half-point effort due to data automation learning curves (00:07:40).
+
+Custom Designer QR Code Sequence Discrepancy: A discrepancy was found with custom designer QR codes created using combined fields, where they scan correctly in the label creation area but display and scan with incorrect sequence numbering in print preview (00:08:22). The root cause is attributed to combined fields, though recent trunk updates may contain related fixes (00:09:07).
+
+Part Printing Failure with M511: A specific part failed to print with the M511 printer on the latest production release (00:10:08). Developer review is planned to assess the effort required for investigation (00:10:37).
+
+Brady Workstation Unverified Publisher DLL Installation Error: A customer support case from Japan involves a Brady Workstation installation error where a Windows popup blocks an unverifie
+================================================================================
+
+Doc ID: 1e5RK3lcSPcs4yfj9anzdFhGvH-JB8sm5NHiCPIHyaQw
+Title: Software Sprint Review: Onboard Editor for Nova/Nebula - 2026/11/17 07:27 CST - Notes by Gemini
+Content Length: 2336
+Content:
+Please rate the new Quick notes tab by taking a short survey.
+
+Software Sprint Review: Onboard Editor for Nova/Nebula
+
+
+                                                                                                
+
+UI updates and WASM migration discussed with printer communication pipeline progress
+
+Text and object UI enhancements
+Keith Ulrich updated the UI for text objects, adding positioning, vertical text, and reverse color features.
+Keith Ulrich modified auto fit to disable word wrapping initially, enabling wrapping automatically upon box resizing.
+The team updated UI elements for barcode symbols and expanded the shape library.
+Katie noted fractional font sizes cause text to align tightly against box boundaries.
+
+Barcode symbology library migration
+Susan Burns transitioned barcode encoding to a WAM package wrapping C++ code for platform consistency.
+Symbology support matches AP capabilities, including GS1 barcodes and QR error correction controls.
+
+Line mode and first run experience functionality
+Tim McCarthy implemented first run experience focusing on the screen and supporting multi-line input.
+Line mode fully operates across landscape and portrait orientations, handling text alignment and rotation.
+
+Printer communication and firmware integration
+Susan Burns established a proof of concept for communication between the editor and core printer.
+The architecture review for printer communication plumbing is scheduled for tomorrow.
+The team is evaluating package size and memory constraints for installing the editor within firmware.
+
+Next steps
+[Susan Burns] Send the build link: in the Slack topic for Friday's main build version.
+[Susan Burns] Update the printer: with the build and compare JavaScript files in the onboard editor to reproduce the issue.
+[Adam McMahon] Check with Brett: regarding package builds and the unauthorized error message.
+[Adam McMahon] Post the pipeline build: from last Wednesday in the firmware integrations Slack channel.
+[Unassigned] Work with firmware devops: to extract common barcode library components into a sharable library without code duplication.
+
+
+
+
+Want to see more? View the full notesTip: You can always access your full notes from the left sidebar.
+
+
+
+You should review Gemini's notes to make sure they're accurate. Get tips and learn how Gemini takes notes
+
+================================================================================
+
+Doc ID: 1N65J6YWa1gJ079fk8_aaE-dJcfxk6yy_OARro1su6_A
+Title: Asia Trip Recap - November 7-14, 2026
+Content Length: 8308
+Content:
+Asia Trip Recap - November 7-14, 2026
+
+Key Takeaways
+Electronics Market: We seem underpenetrated in the electronics market, as we have business with some large players but with only a small portion of their business units. There seems to be new material potential, based on SK Hynnix feedback and competitor solutions. We should explore positioning our laser markable polyimides along with Gravotech Fiber integrated lasers for inline PCB marking. We should better position our overall material and printer capabilities and market them directly to this key segment. 
+E68 for E&E: This printer is meeting the China E&E market need, positioned against the ZT610. We will explore using the PD45/46 to compete locally against the Zebra ZT411. The PX940 presents opportunity as well, but print performance (registration) and verification gaps (full verification and software) remain barriers. 
+IPS/IDS Overlap: The IPS China printer business is 80% manufacturing, presenting heavy overlap with the IDS China team. IPS lacks material knowledge and seldom speaks with customers about the label materials used with the IPS printers they are selling. Strong partnership potential exists between IDS & IPS in the region.
+Wuxi Chip Programming: Our IDS Wuxi plant already has the capability of locally programming consumable smart chips. They’ve been ordering unprogrammed chips via SAP and programming them locally for custom B# since 2014 for our B3x, M6, and M7 consumables. They are only able to program B#, and are restricted in setting up new parts in our Parts Database. I’ve given Kaene/Rendy the approval to do this for S-3638 in B85 roll format in China. 
+Open Core Wraptor: The local China open-core wraptor solution sells for $9,000. It is capable of wrapping 0.4 - 12mm OD in its standard setup. However, a customer can swap a different jaw in the field to enable wrapping up to 20 mm OD. Our automation portfolio is missing the mark on both small diameter and large diameters. We remain committed to exploring those gaps.
+Custom Materials: Asia custom team turns around a quote in 1-2 days, while the US process is far more cumbersome. I would suspect there are process improvement suggestions Asia would have if they looked at the US process.
+Lower Cost Materials: Is there a business case to do B# material development locally in Penang for our non-differentiated materials (e.g. B-423) using the same suppliers we use in Florist, but draw from the suppliers' local Asia plants for cost savings? 
+
+LG Innotek (IDS Korea)
+$15b annual revenue across 3 business units: Optics, PCBs, and Automotive. 
+We met with Jinsoo Kim, head of their procurement team for Automotive
+5 manufacturing locations: Mexico, Poland, Korea, Indonesia, China
+We supply custom B-767, B-777, and B-727 polyimides for reflow process PCBs
+Customer provides label material specification, but LG is able to recommend alternatives if they feel it is better for performance
+Prefer Brady as our materials are higher performing and we can offer custom 
+Jinsoo stated that Brady would have a greater opportunity to displace Zebra printers if we also offered low cost paper or polypropylene materials. This is because it would simplify the RFQ process by supplying from a single source for both printers and materials, regardless of material performance need.
+SK Hynnix (IDS Korea)
+Integrated device manufacturer (IDM) of DRAM, Flash, SSDs, and other memory
+We met with various members of their Thermo-Mechanical Development team
+We supply SPC, Graphite (Heat Dispersion) Label, S3700, BBP37, B-595, LOTO, S-5180 (B423 alternative), SSD label, and more
+They print PID labels on Zebra printers.
+They inquired about a variety of new product concepts that we should explore for feasibility, market need, and pervasiveness:
+.5-1 mm thick (60-80 micron) ESD PET for SSDs
+Immersion Cooling-Compatible Product Labels engineered to survive permanent submersion in dielectric fluid without peeling, fading, or chemically degrading the fluid
+================================================================================
+
+Doc ID: 1rXRt0m8MbgYSQXVoHOjULCfFTKksNZVryPDw58i7q3k
+Title: BWS CLI | Prototype - 2026/11/17 13:00 CST - Notes by Gemini
+Content Length: 1726
+Content:
+Please rate the new Quick notes tab by taking a short survey.
+
+BWS CLI | Prototype
+
+
+      
+
+CLI workflows integrated AI data conversion and cloud distribution, with bulk downloadable packs planned pending memory constraint resolutions.
+
+AI-driven BWS file generation and workflow
+Ben developed a CLI tool leveraging AI to convert images into JSON scripts for BWS file generation.
+The CLI tool extracts text and pictograms from source documents to build native label files.
+Ben generated a database and a sample set of 50 label files as a proof of concept.
+
+Printer memory constraints and label storage strategies
+Storing 3000 BWS files directly on the printer exceeds memory limits due to existing assets.
+Generating label files dynamically using the CLI engine bypasses severe hardware memory limitations.
+Teams can offer the generated label collections as downloadable packs within BWS.
+
+Accessing SDS data and reference resources
+Teams can use the beaker 2.0 repository in octa dev to download SDS documents for testing.
+The company can also obtain PDF exports from Velocity for real-world SDS workflow testing.
+
+Next steps
+[Devin Martens] Evaluate the AI label generation zip files: created by Ben to determine production feasibility and share findings.
+[Devin Martens] Start getting some of these investigations into backlogs: to track the new workflow and file conversion findings.
+[Unassigned] Work through the flash drive detection issue: to enable creating and testing the batch of 3,000 BWS files.
+
+
+
+
+Want to see more? View the full notesTip: You can always access your full notes from the left sidebar.
+
+
+
+You should review Gemini's notes to make sure they're accurate. Get tips and learn how Gemini takes notes
+
+================================================================================
+
+Doc ID: 1yq5tuNbyuPsyTDCXjIih2aD7OEpiDgFpt-u-Tn3Sk4M
+Title: VoC Doc
+Content Length: 834887
+Content:
+
+[SKIPPED - NON-VoC]Date: Wed Sep 30 2026 09:45:30 GMT-0500 (Central Daylight Time)Sender: Gemini <gemini-notes@google.com>Summary: This email contains automated meeting notes summarizing a partnership sync between Brady and EPLAN regarding software strategy, market segments, and action items.Disqualification Reason: Internal corporate email containing automated meeting notes and partner discussions rather than customer feedback.
+
+[SKIPPED - NON-VoC]Date: Wed Sep 30 2026 09:10:39 GMT-0500 (Central Daylight Time)Sender: Van Miller <MILLER.VA@eplanusa.com>Summary: Empty email body provided.Disqualification Reason: The email body is completely empty and contains no customer feedback.
+
+[SKIPPED - NON-VoC]Date: Fri Sep 25 2026 11:16:49 GMT-0500 (Central Daylight Time)Sender: Manas Sawant <manas_sawant@bradycorp.com>Summary: Manas requests specifications for potential low-cost Wraptor alternatives from Stone and proposes an internal team meeting to align on product requirements.Disqualification Reason: Internal corporate email coordinating project tasks and scheduling an internal team meeting.
+
+[SKIPPED - NON-VoC]Date: Wed Sep 30 2026 09:45:19 GMT-0500 (Central Daylight Time)Sender: Yun Kai Ting <ting.y@eplan.de>Summary: This is an automated out-of-office autoreply notifying the sender of the recipient's absence until October 5, 2026.Disqualification Reason: Automated out-of-office autoreply.
+
+[SKIPPED - NON-VoC]Date: Wed Sep 30 2026 08:41:01 GMT-0500 (Central Daylight Time)Sender: Yun Kai Ting <ting.y@eplan.de>Summary: This is an automated out-of-office autoresponder notifying the sender of unavailability until October 5, 2026.Disqualification Reason: Automated out-of-office notification.
+
+[SKIPPED - NON-VoC]Date: Wed Sep 30 2026 08:22:31 GMT-0500 (Central Daylight Time)Sender: noreply-apps-scripts-notifications@google.comSummary: This is an automated system failure alert from Google Apps Script notifying the user that a script execution failed repeatedly.Disqualification Reason: Automated system error notification containing no human customer feedback or opinion.
+
+[SKIPPED - NON-VoC]Date: Wed Sep 30 2026 08:24:45 GMT-0500 (Central Daylight Time)Sender: Tom Bieseman <tom_bieseman@bradycorp.com>Summary: Internal discussion between Brady Corporation product managers discussing regulatory compliance requirements for upcoming Brady software.Disqualification Reason: Internal corporate email between Brady employees regarding product specifications rather than direct customer feedback.
+
+[SKIPPED - NON-VoC]Date: Wed Sep 30 2026 13:59:15 GMT-0500 (Central Daylight Time)Sender: Daniel Pfaller <daniel_pfaller@bradycorp.com>Summary: Internal team email discussing logistics, travel plans, and scheduling to gather future Voice of Customer feedback from clients like Viaphoton and Corning.Disqualification Reason: Internal corporate email coordinating future customer outreach rather than direct customer feedback.
+
+[SKIPPED - NON-VoC]Date: Wed Sep 30 2026 07:57:52 GMT-0500 (Central Daylight Time)Sender: Dustin Stumpf <dustin_stumpf@bradycorp.com>Summary: This email is an automated Google Calendar invite for an internal team meeting to plan agenda topics such as budgets, KPIs, and roadmap reviews.Disqualification Reason: Internal corporate email and automated calendar invitation.
+
+[SKIPPED - NON-VoC]Date: Wed Sep 30 2026 07:53:59 GMT-0500 (Central Daylight Time)Sender: Dustin Stumpf <dustin_stumpf@bradycorp.com>Summary: This email is an internal calendar invitation and scheduling request for a monthly systems review meeting.Disqualification Reason: Internal corporate email containing a calendar invitation and meeting agenda rather than external customer feedback.
+
+[SKIPPED - NON-VoC]Date: Wed Sep 30 2026 08:38:14 GMT-0500 (Central Daylight Time)Sender: Louis-Emile Lammertyn <louis_emile_lammertyn@bradycorp.com>Summary: An internal email thread between Brady Corporation colleagues sharing product sp
+================================================================================
+
+Doc ID: 159Laox1PMfG9ZeRCK7_o5BMB3vHOUUhzWxZ0iVXkCfE
+Title: Wire Label UI and Cleanup - 2026/11/17 13:31 CST - Notes by Gemini
+Content Length: 1967
+Content:
+Please rate the new Quick notes tab by taking a short survey.
+
+Wire Label UI and Cleanup
+
+
+ 
+
+Product embeddings and recommendation strategies discussed with dual model architecture and extraction pipeline refinements evaluated.
+
+Embedding and VLM integration for product recommendations
+Manas suggested combining image and product descriptions into string embeddings to improve close matching.
+Kamith ranked product recommendation frequency using reports from the past 1.5 years due to missing sales data.
+Manas recommended implementing a favorites option to handle product prioritization and sales data gaps.
+
+Rules engine and OSHA regulation compliance
+Kamith tied recommendation logic to 158 OSHA regulations, focusing specifically on 5 to 7 regulations.
+A local ViT model detects objects offline and falls back on a hardcoded rules engine.
+The rules engine uses geographic location, proximity, and object presence to determine regulation compliance.
+
+Label extraction and user interface refinement
+Manas proposed using an LLM to generate regular expressions for label extraction to improve accuracy.
+Kamith demonstrated the OpenCV pipeline and highlighted challenges in determining user intent for label selection.
+Manas explained that wire labels and terminal block labels must be grouped into distinct categories for selection.
+
+Next steps
+[Kamith Mirissage] Send the refrigeration system document: link to Manas to evaluate the alternative system configuration.
+[Kamith Mirissage] Send the Starbucks map pin: for the location in the Brookfield area near the highway to help Manas Sawant navigate there after the call.
+[Manas Sawant] Review the refrigeration system document: once received from Kamith to analyze the alternative system setup.
+
+
+
+
+Want to see more? View the full notesTip: You can always access your full notes from the left sidebar.
+
+
+
+You should review Gemini's notes to make sure they're accurate. Get tips and learn how Gemini takes notes
+
+================================================================================
+

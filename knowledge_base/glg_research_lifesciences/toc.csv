@@ -1,0 +1,362 @@
+﻿Apply Filter,Table of contents,
+TOC: Blank Row,,
+TOC: Banner Name,Banner_1,
+TOC: Blank Row,,
+TOC: Table Name,Table S1,S1: In which country do you currently work?
+TOC: Blank Row,,
+TOC: Table Name,Table S2,S2: Which of the following best describes the primary laboratory where you work or that your role supports?
+TOC: Blank Row,,
+TOC: Table Name,Table hS2,hS2: Hidden S2 lab classification
+TOC: Blank Row,,
+TOC: Table Name,Table S4,S4: Which of the following best describes your current role? Select the one that fits best.
+TOC: Blank Row,,
+TOC: Table Name,Table S6,"S6 : On a typical workday, what percentage of total staff labor hours is dedicated specifically to sample labeling, re-labeling, or correcting application errors?"
+TOC: Blank Row,,
+TOC: Table Name,Table S7,"S7: Over the past 12 months, approximately what was the highest number of containers your laboratory labeled in a single day?"
+TOC: Blank Row,,
+TOC: Table Name,Table S8,S8: Approximately how many containers per hour would your laboratory need to label to keep pace with its workflow?
+TOC: Blank Row,,
+TOC: Table Name,Table Q1,Q1: Which of the following container types does your laboratory routinely use for sample labeling?
+TOC: Blank Row,,
+TOC: Table Name,Table Q2[Mean],Q2[Mean Summary]:  Approximately what percentage of your laboratory’s annual labeling volume does each of the following container types represent?
+TOC: Blank Row,,
+TOC: Table Name,Table Q2[Median],Q2[Median Summary]:  Approximately what percentage of your laboratory’s annual labeling volume does each of the following container types represent?
+TOC: Blank Row,,
+TOC: Table Name,Table Q2_1,Q2_1: Microcentrifuge tubes - Approximately what percentage of your laboratory’s annual labeling volume does each of the following container types represent?
+TOC: Blank Row,,
+TOC: Table Name,Table Q2_2,Q2_2: Centrifuge / conical tubes - Approximately what percentage of your laboratory’s annual labeling volume does each of the following container types represent?
+TOC: Blank Row,,
+TOC: Table Name,Table Q2_3,Q2_3: Blood collection / specimen tubes - Approximately what percentage of your laboratory’s annual labeling volume does each of the following container types represent?
+TOC: Blank Row,,
+TOC: Table Name,Table Q2_4,Q2_4: Cryogenic tubes / cryovials - Approximately what percentage of your laboratory’s annual labeling volume does each of the following container types represent?
+TOC: Blank Row,,
+TOC: Table Name,Table Q2_5,Q2_5: Test tubes / culture tubes - Approximately what percentage of your laboratory’s annual labeling volume does each of the following container types represent?
+TOC: Blank Row,,
+TOC: Table Name,Table Q2_6,Q2_6: Vials - Approximately what percentage of your laboratory’s annual labeling volume does each of the following container types represent?
+TOC: Blank Row,,
+TOC: Table Name,Table Q2_7,Q2_7: Bottles - Approximately what percentage of your laboratory’s annual labeling volume does each of the following container types represent?
+TOC: Blank Row,,
+TOC: Table Name,Table Q2_8,Q2_8: Jars / specimen containers - Approximately what percentage of your laboratory’s annual labeling volume does each of the following container types represent?
+TOC: Blank Row,,
+TOC: Table Name,Table Q2_9,Q2_9: Well plates / microplates - Approximately what percentage of your laboratory’s annual labeling volume does each of the following container types represent?
+TOC: Blank Row,,
+TOC: Table Name,Table Q2_10,Q2_10: Slides - Approximately what percentage of your laboratory’s annual labeling volume does each of the following container types represent?
+TOC: Blank Row,,
+TOC: Table Name,Table Q2_11,Q2_11: [Q1_11_Other] - Approximately what percentage of your laboratory’s annual labeling volume does each of the following container types represent?
+TOC: Blank Row,,
+TOC: Table Name,Table Q2a,Q2a: Which material best describes the majority of containers labeled by your laboratory?
+TOC: Blank Row,,
+TOC: Table Name,Table Q3,Q3: Which of the following software or database systems acts as the primary source for sample identifiers in your laboratory?
+TOC: Blank Row,,
+TOC: Table Name,Table Q3a,Q3a: Which of the following methods does your laboratory currently use to transfer or provide data for label production?
+TOC: Blank Row,,
+TOC: Table Name,Table Q4_R1,"Q4[Rank 1 Summary]:  When evaluating improvements to your sample identification and labeling workflow, which outcomes would deliver the most value to your lab?"
+TOC: Blank Row,,
+TOC: Table Name,Table Q4_R1-3,"Q4[Rank 1-3 Box Summary]:  When evaluating improvements to your sample identification and labeling workflow, which outcomes would deliver the most value to your lab?"
+TOC: Blank Row,,
+TOC: Table Name,Table Q4_1,"Q4_1: Reducing staff time spent on manual labeling and corrections - When evaluating improvements to your sample identification and labeling workflow, which outcomes would deliver the most value to your lab?"
+TOC: Blank Row,,
+TOC: Table Name,Table Q4_2,"Q4_2: Minimizing the risk of misidentified or lost samples - When evaluating improvements to your sample identification and labeling workflow, which outcomes would deliver the most value to your lab?"
+TOC: Blank Row,,
+TOC: Table Name,Table Q4_3,"Q4_3: Increasing sample throughput and faster test turnaround - When evaluating improvements to your sample identification and labeling workflow, which outcomes would deliver the most value to your lab?"
+TOC: Blank Row,,
+TOC: Table Name,Table Q4_4,"Q4_4: Simplifying regulatory compliance and audit trail tracking - When evaluating improvements to your sample identification and labeling workflow, which outcomes would deliver the most value to your lab?"
+TOC: Blank Row,,
+TOC: Table Name,Table Q4_5,"Q4_5: Seamlessly integrating labeling with existing LIMS/software - When evaluating improvements to your sample identification and labeling workflow, which outcomes would deliver the most value to your lab?"
+TOC: Blank Row,,
+TOC: Table Name,Table Q5,Q5: Which option best reflects your laboratory’s level of labeling automation?
+TOC: Blank Row,,
+TOC: Table Name,Table Q6_R1,"Q6[Rank 1 Summary]:  Over the past 12 months, which aspects of your sample labeling process have required the most staff time or troubleshooting?"
+TOC: Blank Row,,
+TOC: Table Name,Table Q6_R1-3,"Q6[Rank 1-3 Summary]:  Over the past 12 months, which aspects of your sample labeling process have required the most staff time or troubleshooting?"
+TOC: Blank Row,,
+TOC: Table Name,Table Q6_1,"Q6_1: Label Quality & Integrity: Labels falling off, smudging, or illegible due to handwriting or other reasons - Over the past 12 months, which aspects of your sample labeling process have required the most staff time or troubleshooting?"
+TOC: Blank Row,,
+TOC: Table Name,Table Q6_2,"Q6_2: Process Speed & Capacity: Labeling throughput unable to keep pace with sample volume - Over the past 12 months, which aspects of your sample labeling process have required the most staff time or troubleshooting?"
+TOC: Blank Row,,
+TOC: Table Name,Table Q6_3,"Q6_3: Data & Placement Errors: Mislabeled containers, wrong labels, or data entry mistakes - Over the past 12 months, which aspects of your sample labeling process have required the most staff time or troubleshooting?"
+TOC: Blank Row,,
+TOC: Table Name,Table Q6_4,"Q6_4: Hardware & Materials: Printer malfunctions or label/ribbon supply shortages - Over the past 12 months, which aspects of your sample labeling process have required the most staff time or troubleshooting?"
+TOC: Blank Row,,
+TOC: Table Name,Table Q6_5,"Q6_5: Labor Intensity: Too much manual effort required per sample - Over the past 12 months, which aspects of your sample labeling process have required the most staff time or troubleshooting?"
+TOC: Blank Row,,
+TOC: Table Name,Table Q6_6,"Q6_6: Other  - Over the past 12 months, which aspects of your sample labeling process have required the most staff time or troubleshooting?"
+TOC: Blank Row,,
+TOC: Table Name,Table Q7,Q7: What is the status of the container when labels are applied?
+TOC: Blank Row,,
+TOC: Table Name,Table Q7a,Q7a: What primarily determines when labeling occurs in your workflow?
+TOC: Blank Row,,
+TOC: Table Name,Table Q8Coded,"Q8Coded: Please walk us through your typical manual sample labeling process, from the initial database/software entry through to manual label application at the bench. Please describe the key steps in the order they typically occur.For example:Step 1. We generate 20 identifiers through our LIMS system.Step 2. We transfer those identifiers into an Excel worksheet.Step 3. We have printer templates created and print directly from the Excel worksheet."
+TOC: Blank Row,,
+TOC: Table Name,Table Q9,Q9: How are sample identifiers and/or markings applied in your facility?
+TOC: Blank Row,,
+TOC: Table Name,Table Q9a,Q9a: What automated equipment is currently used in your sample labeling process?
+TOC: Blank Row,,
+TOC: Table Name,Table Q10_R1,Q10[Rank 1 Summary]:  Which aspects of your automated labeling system create the most ongoing frustration or extra work for your staff? Rank up to 3 where Rank 1 = Most Frustrating.
+TOC: Blank Row,,
+TOC: Table Name,Table Q10_R1-3,Q10[Rank 1-3 Summary]:  Which aspects of your automated labeling system create the most ongoing frustration or extra work for your staff? Rank up to 3 where Rank 1 = Most Frustrating.
+TOC: Blank Row,,
+TOC: Table Name,Table Q10_1,"Q10_1: Software / IT Overhead: Difficult integration, unstable software, or poor data flow - Which aspects of your automated labeling system create the most ongoing frustration or extra work for your staff? Rank up to 3 where Rank 1 = Most Frustrating."
+TOC: Blank Row,,
+TOC: Table Name,Table Q10_2,Q10_2: Rigid Setup: Too hard or time-consuming to reconfigure for different jobs - Which aspects of your automated labeling system create the most ongoing frustration or extra work for your staff? Rank up to 3 where Rank 1 = Most Frustrating.
+TOC: Blank Row,,
+TOC: Table Name,Table Q10_3,Q10_3: Print / Read Quality: Unreliable barcodes or misaligned labels requiring manual double-checks - Which aspects of your automated labeling system create the most ongoing frustration or extra work for your staff? Rank up to 3 where Rank 1 = Most Frustrating.
+TOC: Blank Row,,
+TOC: Table Name,Table Q10_4,Q10_4: Vendor & Tech Support: Slow response times or expensive replacement parts - Which aspects of your automated labeling system create the most ongoing frustration or extra work for your staff? Rank up to 3 where Rank 1 = Most Frustrating.
+TOC: Blank Row,,
+TOC: Table Name,Table Q10_5,Q10_5: Ease of Use: Software is difficult or unintuitive for staff to use - Which aspects of your automated labeling system create the most ongoing frustration or extra work for your staff? Rank up to 3 where Rank 1 = Most Frustrating.
+TOC: Blank Row,,
+TOC: Table Name,Table Q10_6,Q10_6: Other  - Which aspects of your automated labeling system create the most ongoing frustration or extra work for your staff? Rank up to 3 where Rank 1 = Most Frustrating.
+TOC: Blank Row,,
+TOC: Table Name,Table Q10aCoded,Q10aCoded: Please briefly describe the primary source of frustration with your automated labeling system and how it affects your workflow.
+TOC: Blank Row,,
+TOC: Table Name,Table Q11,Q11: What is the status of the container when labels are applied as part of your automated labeling process?
+TOC: Blank Row,,
+TOC: Table Name,Table Q12,"Q12: Do you use the same labeling system across multiple types of sample containers (e.g., microcentrifuge tubes, cryovials, microplates)?"
+TOC: Blank Row,,
+TOC: Table Name,Table Q12a,Q12a: Approximately how long does it typically take your team to reconfigure the labeling system when switching between container formats?
+TOC: Blank Row,,
+TOC: Table Name,Table Q13Coded,"Q13Coded: In an ideal hands-off labeling workflow, how would you want the labeling system to interact with your database or LIMS."
+TOC: Blank Row,,
+TOC: Table Name,Table Q14_1Coded,"Q14_1Coded: What would you eliminate? - If you could eliminate one single friction point, manual task, or risk in your sample identification process, what would it be and why?"
+TOC: Blank Row,,
+TOC: Table Name,Table Q14_3Coded,"Q14_3Coded: Why would you eliminate it? - If you could eliminate one single friction point, manual task, or risk in your sample identification process, what would it be and why?"
+TOC: Blank Row,,
+TOC: Table Name,Table C1_Consider,C1_Consider: Would your facility consider implementing the Collaborative Robotic Arm (Cobot)?
+TOC: Blank Row,,
+TOC: Table Name,Table C1_EvalOECoded,C1_EvalOECoded: What are the main reasons you [C1_Consider lower] implementing the Collaborative Robotic Arm (Cobot) at your facility?
+TOC: Blank Row,,
+TOC: Table Name,Table C1_VW[Mean],"C1_VW[Mean Summary]:  Inexpensive / good value — Inexpensive, but still credible and acceptable in terms of quality and reliability - Thinking about your laboratory and the Collaborative Robotic Arm (Cobot) you just reviewed, at what hardware purchase price would each of the following apply?"
+TOC: Blank Row,,
+TOC: Table Name,Table C1_VW[Median],"C1_VW[Median Summary]:  Inexpensive / good value — Inexpensive, but still credible and acceptable in terms of quality and reliability - Thinking about your laboratory and the Collaborative Robotic Arm (Cobot) you just reviewed, at what hardware purchase price would each of the following apply?"
+TOC: Blank Row,,
+TOC: Table Name,Table C1_VW_1,"C1_VW_1: Collaborative Robotic Arm (Cobot)Purchase Price (USD) - Inexpensive / good value — Inexpensive, but still credible and acceptable in terms of quality and reliability - Thinking about your laboratory and the Collaborative Robotic Arm (Cobot) you just reviewed, at what hardware purchase price would each of the following apply?"
+TOC: Blank Row,,
+TOC: Table Name,Table C1_VW_2,"C1_VW_2: Collaborative Robotic Arm (Cobot)Purchase Price (USD) - Starting to feel expensive, but you would still consider purchasing it - Thinking about your laboratory and the Collaborative Robotic Arm (Cobot) you just reviewed, at what hardware purchase price would each of the following apply?"
+TOC: Blank Row,,
+TOC: Table Name,Table C1_VW_3,"C1_VW_3: Collaborative Robotic Arm (Cobot)Purchase Price (USD) - Too expensive for your laboratory to even consider getting budget approval - Thinking about your laboratory and the Collaborative Robotic Arm (Cobot) you just reviewed, at what hardware purchase price would each of the following apply?"
+TOC: Blank Row,,
+TOC: Table Name,Table C1_VW_4,"C1_VW_4: Collaborative Robotic Arm (Cobot)Purchase Price (USD) - So inexpensive that you would question its quality or reliability - Thinking about your laboratory and the Collaborative Robotic Arm (Cobot) you just reviewed, at what hardware purchase price would each of the following apply?"
+TOC: Blank Row,,
+TOC: Table Name,Table C2_Consider,C2_Consider: Would your facility consider implementing the Enclosed Benchtop System?
+TOC: Blank Row,,
+TOC: Table Name,Table C2_EvalOECoded,C2_EvalOECoded: What are the main reasons you [C2_Consider lower] implementing the Enclosed Benchtop System at your facility?
+TOC: Blank Row,,
+TOC: Table Name,Table C2_VW[Mean],"C2_VW[Mean Summary]: Inexpensive / good value — Inexpensive, but still credible and acceptable in terms of quality and reliability - Thinking about your laboratory and the Enclosed Benchtop System you just reviewed, at what hardware purchase price would each of the following apply?"
+TOC: Blank Row,,
+TOC: Table Name,Table C2_VW[Median],"C2_VW[Median Summary]: Inexpensive / good value — Inexpensive, but still credible and acceptable in terms of quality and reliability - Thinking about your laboratory and the Enclosed Benchtop System you just reviewed, at what hardware purchase price would each of the following apply?"
+TOC: Blank Row,,
+TOC: Table Name,Table C2_VW_1,"C2_VW_1: Enclosed Benchtop SystemPurchase Price (USD) - Inexpensive / good value — Inexpensive, but still credible and acceptable in terms of quality and reliability - Thinking about your laboratory and the Enclosed Benchtop System you just reviewed, at what hardware purchase price would each of the following apply?"
+TOC: Blank Row,,
+TOC: Table Name,Table C2_VW_2,"C2_VW_2: Enclosed Benchtop SystemPurchase Price (USD) - Starting to feel expensive, but you would still consider purchasing it - Thinking about your laboratory and the Enclosed Benchtop System you just reviewed, at what hardware purchase price would each of the following apply?"
+TOC: Blank Row,,
+TOC: Table Name,Table C2_VW_3,"C2_VW_3: Enclosed Benchtop SystemPurchase Price (USD) - Too expensive for your laboratory to even consider getting budget approval - Thinking about your laboratory and the Enclosed Benchtop System you just reviewed, at what hardware purchase price would each of the following apply?"
+TOC: Blank Row,,
+TOC: Table Name,Table C2_VW_4,"C2_VW_4: Enclosed Benchtop SystemPurchase Price (USD) - So inexpensive that you would question its quality or reliability - Thinking about your laboratory and the Enclosed Benchtop System you just reviewed, at what hardware purchase price would each of the following apply?"
+TOC: Blank Row,,
+TOC: Table Name,Table Adopt1_C1,Adopt1[Summary of Major Obstacle]:  How significant would each of the following potential hurdles be in getting this system approved and deployed in your laboratory?
+TOC: Blank Row,,
+TOC: Table Name,Table Adopt1_C2,Adopt1[Summary of Minor Consideration]:  How significant would each of the following potential hurdles be in getting this system approved and deployed in your laboratory?
+TOC: Blank Row,,
+TOC: Table Name,Table Adopt1_C3,Adopt1[Summary of Not an Issue]:  How significant would each of the following potential hurdles be in getting this system approved and deployed in your laboratory?
+TOC: Blank Row,,
+TOC: Table Name,Table Adopt1_1,Adopt1_1: Financial Approval: Capital budget timing & ROI justification - How significant would each of the following potential hurdles be in getting this system approved and deployed in your laboratory?
+TOC: Blank Row,,
+TOC: Table Name,Table Adopt1_2,"Adopt1_2: IT & Data Security: Network connectivity, LIMS sync, & API/compliance checks - How significant would each of the following potential hurdles be in getting this system approved and deployed in your laboratory?"
+TOC: Blank Row,,
+TOC: Table Name,Table Adopt1_3,Adopt1_3: System Validation: Qualification workload (IQ/OQ/PQ) and quality team sign-off - How significant would each of the following potential hurdles be in getting this system approved and deployed in your laboratory?
+TOC: Blank Row,,
+TOC: Table Name,Table Adopt1_4,"Adopt1_4: Organizational Alignment: Getting buy-in across lab operators, IT, and management - How significant would each of the following potential hurdles be in getting this system approved and deployed in your laboratory?"
+TOC: Blank Row,,
+TOC: Table Name,Table Adopt1_5,Adopt1_5: Competing Priorities: Capital or resources tied up in other projects - How significant would each of the following potential hurdles be in getting this system approved and deployed in your laboratory?
+TOC: Blank Row,,
+TOC: Table Name,Table Adopt1_6,Adopt1_6: Other  - How significant would each of the following potential hurdles be in getting this system approved and deployed in your laboratory?
+TOC: Blank Row,,
+TOC: Table Name,Table Adopt1a,Adopt1a: Which of these hurdles represents the single biggest obstacle to getting this system approved and deployed in your laboratory?
+TOC: Blank Row,,
+TOC: Table Name,Table Q23,"Q23 : Over the next 12 months, how actively is your organization evaluating or budgeting for a new labeling automation solution?"
+TOC: Blank Row,,
+TOC: Table Name,Table Q24,Q24: What key metrics or proof points does your leadership team require to evaluate the ROI or business case for capital equipment like a labeling automation system?
+TOC: Blank Row,,
+TOC: Table Name,Table Q25Coded,"Q25Coded: Please share any additional insights about your laboratory's unique constraints, container types, or sample tracking requirements that you believe would be valuable to this research."
+TOC: Blank Row,,
+TOC: Banner Name,Banner_2,
+TOC: Blank Row,,
+TOC: Table Name,Table S1,S1: In which country do you currently work?
+TOC: Blank Row,,
+TOC: Table Name,Table S2,S2: Which of the following best describes the primary laboratory where you work or that your role supports?
+TOC: Blank Row,,
+TOC: Table Name,Table hS2,hS2: Hidden S2 lab classification
+TOC: Blank Row,,
+TOC: Table Name,Table S4,S4: Which of the following best describes your current role? Select the one that fits best.
+TOC: Blank Row,,
+TOC: Table Name,Table S6,"S6 : On a typical workday, what percentage of total staff labor hours is dedicated specifically to sample labeling, re-labeling, or correcting application errors?"
+TOC: Blank Row,,
+TOC: Table Name,Table S7,"S7: Over the past 12 months, approximately what was the highest number of containers your laboratory labeled in a single day?"
+TOC: Blank Row,,
+TOC: Table Name,Table S8,S8: Approximately how many containers per hour would your laboratory need to label to keep pace with its workflow?
+TOC: Blank Row,,
+TOC: Table Name,Table Q1,Q1: Which of the following container types does your laboratory routinely use for sample labeling?
+TOC: Blank Row,,
+TOC: Table Name,Table Q2[Mean],Q2[Mean Summary]:  Approximately what percentage of your laboratory’s annual labeling volume does each of the following container types represent?
+TOC: Blank Row,,
+TOC: Table Name,Table Q2[Median],Q2[Median Summary]:  Approximately what percentage of your laboratory’s annual labeling volume does each of the following container types represent?
+TOC: Blank Row,,
+TOC: Table Name,Table Q2_1,Q2_1: Microcentrifuge tubes - Approximately what percentage of your laboratory’s annual labeling volume does each of the following container types represent?
+TOC: Blank Row,,
+TOC: Table Name,Table Q2_2,Q2_2: Centrifuge / conical tubes - Approximately what percentage of your laboratory’s annual labeling volume does each of the following container types represent?
+TOC: Blank Row,,
+TOC: Table Name,Table Q2_3,Q2_3: Blood collection / specimen tubes - Approximately what percentage of your laboratory’s annual labeling volume does each of the following container types represent?
+TOC: Blank Row,,
+TOC: Table Name,Table Q2_4,Q2_4: Cryogenic tubes / cryovials - Approximately what percentage of your laboratory’s annual labeling volume does each of the following container types represent?
+TOC: Blank Row,,
+TOC: Table Name,Table Q2_5,Q2_5: Test tubes / culture tubes - Approximately what percentage of your laboratory’s annual labeling volume does each of the following container types represent?
+TOC: Blank Row,,
+TOC: Table Name,Table Q2_6,Q2_6: Vials - Approximately what percentage of your laboratory’s annual labeling volume does each of the following container types represent?
+TOC: Blank Row,,
+TOC: Table Name,Table Q2_7,Q2_7: Bottles - Approximately what percentage of your laboratory’s annual labeling volume does each of the following container types represent?
+TOC: Blank Row,,
+TOC: Table Name,Table Q2_8,Q2_8: Jars / specimen containers - Approximately what percentage of your laboratory’s annual labeling volume does each of the following container types represent?
+TOC: Blank Row,,
+TOC: Table Name,Table Q2_9,Q2_9: Well plates / microplates - Approximately what percentage of your laboratory’s annual labeling volume does each of the following container types represent?
+TOC: Blank Row,,
+TOC: Table Name,Table Q2_10,Q2_10: Slides - Approximately what percentage of your laboratory’s annual labeling volume does each of the following container types represent?
+TOC: Blank Row,,
+TOC: Table Name,Table Q2_11,Q2_11: [Q1_11_Other] - Approximately what percentage of your laboratory’s annual labeling volume does each of the following container types represent?
+TOC: Blank Row,,
+TOC: Table Name,Table Q2a,Q2a: Which material best describes the majority of containers labeled by your laboratory?
+TOC: Blank Row,,
+TOC: Table Name,Table Q3,Q3: Which of the following software or database systems acts as the primary source for sample identifiers in your laboratory?
+TOC: Blank Row,,
+TOC: Table Name,Table Q3a,Q3a: Which of the following methods does your laboratory currently use to transfer or provide data for label production?
+TOC: Blank Row,,
+TOC: Table Name,Table Q4_R1,"Q4[Rank 1 Summary]:  When evaluating improvements to your sample identification and labeling workflow, which outcomes would deliver the most value to your lab?"
+TOC: Blank Row,,
+TOC: Table Name,Table Q4_R1-3,"Q4[Rank 1-3 Box Summary]:  When evaluating improvements to your sample identification and labeling workflow, which outcomes would deliver the most value to your lab?"
+TOC: Blank Row,,
+TOC: Table Name,Table Q4_1,"Q4_1: Reducing staff time spent on manual labeling and corrections - When evaluating improvements to your sample identification and labeling workflow, which outcomes would deliver the most value to your lab?"
+TOC: Blank Row,,
+TOC: Table Name,Table Q4_2,"Q4_2: Minimizing the risk of misidentified or lost samples - When evaluating improvements to your sample identification and labeling workflow, which outcomes would deliver the most value to your lab?"
+TOC: Blank Row,,
+TOC: Table Name,Table Q4_3,"Q4_3: Increasing sample throughput and faster test turnaround - When evaluating improvements to your sample identification and labeling workflow, which outcomes would deliver the most value to your lab?"
+TOC: Blank Row,,
+TOC: Table Name,Table Q4_4,"Q4_4: Simplifying regulatory compliance and audit trail tracking - When evaluating improvements to your sample identification and labeling workflow, which outcomes would deliver the most value to your lab?"
+TOC: Blank Row,,
+TOC: Table Name,Table Q4_5,"Q4_5: Seamlessly integrating labeling with existing LIMS/software - When evaluating improvements to your sample identification and labeling workflow, which outcomes would deliver the most value to your lab?"
+TOC: Blank Row,,
+TOC: Table Name,Table Q5,Q5: Which option best reflects your laboratory’s level of labeling automation?
+TOC: Blank Row,,
+TOC: Table Name,Table Q6_R1,"Q6[Rank 1 Summary]:  Over the past 12 months, which aspects of your sample labeling process have required the most staff time or troubleshooting?"
+TOC: Blank Row,,
+TOC: Table Name,Table Q6_R1-3,"Q6[Rank 1-3 Summary]:  Over the past 12 months, which aspects of your sample labeling process have required the most staff time or troubleshooting?"
+TOC: Blank Row,,
+TOC: Table Name,Table Q6_1,"Q6_1: Label Quality & Integrity: Labels falling off, smudging, or illegible due to handwriting or other reasons - Over the past 12 months, which aspects of your sample labeling process have required the most staff time or troubleshooting?"
+TOC: Blank Row,,
+TOC: Table Name,Table Q6_2,"Q6_2: Process Speed & Capacity: Labeling throughput unable to keep pace with sample volume - Over the past 12 months, which aspects of your sample labeling process have required the most staff time or troubleshooting?"
+TOC: Blank Row,,
+TOC: Table Name,Table Q6_3,"Q6_3: Data & Placement Errors: Mislabeled containers, wrong labels, or data entry mistakes - Over the past 12 months, which aspects of your sample labeling process have required the most staff time or troubleshooting?"
+TOC: Blank Row,,
+TOC: Table Name,Table Q6_4,"Q6_4: Hardware & Materials: Printer malfunctions or label/ribbon supply shortages - Over the past 12 months, which aspects of your sample labeling process have required the most staff time or troubleshooting?"
+TOC: Blank Row,,
+TOC: Table Name,Table Q6_5,"Q6_5: Labor Intensity: Too much manual effort required per sample - Over the past 12 months, which aspects of your sample labeling process have required the most staff time or troubleshooting?"
+TOC: Blank Row,,
+TOC: Table Name,Table Q6_6,"Q6_6: Other  - Over the past 12 months, which aspects of your sample labeling process have required the most staff time or troubleshooting?"
+TOC: Blank Row,,
+TOC: Table Name,Table Q7,Q7: What is the status of the container when labels are applied?
+TOC: Blank Row,,
+TOC: Table Name,Table Q7a,Q7a: What primarily determines when labeling occurs in your workflow?
+TOC: Blank Row,,
+TOC: Table Name,Table Q8Coded,"Q8Coded: Please walk us through your typical manual sample labeling process, from the initial database/software entry through to manual label application at the bench. Please describe the key steps in the order they typically occur.For example:Step 1. We generate 20 identifiers through our LIMS system.Step 2. We transfer those identifiers into an Excel worksheet.Step 3. We have printer templates created and print directly from the Excel worksheet."
+TOC: Blank Row,,
+TOC: Table Name,Table Q9,Q9: How are sample identifiers and/or markings applied in your facility?
+TOC: Blank Row,,
+TOC: Table Name,Table Q9a,Q9a: What automated equipment is currently used in your sample labeling process?
+TOC: Blank Row,,
+TOC: Table Name,Table Q10_R1,Q10[Rank 1 Summary]:  Which aspects of your automated labeling system create the most ongoing frustration or extra work for your staff? Rank up to 3 where Rank 1 = Most Frustrating.
+TOC: Blank Row,,
+TOC: Table Name,Table Q10_R1-3,Q10[Rank 1-3 Summary]:  Which aspects of your automated labeling system create the most ongoing frustration or extra work for your staff? Rank up to 3 where Rank 1 = Most Frustrating.
+TOC: Blank Row,,
+TOC: Table Name,Table Q10_1,"Q10_1: Software / IT Overhead: Difficult integration, unstable software, or poor data flow - Which aspects of your automated labeling system create the most ongoing frustration or extra work for your staff? Rank up to 3 where Rank 1 = Most Frustrating."
+TOC: Blank Row,,
+TOC: Table Name,Table Q10_2,Q10_2: Rigid Setup: Too hard or time-consuming to reconfigure for different jobs - Which aspects of your automated labeling system create the most ongoing frustration or extra work for your staff? Rank up to 3 where Rank 1 = Most Frustrating.
+TOC: Blank Row,,
+TOC: Table Name,Table Q10_3,Q10_3: Print / Read Quality: Unreliable barcodes or misaligned labels requiring manual double-checks - Which aspects of your automated labeling system create the most ongoing frustration or extra work for your staff? Rank up to 3 where Rank 1 = Most Frustrating.
+TOC: Blank Row,,
+TOC: Table Name,Table Q10_4,Q10_4: Vendor & Tech Support: Slow response times or expensive replacement parts - Which aspects of your automated labeling system create the most ongoing frustration or extra work for your staff? Rank up to 3 where Rank 1 = Most Frustrating.
+TOC: Blank Row,,
+TOC: Table Name,Table Q10_5,Q10_5: Ease of Use: Software is difficult or unintuitive for staff to use - Which aspects of your automated labeling system create the most ongoing frustration or extra work for your staff? Rank up to 3 where Rank 1 = Most Frustrating.
+TOC: Blank Row,,
+TOC: Table Name,Table Q10_6,Q10_6: Other  - Which aspects of your automated labeling system create the most ongoing frustration or extra work for your staff? Rank up to 3 where Rank 1 = Most Frustrating.
+TOC: Blank Row,,
+TOC: Table Name,Table Q10aCoded,Q10aCoded: Please briefly describe the primary source of frustration with your automated labeling system and how it affects your workflow.
+TOC: Blank Row,,
+TOC: Table Name,Table Q11,Q11: What is the status of the container when labels are applied as part of your automated labeling process?
+TOC: Blank Row,,
+TOC: Table Name,Table Q12,"Q12: Do you use the same labeling system across multiple types of sample containers (e.g., microcentrifuge tubes, cryovials, microplates)?"
+TOC: Blank Row,,
+TOC: Table Name,Table Q12a,Q12a: Approximately how long does it typically take your team to reconfigure the labeling system when switching between container formats?
+TOC: Blank Row,,
+TOC: Table Name,Table Q13Coded,"Q13Coded: In an ideal hands-off labeling workflow, how would you want the labeling system to interact with your database or LIMS."
+TOC: Blank Row,,
+TOC: Table Name,Table Q14_1Coded,"Q14_1Coded: What would you eliminate? - If you could eliminate one single friction point, manual task, or risk in your sample identification process, what would it be and why?"
+TOC: Blank Row,,
+TOC: Table Name,Table Q14_3Coded,"Q14_3Coded: Why would you eliminate it? - If you could eliminate one single friction point, manual task, or risk in your sample identification process, what would it be and why?"
+TOC: Blank Row,,
+TOC: Table Name,Table C1_Consider,C1_Consider: Would your facility consider implementing the Collaborative Robotic Arm (Cobot)?
+TOC: Blank Row,,
+TOC: Table Name,Table C1_EvalOECoded,C1_EvalOECoded: What are the main reasons you [C1_Consider lower] implementing the Collaborative Robotic Arm (Cobot) at your facility?
+TOC: Blank Row,,
+TOC: Table Name,Table C1_VW[Mean],"C1_VW[Mean Summary]:  Inexpensive / good value — Inexpensive, but still credible and acceptable in terms of quality and reliability - Thinking about your laboratory and the Collaborative Robotic Arm (Cobot) you just reviewed, at what hardware purchase price would each of the following apply?"
+TOC: Blank Row,,
+TOC: Table Name,Table C1_VW[Median],"C1_VW[Median Summary]:  Inexpensive / good value — Inexpensive, but still credible and acceptable in terms of quality and reliability - Thinking about your laboratory and the Collaborative Robotic Arm (Cobot) you just reviewed, at what hardware purchase price would each of the following apply?"
+TOC: Blank Row,,
+TOC: Table Name,Table C1_VW_1,"C1_VW_1: Collaborative Robotic Arm (Cobot)Purchase Price (USD) - Inexpensive / good value — Inexpensive, but still credible and acceptable in terms of quality and reliability - Thinking about your laboratory and the Collaborative Robotic Arm (Cobot) you just reviewed, at what hardware purchase price would each of the following apply?"
+TOC: Blank Row,,
+TOC: Table Name,Table C1_VW_2,"C1_VW_2: Collaborative Robotic Arm (Cobot)Purchase Price (USD) - Starting to feel expensive, but you would still consider purchasing it - Thinking about your laboratory and the Collaborative Robotic Arm (Cobot) you just reviewed, at what hardware purchase price would each of the following apply?"
+TOC: Blank Row,,
+TOC: Table Name,Table C1_VW_3,"C1_VW_3: Collaborative Robotic Arm (Cobot)Purchase Price (USD) - Too expensive for your laboratory to even consider getting budget approval - Thinking about your laboratory and the Collaborative Robotic Arm (Cobot) you just reviewed, at what hardware purchase price would each of the following apply?"
+TOC: Blank Row,,
+TOC: Table Name,Table C1_VW_4,"C1_VW_4: Collaborative Robotic Arm (Cobot)Purchase Price (USD) - So inexpensive that you would question its quality or reliability - Thinking about your laboratory and the Collaborative Robotic Arm (Cobot) you just reviewed, at what hardware purchase price would each of the following apply?"
+TOC: Blank Row,,
+TOC: Table Name,Table C2_Consider,C2_Consider: Would your facility consider implementing the Enclosed Benchtop System?
+TOC: Blank Row,,
+TOC: Table Name,Table C2_EvalOECoded,C2_EvalOECoded: What are the main reasons you [C2_Consider lower] implementing the Enclosed Benchtop System at your facility?
+TOC: Blank Row,,
+TOC: Table Name,Table C2_VW[Mean],"C2_VW[Mean Summary]: Inexpensive / good value — Inexpensive, but still credible and acceptable in terms of quality and reliability - Thinking about your laboratory and the Enclosed Benchtop System you just reviewed, at what hardware purchase price would each of the following apply?"
+TOC: Blank Row,,
+TOC: Table Name,Table C2_VW[Median],"C2_VW[Median Summary]: Inexpensive / good value — Inexpensive, but still credible and acceptable in terms of quality and reliability - Thinking about your laboratory and the Enclosed Benchtop System you just reviewed, at what hardware purchase price would each of the following apply?"
+TOC: Blank Row,,
+TOC: Table Name,Table C2_VW_1,"C2_VW_1: Enclosed Benchtop SystemPurchase Price (USD) - Inexpensive / good value — Inexpensive, but still credible and acceptable in terms of quality and reliability - Thinking about your laboratory and the Enclosed Benchtop System you just reviewed, at what hardware purchase price would each of the following apply?"
+TOC: Blank Row,,
+TOC: Table Name,Table C2_VW_2,"C2_VW_2: Enclosed Benchtop SystemPurchase Price (USD) - Starting to feel expensive, but you would still consider purchasing it - Thinking about your laboratory and the Enclosed Benchtop System you just reviewed, at what hardware purchase price would each of the following apply?"
+TOC: Blank Row,,
+TOC: Table Name,Table C2_VW_3,"C2_VW_3: Enclosed Benchtop SystemPurchase Price (USD) - Too expensive for your laboratory to even consider getting budget approval - Thinking about your laboratory and the Enclosed Benchtop System you just reviewed, at what hardware purchase price would each of the following apply?"
+TOC: Blank Row,,
+TOC: Table Name,Table C2_VW_4,"C2_VW_4: Enclosed Benchtop SystemPurchase Price (USD) - So inexpensive that you would question its quality or reliability - Thinking about your laboratory and the Enclosed Benchtop System you just reviewed, at what hardware purchase price would each of the following apply?"
+TOC: Blank Row,,
+TOC: Table Name,Table Adopt1_C1,Adopt1[Summary of Major Obstacle]:  How significant would each of the following potential hurdles be in getting this system approved and deployed in your laboratory?
+TOC: Blank Row,,
+TOC: Table Name,Table Adopt1_C2,Adopt1[Summary of Minor Consideration]:  How significant would each of the following potential hurdles be in getting this system approved and deployed in your laboratory?
+TOC: Blank Row,,
+TOC: Table Name,Table Adopt1_C3,Adopt1[Summary of Not an Issue]:  How significant would each of the following potential hurdles be in getting this system approved and deployed in your laboratory?
+TOC: Blank Row,,
+TOC: Table Name,Table Adopt1_1,Adopt1_1: Financial Approval: Capital budget timing & ROI justification - How significant would each of the following potential hurdles be in getting this system approved and deployed in your laboratory?
+TOC: Blank Row,,
+TOC: Table Name,Table Adopt1_2,"Adopt1_2: IT & Data Security: Network connectivity, LIMS sync, & API/compliance checks - How significant would each of the following potential hurdles be in getting this system approved and deployed in your laboratory?"
+TOC: Blank Row,,
+TOC: Table Name,Table Adopt1_3,Adopt1_3: System Validation: Qualification workload (IQ/OQ/PQ) and quality team sign-off - How significant would each of the following potential hurdles be in getting this system approved and deployed in your laboratory?
+TOC: Blank Row,,
+TOC: Table Name,Table Adopt1_4,"Adopt1_4: Organizational Alignment: Getting buy-in across lab operators, IT, and management - How significant would each of the following potential hurdles be in getting this system approved and deployed in your laboratory?"
+TOC: Blank Row,,
+TOC: Table Name,Table Adopt1_5,Adopt1_5: Competing Priorities: Capital or resources tied up in other projects - How significant would each of the following potential hurdles be in getting this system approved and deployed in your laboratory?
+TOC: Blank Row,,
+TOC: Table Name,Table Adopt1_6,Adopt1_6: Other  - How significant would each of the following potential hurdles be in getting this system approved and deployed in your laboratory?
+TOC: Blank Row,,
+TOC: Table Name,Table Adopt1a,Adopt1a: Which of these hurdles represents the single biggest obstacle to getting this system approved and deployed in your laboratory?
+TOC: Blank Row,,
+TOC: Table Name,Table Q23,"Q23 : Over the next 12 months, how actively is your organization evaluating or budgeting for a new labeling automation solution?"
+TOC: Blank Row,,
+TOC: Table Name,Table Q24,Q24: What key metrics or proof points does your leadership team require to evaluate the ROI or business case for capital equipment like a labeling automation system?
+TOC: Blank Row,,
+TOC: Table Name,Table Q25Coded,"Q25Coded: Please share any additional insights about your laboratory's unique constraints, container types, or sample tracking requirements that you believe would be valuable to this research."
+TOC: Blank Row,,

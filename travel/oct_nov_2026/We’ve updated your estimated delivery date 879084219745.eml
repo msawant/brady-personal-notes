@@ -1,0 +1,1209 @@
+Delivered-To: manas_sawant@bradycorp.com
+Received: by 2002:ac0:f983:0:b0:424:7f37:8e79 with SMTP id f3csp1481134ims;
+        Fri, 20 Nov 2026 06:35:54 -0800 (PST)
+X-Received: by 2002:ad4:5dce:0:b0:920:fc19:1215 with SMTP id 6a1803df08f44-92134a39e70mr54423746d6.15.1795185354735;
+        Fri, 20 Nov 2026 06:35:54 -0800 (PST)
+ARC-Seal: i=4; a=rsa-sha256; t=1795185354; cv=pass;
+        d=google.com; s=arc-20260327;
+        b=NazLjeBlG1+NIAUZfJ8OwXHv9LmyfFPiDI8OTHn2r0A+qewtU0j3tlGfpFj6USGfhO
+         ZlVkVCFkcso5jQKKno9Z5ejvRmv5jEzIOEjjm+8/EdtBi1sQf3pxUO3iR9xdK7MhOoRD
+         cgxJr5S8ENRzdV77llSnAjaYQqhBrM1181ZI+JtxmNKpA+ioAtfWyRVRejUEHQ1oBagW
+         V/9NBB2zokFaOLC2X7gkHqmBH2X+OKgR93ZdTdRtCyihLaDAZJO1Em+EHvG5VTt9JvEQ
+         Y1wdbHe3aVaMcFy/TJplB/wFOX8Q9HT2A/ZZnMuJ2mNkGOAfg+xgr61KeOVN4cgkUmXz
+         Tm4g==
+ARC-Message-Signature: i=4; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20260327;
+        h=to:subject:message-id:date:from:in-reply-to:references:mime-version;
+        bh=C6cKw5qNaUm3KsmeVtOIiQECcn0GDPiZah2h9ArhoYY=;
+        fh=UEFHUJqFccbdO91cVmJRi9suGsBptXsSI+ljFUU/ybA=;
+        b=ftgsBi+9iPll1nnB3EHrVnzB0eih98bB5g+hY2IdtQU6PddoGkmNabPxuS5hRaaBYW
+         MW3WeSjQPN2+QizlG79wyCy8hJYk1q3QV45HfdKtD4OVE6HfhXSJA684OJYGRHFjBXHh
+         VT+xzIAii/suRw8sihHrQvkbvZ4qgDr7PJDLFSgZC4PXoP39GR5Q/h07Uhz74DY21xcj
+         rwixcpX4oOPLUpbwlVczOHQs1Lbk1yxAjRDC/4EjvhPRliLdUQ7U+6Vm1j24Ed8YQ2E0
+         sprlK5Ms1TWBbo4EJr4rrWoQ47573k7SyGRFL6ObdENjLlIj9hwNHITLrMPi/2C86XvV
+         32ww==;
+        dara=google.com
+ARC-Authentication-Results: i=4; mx.google.com;
+       arc=pass (i=3 spf=pass spfdomain=gmail.com dkim=pass dkdomain=gmail.com);
+       spf=pass (google.com: domain of manas.sawant@gmail.com designates 209.85.220.41 as permitted sender) smtp.mailfrom=manas.sawant@gmail.com;
+       dara=neutral header.i=@bradycorp.com
+Return-Path: <manas.sawant@gmail.com>
+Received: from us.cloud-sec-av.com (us.cloud-sec-av.com. [35.174.145.124])
+        by mx.google.com with ESMTPS id 6a1803df08f44-92134bb9eeesi35671046d6.653.2026.11.20.06.35.54
+        for <manas_sawant@bradycorp.com>
+        (version=TLS1_3 cipher=TLS_AES_256_GCM_SHA384 bits=256/256);
+        Fri, 20 Nov 2026 06:35:54 -0800 (PST)
+Received-SPF: pass (google.com: domain of manas.sawant@gmail.com designates 209.85.220.41 as permitted sender) client-ip=209.85.220.41;
+Authentication-Results: mx.google.com;
+       arc=pass (i=3 spf=pass spfdomain=gmail.com dkim=pass dkdomain=gmail.com);
+       spf=pass (google.com: domain of manas.sawant@gmail.com designates 209.85.220.41 as permitted sender) smtp.mailfrom=manas.sawant@gmail.com;
+       dara=neutral header.i=@bradycorp.com
+Received: from emails-8234470-21-mt-prod-cp-us-2.checkpointcloudsec.com (ip-10-10-75-160.ec2.internal [10.10.75.160])
+	by mta-outgoing-135-mt-prod-cp-us-2.checkpointcloudsec.com (Postfix) with ESMTPS id 6BB5A7E5D5
+	for <manas_sawant@bradycorp.com>; Fri, 20 Nov 2026 14:35:54 +0000 (UTC)
+Received: by mail-ed1-f71.google.com with SMTP id 4fb4d7f45d1cf-6b3f6d9827eso1030702a12.2
+        for <manas_sawant@bradycorp.com>; Fri, 20 Nov 2026 06:35:39 -0800 (PST)
+X-Gm-Message-State: APuU4Z8QI7MZxxAOBNAQ5ntWFFQ85+rU4MPvp06/IJxkFm6qtszeAw2l
+	aw2lxItgjGt6owEO1TX48AzJK5JSdYc6BfWUxKAMZA40E09NOZliBmsUUrZCcmm7Na3ysm0Arbr
+	PzH8HMwrf47MM4LCkxVEb4A+PmdfWDIdtFt8aGM+47LxFotHDQjLuZga+bMW7f4N5bedMuiblnO
+	yWjwOvUYa+Thvr8FZp
+X-Gm-Gg: AZFdTZfbHMY1aXe/QaUgWNem32tqg1IrDmJeojYMNY0HfyuEib2Z8FHciPmNjX9O7a4
+	q+3qiYTyH+FUMzc7brzi6CHFnnawy5eyJBlawRppKyqrg7rUywb+SbdPW8WX2LIg/smuw+4ds3B
+	jbDhGCD1Gli/8/PopGYhrq2L3p/Njctqe+TwCfM4wbGHNaq931XMe19atnMgo1ysW4VtFwaEZeL
+	apb3LCmEm+hYPmoNb7tJQhNzCTamOaydFa6g321g/1GDbPxPgrSTeHG6jhKLBeTo+pIJYV7w3Cj
+	CdGaTAPFJ6stTseh6pRd3jZRaA087bMTnMV1jJ4bh9pWURlS+rI2pb9QBogPDoedbHfq+wSBFwN
+	kmyE7JiYu5InHzi/lHCK/RtWu30GwkEAbM9oj
+X-Received: by 2002:a05:6402:194d:b0:6b1:cee3:9083 with SMTP id 4fb4d7f45d1cf-6ba37d67830mr2684243a12.28.1795185338211;
+        Fri, 20 Nov 2026 06:35:38 -0800 (PST)
+X-Received: by 2002:a05:6402:194d:b0:6b1:cee3:9083 with SMTP id 4fb4d7f45d1cf-6ba37d67830mr2684187a12.28.1795185337080;
+        Fri, 20 Nov 2026 06:35:37 -0800 (PST)
+ARC-Authentication-Results: i=3; mx.checkpointcloudsec.com;
+ arc=pass;
+ dkim=pass header.i=@gmail.com header.s=20260707 header.b=YR1gVUQg;
+ spf=pass smtp.mailfrom=manas.sawant@gmail.com
+ARC-Message-Signature: i=3; a=rsa-sha256; c=relaxed/relaxed;
+ d=checkpointcloudsec.com; s=arcselector01; t=1795185354; h=from : to :
+ subject : date : message-id : content-type : mime-version;
+ bh=C6cKw5qNaUm3KsmeVtOIiQECcn0GDPiZah2h9ArhoYY=;
+ b=nPDrahTjWw1JhRn7db9by30m+xBbrURLkS1WJSWEsaTPXpWjDKssfX9I51Zl5aIU12qUn
+ sqOFKNYHuciQEM9i89+YBiM1DCnq/WYB2OIWjbUmhCTgmiZGR8ThiQCYoYwP3tw9RGkPSHm
+ fo01Qlr2ZVM3+wFve3oZTU5/reInMGQ=
+ARC-Seal: i=3; cv=pass; a=rsa-sha256; d=checkpointcloudsec.com;
+ s=arcselector01; t=1795185354;
+ b=n+V8VHPWinsHNuCGuBkfGHlo2DVAGDcjY2GcRW8xhFeCqdou5YBZ53CxHcdOQTo0Jud88
+ 4jyHdfU34pnKMK987q7eD3MymOkQv0OhMCUil4t8+ViiR39lohWnU4g9Ys8rYe7TAa7e5VH
+ UWYEC8r4qHW1917d7CHtZ2QjrjhfssQ=
+ARC-Seal: i=2; a=rsa-sha256; t=1795185337; cv=pass;
+        d=google.com; s=arc-20260327;
+        b=hWMym3ePx3+D1P2rf78X9J3CPkwhS+YravxSUaPtKq9ka6XrAWuHC84fRb9x+xtagv
+         lH96+ip50JHxcIyIzaSt+c65smmp2pvhylx+X6xvlIzeWlgCWS06VGMH3jgY6r0aL427
+         7ZzqNMih7SY3XuCLSlhRi/sPwqkigyKGuD+bEXGxY2H7iimg2CzbfTqFYR8Wmr98Gzc6
+         ulnRXxz67yhbbecVhpB9jER1fasvni4SQHQhDRAW0Om5L+UcLonMoT63g95lEjRmq5PN
+         jA0dRBCWM0p4CDA9nFhGu++Fni0+ybS9s2M2thINrKJ8Lr8vQapiY44f01CZsItyIzra
+         vnqw==
+ARC-Message-Signature: i=2; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20260327;
+        h=to:subject:message-id:date:from:in-reply-to:references:mime-version
+         :dkim-signature;
+        bh=adflTmj+RXwK81358h+YnEqN2hxOnF3LH/vtTwP7Vzw=;
+        fh=UEFHUJqFccbdO91cVmJRi9suGsBptXsSI+ljFUU/ybA=;
+        b=P6sKMmYlt4mDAyV6GifitRAl+S9vaF+t+JSHeJGZIyx1DfSBxJruE97a7r4JIwPpaq
+         GsmMUuZbDSS1qwRNNmQeH0+4/6c1KnC6PYKxLqhRlea7r19fHO1MFNgTudV/hB8Mx64L
+         cB+wXCOh49UAbYFgbO2qnJ3T/Eon2skROYItRbVROKycmXzvT9yABr6p8DrVg4CEaJXx
+         tW+Tpwz6kQ0PPkhJOVWvrYZSvkAciM+DviXVj7WiQDNUSzyPQDCTSEW+nmoLu6KOotHQ
+         U09OqeGurXPiN4X2Pyr6I2F/YTjBY/Dm/ZpkQ7QEqtvWtxCjSMOBzDKgLfsGYYIzJIG4
+         2/jw==;
+        dara=google.com
+ARC-Authentication-Results: i=2; mx.google.com;
+       dkim=pass header.i=@gmail.com header.s=20260707 header.b=YR1gVUQg;
+       arc=pass (i=1);
+       spf=pass (google.com: domain of manas.sawant@gmail.com designates 209.85.220.41 as permitted sender) smtp.mailfrom=manas.sawant@gmail.com;
+       dmarc=pass (p=NONE sp=QUARANTINE dis=NONE) header.from=gmail.com;
+       dara=neutral header.i=@bradycorp.com
+Received: from mail-sor-f41.google.com (mail-sor-f41.google.com. [209.85.220.41])
+        by mx.google.com with SMTPS id 4fb4d7f45d1cf-6ba36e5d77csor633257a12.1.2026.11.20.06.35.36
+        for <manas_sawant@bradycorp.com>
+        (Google Transport Security);
+        Fri, 20 Nov 2026 06:35:37 -0800 (PST)
+Received-SPF: pass (google.com: domain of manas.sawant@gmail.com designates 209.85.220.41 as permitted sender) client-ip=209.85.220.41;
+ARC-Seal: i=1; a=rsa-sha256; t=1795185336; cv=none;
+        d=google.com; s=arc-20260327;
+        b=XxvrueMm7fBXXOTzwDSVQiVyWEzoWFdW9dTZA2hkiKx/uiYXU/V084DIb9ykUUQ5cl
+         k5NEa7q4Oce6bU0bqZg1VbJgMEGX1g5yY/wsFVnvwkmjdBOfdAZxEu2CkUxQiVvBo6of
+         Urjxex7WyiAEJfxlFNlHkmd5qpq3XZ5PedTZzg7nWmAeyR596DiLhakCZZ8FvNfomloC
+         zlB+zHLsSfRupGCLgTvTAbEpdFRNqcKtUUPrTcc7iNZBkXfM/QUZGuxVP9vdPBHK5iCj
+         +lJd1bOGEAn4fsXYf93VKha6MrJH6SzS30B6RBOASrjKwVwqlA4lKmMKDOWbi4/hcSVE
+         QlUA==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20260327;
+        h=to:subject:message-id:date:from:in-reply-to:references:mime-version
+         :dkim-signature;
+        bh=adflTmj+RXwK81358h+YnEqN2hxOnF3LH/vtTwP7Vzw=;
+        fh=UEFHUJqFccbdO91cVmJRi9suGsBptXsSI+ljFUU/ybA=;
+        b=fGsTmL5WVFIvd7A8jyjFrV8IwBPHglFM/PtAYGSEZunfcbbTh+mPaY7KzOkm8gPeZ/
+         CLCt037/BsIg2fZ3ihz7EjXlxfqSyJbsvXs1y3whb56RovV0CHhgB140ysoS6XqDfAld
+         oJTM4T4mWnlotkSAnA/wF3epPiiu20wlutN3kBAz9gY/K4L6rtVx5wzRmqT5Vmj1PY+j
+         7uDWQxkM0xdqAVE7loz9LaiKxyULiNWnbh5mfUPlX/d9TQX62LOQDIMurDoyDrGV/UQa
+         A7a9EZ89xKaPAAov+MaGmWZV2J7/DJMQqeGQxHSkgbOOzIqQtqZ4GGiJmQtyPNTt0ug0
+         NANQ==;
+        darn=bradycorp.com
+ARC-Authentication-Results: i=1; mx.google.com; arc=none
+X-Received: by 2002:a05:6402:1e8e:b0:6ba:5993:cec5 with SMTP id
+ 4fb4d7f45d1cf-6ba5993f458mr160610a12.35.1795185336017; Fri, 20 Nov 2026
+ 06:35:36 -0800 (PST)
+MIME-Version: 1.0
+References: <453902590.30948211793024763046.JavaMail.nds@p1090450.prod.cloud.fedex.com>
+In-Reply-To: <453902590.30948211793024763046.JavaMail.nds@p1090450.prod.cloud.fedex.com>
+From: Manas <manas.sawant@gmail.com>
+Date: Fri, 20 Nov 2026 08:35:24 -0600
+X-Gm-Features: Aa3M54o76J2ouLMB1KnHDOruEmWu9I3W2stmZWSqkiA1a1ME2l4uJathRBj76vI
+Message-ID: <CAPahnmTThkvjKsPDA3RD1K4oDaZK7SrD3dsF5y9__5t0T-WsJg@mail.gmail.com>
+Subject: =?UTF-8?Q?Fwd=3A_We=E2=80=99ve_updated_your_estimated_delivery_date_87?=
+	=?UTF-8?Q?9084219745?=
+To: "manas_sawant@bradycorp.com" <manas_sawant@bradycorp.com>
+Content-Type: multipart/alternative; boundary="00000000000042673b0660b6283d"
+X-CLOUD-SEC-AV-Incoming: true
+X-CLOUD-SEC-AV-Info: bradycorp,google_mail,inline
+X-Gm-Spam: 0
+X-Gm-Phishy: 0
+X-CLOUD-SEC-AV-Received: from ec2-3-91-66-210.compute-1.amazonaws.com (ec2-35-174-145-124.compute-1.amazonaws.com. [35.174.145.124])
+X-CLOUD-SEC-AV-2-Received: from ec2-3-91-66-210.compute-1.amazonaws.com (ec2-52-212-19-177.compute-1.amazonaws.com. [52.212.19.177])
+X-CLOUD-SEC-AV-INT-Relay: recv<mta-outgoing-mt-prod-cp-us-2.checkpointcloudsec.com>
+X-CLOUD-SEC-AV-UUID: 1fce3422c5424a74b124ff89d5923613:bradycorp,google_mail,inline:30570f76af73d95dd1a7b3edd9326015
+Authentication-Results: mx.checkpointcloudsec.com; arc=pass; dkim=pass header.i=@gmail.com header.s=20260707 header.b=YR1gVUQg; spf=pass smtp.mailfrom=manas.sawant@gmail.com
+
+--00000000000042673b0660b6283d
+Content-Type: text/plain; charset="UTF-8"
+Content-Transfer-Encoding: quoted-printable
+
+---------- Forwarded message ---------
+From: FedEx Tracking <TrackingUpdates@fedex.com>
+Date: Mon, Oct 26, 2026 at 9:26=E2=80=AFAM
+Subject: We=E2=80=99ve updated your estimated delivery date 879084219745
+To: <manas.sawant@gmail.com>
+
+
+We=E2=80=99ve updated your estimated delivery date.
+
+
+[image: FedEx] [image: FedEx]
+We=E2=80=99ve updated the estimated delivery date of your shipment .
+Estimated delivery date
+
+Tue, 10/27/2026
+Take more control of your shipments
+*MANAGE DELIVERY*
+<https://protect.checkpoint.com/v2/r01/___https://www.fedex.com/apps/fedext=
+rack?trknbr=3D879084219745&manageDelivery___.YzJ1OmJyYWR5Y29ycDpjOmc6YzQ1Nz=
+g5ZDgwMzdjZWNlNWI0YjVhYTM4MjZhZDdkZTc6Nzo5OTkwOmNhMDNmMzRhY2YxMzllYmVkYWIwY=
+2FmZWUwNTZmMWM4ZDcxNjk1NWY3NGQ3YzgzNmM0NDEzZjZmNTJjZDE2YmY6cDpUOkY>
+Some delivery options might not be available on the day of delivery.
+Tracking details
+Tracking ID
+*879084219745*
+<https://protect.checkpoint.com/v2/r01/___https://www.fedex.com/apps/fedext=
+rack?trknbr=3D879084219745&intcmp=3DnotifType:1064%7CnotifSource:ALL%7CCTA:=
+TRKS___.YzJ1OmJyYWR5Y29ycDpjOmc6YzQ1Nzg5ZDgwMzdjZWNlNWI0YjVhYTM4MjZhZDdkZTc=
+6NzpmOTI4OjA5ZjlhMjk1ZDk5Y2E4YjQyNzEzMTkyYTkyY2Q4NjJlOGFlM2MwMDZiY2I1ZjljZD=
+MyMTM5NzRlZDk4OWRiNmQ6cDpUOkY>
+From
+MADISON, WI, US
+To
+CHICAGO, IL, US
+Ship date
+Thu 10/22/2026 03:21 PM
+Number of pieces
+1
+Total shipment weight
+0.50 LB
+Service
+FedEx Priority Overnight=C2=AE
+*TRACK SHIPMENT*
+<https://protect.checkpoint.com/v2/r01/___https://www.fedex.com/apps/fedext=
+rack?trknbr=3D879084219745&intcmp=3DnotifType:1064%7CnotifSource:ALL%7CCTA:=
+TRKS___.YzJ1OmJyYWR5Y29ycDpjOmc6YzQ1Nzg5ZDgwMzdjZWNlNWI0YjVhYTM4MjZhZDdkZTc=
+6Nzo2MmRiOjVlZDBkMWZjNTQ2NmZmYzExOGY2MGNiZjFiMTRiODBiOGY2Y2UxZTVhNWM3MmVmNj=
+hmNGJmYTVmODlmMjNhNTQ6cDpUOkY>
+[image: FedEx]
+Won=E2=80=99t be home? Have us hold your package.
+Sign up for FedEx Delivery Manager=C2=AE and request to redirect your packa=
+ge
+<https://protect.checkpoint.com/v2/r01/___https://www.fedex.com/en-us/shipp=
+ing/hold-at-location.html?CMP=3DEMT-1008477-4-7-200-0000100-US-US-EN-G4VARI=
+HAL0NFDM0___.YzJ1OmJyYWR5Y29ycDpjOmc6YzQ1Nzg5ZDgwMzdjZWNlNWI0YjVhYTM4MjZhZD=
+dkZTc6NzowNjIxOjNhNDcyMWEwNTU2YjRkM2ZiNTliNDg0MmFkN2VlNzUxYWMwNzNiNmNjZDBkZ=
+WU2MTAxMWFiZmM5MjU4ZGYyYTc6cDpUOkY>
+to one of 10,000+ convenient locations for easy pickup.
+ENROLL FOR FREE
+<https://protect.checkpoint.com/v2/r01/___https://www.fedex.com/en-us/deliv=
+ery-manager.html?CMP=3DEMT-1008477-4-3-200-0000100-US-US-EN-G4COREENRNFDM00=
+___.YzJ1OmJyYWR5Y29ycDpjOmc6YzQ1Nzg5ZDgwMzdjZWNlNWI0YjVhYTM4MjZhZDdkZTc6Nzo=
+1MTUzOjMwNzc3NDJlOTA1NzBlNTU1NjE1MjMwMTYxMjU0YmIzZGEyMjQ1NmFkZjEwMTA1N2NhNG=
+Q5NjcxNGIyODZhZmM6cDpUOkY>
+
+  Please do not reply to this message. This email was sent from an
+unattended mailbox.
+
+All weights are estimated.
+
+=C2=A9 2026 FedEx. All rights reserved.
+
+Scammers can pose as legitimate organizations to seem convincing. We
+encourage you to stay cautious of unknown messages =E2=80=93 delete them an=
+d visit
+the FedEx Fraud & Security page to help keep your information safe.
+
+Thank you for your business.
+Terms of Use <https://protect.checkpoint.com/v2/r01/___https://www.fedex.co=
+m/en-us/terms-of-use.html___.YzJ1OmJyYWR5Y29ycDpjOmc6YzQ1Nzg5ZDgwMzdjZWNlNW=
+I0YjVhYTM4MjZhZDdkZTc6Nzo2NTc4OjQxNjA1YTc5MjIzMzFmZWFhZWNkODBiYmRiMTlhN2NkZ=
+DU0M2NhMDdmMzc3MjRiNTczZjkzNWU3OTI4ZTE0MTY6cDpUOkY>
+Privacy notice <https://protect.checkpoint.com/v2/r01/___https://www.fedex.=
+com/en-us/trust-center/privacy.html___.YzJ1OmJyYWR5Y29ycDpjOmc6YzQ1Nzg5ZDgw=
+MzdjZWNlNWI0YjVhYTM4MjZhZDdkZTc6NzplNWVmOjhmYjQxMjBmMGFmMTFhOTFkOWVjY2QzYjA=
+3ZjcwMDc3MDI4ZTBlMmQ0MTA1YmEzMThhMjgwNDYyMDc3ODlmMDE6cDpUOkY>
+Support <https://protect.checkpoint.com/v2/r01/___https://www.fedex.com/en-=
+us/customer-support.html___.YzJ1OmJyYWR5Y29ycDpjOmc6YzQ1Nzg5ZDgwMzdjZWNlNWI=
+0YjVhYTM4MjZhZDdkZTc6Nzo3MmViOjY0MjNiYzQ0MzlhMWZkMzg2NjIzMDhkZjVmY2RlMTU0MD=
+ViN2NjNWJiNWI5MjUzODQyZDM2MTAwNmJkNTc0ZGU6cDpUOkY>
+Fraud & security
+<https://protect.checkpoint.com/v2/r01/___https://www.fedex.com/en-us/trust=
+-center/report-fraud.html___.YzJ1OmJyYWR5Y29ycDpjOmc6YzQ1Nzg5ZDgwMzdjZWNlNW=
+I0YjVhYTM4MjZhZDdkZTc6Nzo5MGE4OjIwYzE5YWFjZjExNjkyYWFmM2VjN2U1ZTU0NGQzZGMwO=
+GMzZjZmNTZjMjBlNDM2OGEzMWUzMzIzMGYxYzg1MzU6cDpUOkY> ID   1064
+
+--00000000000042673b0660b6283d
+Content-Type: text/html; charset="UTF-8"
+Content-Transfer-Encoding: quoted-printable
+
+<div><br></div><div><br><div class=3D"gmail_quote gmail_quote_container"><d=
+iv dir=3D"ltr" class=3D"gmail_attr">---------- Forwarded message ---------<=
+br>From: <strong class=3D"gmail_sendername" dir=3D"auto">FedEx Tracking</st=
+rong> <span dir=3D"auto">&lt;<a href=3D"mailto:TrackingUpdates@fedex.com">T=
+rackingUpdates@fedex.com</a>&gt;</span><br>Date: Mon, Oct 26, 2026 at 9:26=
+=E2=80=AFAM<br>Subject: We=E2=80=99ve updated your estimated delivery date =
+879084219745<br>To:  &lt;<a href=3D"mailto:manas.sawant@gmail.com">manas.sa=
+want@gmail.com</a>&gt;<br></div><br><br>
+
+
+
+
+
+
+                 =20
+
+                =09
+					=20
+
+
+<div style=3D"margin:0px;padding:0px;font-family:FedEx Sans,Roboto,Arial,sa=
+ns-serif;line-height:1.3;width:100%!important;min-width:100%!important" mar=
+ginwidth=3D"0" marginheight=3D"0">
+<table style=3D"border-collapse:collapse;font-family:FedEx Sans,Roboto,Aria=
+l,sans-serif;min-width:100%!important" bgcolor=3D"#FFFFFF" border=3D"0" cel=
+lspacing=3D"0" cellpadding=3D"0" width=3D"100%">
+<tbody style=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif"><tr style=
+=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif">
+<td style=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif;min-width:100%!=
+important" align=3D"center" width=3D"100%" bgcolor=3D"#FFFFFF">
+<table style=3D"width:940px;max-width:100%;height:auto;background:0% 0% rep=
+eat rgb(250,250,250);margin:0px auto;box-sizing:border-box;font-family:FedE=
+x Sans,Roboto,Arial,sans-serif;display:none!important" cellpadding=3D"0" ce=
+llspacing=3D"0" border=3D"0">
+<tbody style=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif"><tr style=
+=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif">
+<td style=3D"padding:20px 170px;font-size:1px;line-height:1px;max-height:0p=
+x;max-width:0px;opacity:0;overflow:hidden;font-family:FedEx Sans,Roboto,Ari=
+al,sans-serif;display:none!important;color:rgb(255,255,255)">
+<p style=3D"width:600px;max-width:100%;height:auto;font-size:14px;font-weig=
+ht:400;line-height:21px;letter-spacing:-0.1px;text-align:left;margin:0px;fo=
+nt-family:FedEx Sans,Roboto,Arial,sans-serif;color:rgb(51,51,51)">We=E2=80=
+=99ve updated your estimated delivery date.</p>
+<p style=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif">=C2=A0=C2=A0=C2=
+=A0=C2=A0=C2=A0=C2=A0=C2=A0=C2=A0=C2=A0=C2=A0=C2=A0=C2=A0=C2=A0=C2=A0=C2=A0=
+=C2=A0=C2=A0=C2=A0=C2=A0=C2=A0=C2=A0=C2=A0=C2=A0=C2=A0=C2=A0=C2=A0=C2=A0=C2=
+=A0=C2=A0=C2=A0</p>
+</td>
+</tr>
+</tbody></table>
+<table style=3D"width:940px;margin:0px auto;box-sizing:border-box;border-co=
+llapse:collapse;border-spacing:0px;font-family:FedEx Sans,Roboto,Arial,sans=
+-serif" cellpadding=3D"0" cellspacing=3D"0" border=3D"0">
+<tbody style=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif"><tr style=
+=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif">
+<td style=3D"height:104px;border:0px;padding:0px;outline:0px;line-height:0p=
+x;font-size:0px;font-family:FedEx Sans,Roboto,Arial,sans-serif" align=3D"ce=
+nter">
+<table style=3D"box-sizing:border-box;border-collapse:collapse;border-spaci=
+ng:0px;width:100%;font-family:FedEx Sans,Roboto,Arial,sans-serif" cellpaddi=
+ng=3D"0" cellspacing=3D"0" border=3D"0">
+<tbody style=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif"><tr style=
+=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif">
+<td style=3D"border:0px;padding:0px;outline:0px;line-height:0px;font-size:0=
+px;font-family:FedEx Sans,Roboto,Arial,sans-serif" align=3D"center">
+<table style=3D"border-collapse:collapse;border-spacing:0px;font-family:Fed=
+Ex Sans,Roboto,Arial,sans-serif" cellpadding=3D"0" cellspacing=3D"0" border=
+=3D"0">
+<tbody style=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif"><tr style=
+=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif">
+<td style=3D"border:0px;padding:0px;outline:0px;line-height:0px;font-size:0=
+px;font-family:FedEx Sans,Roboto,Arial,sans-serif">
+<img style=3D"width: 320px; height: 70px; display: none; font-family: FedEx=
+ Sans, Roboto, Arial, sans-serif;" border=3D"0" alt=3D"FedEx" src=3D"https:=
+//www.fedex.com/content/dam/fedex-com/ens/Header_Logo_Mobile.png">
+</td>
+<td style=3D"border:0px;padding:0px;outline:0px;line-height:0px;font-size:0=
+px;font-family:FedEx Sans,Roboto,Arial,sans-serif">
+<img style=3D"width: 940px; height: 104px; font-family: FedEx Sans, Roboto,=
+ Arial, sans-serif;" border=3D"0" alt=3D"FedEx" src=3D"https://www.fedex.co=
+m/content/dam/fedex-com/ens/Header_Logo_900X104.png">
+</td>
+</tr>
+</tbody></table>
+</td>
+</tr>
+</tbody></table>
+</td>
+</tr>
+</tbody></table>
+<table cellpadding=3D"0" cellspacing=3D"0" border=3D"0" style=3D"width:940p=
+x;max-width:100%;background:0% 0% repeat rgb(250,250,250);margin:0px auto;f=
+ont-family:FedEx Sans,Roboto,Arial,sans-serif">
+<tbody style=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif"><tr style=
+=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif">
+<td style=3D"padding:60px 0px;font-family:FedEx Sans,Roboto,Arial,sans-seri=
+f" align=3D"center">
+<table style=3D"width:100%;font-family:FedEx Sans,Roboto,Arial,sans-serif" =
+cellpadding=3D"0" cellspacing=3D"0" border=3D"0">
+<tbody style=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif"><tr style=
+=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif">
+<td align=3D"center" style=3D"font-family:FedEx Sans,Roboto,Arial,sans-seri=
+f">
+<table cellpadding=3D"0" cellspacing=3D"0" border=3D"0" style=3D"width:600p=
+x;font-family:FedEx Sans,Roboto,Arial,sans-serif">
+<tbody style=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif"><tr style=
+=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif">
+<td style=3D"padding-top:16px;font-family:FedEx Sans,Roboto,Arial,sans-seri=
+f" align=3D"center">
+<table style=3D"width:100%;max-width:600px;height:auto;font-size:38px;line-=
+height:50px;font-family:FedEx Sans,Roboto,Arial,sans-serif" cellpadding=3D"=
+0" cellspacing=3D"0" border=3D"0">
+<tbody style=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif"><tr style=
+=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif">
+<td style=3D"font-weight:300;letter-spacing:-0.4px;text-align:center;paddin=
+g:0px;font-family:FedEx Sans,Roboto,Arial,sans-serif;color:rgb(51,51,51)">W=
+e=E2=80=99ve updated the estimated delivery date of your shipment  .</td>
+</tr>
+</tbody></table>
+</td>
+</tr>
+</tbody></table>
+</td>
+</tr>
+<tr style=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif">
+<td style=3D"padding-top:30px;font-family:FedEx Sans,Roboto,Arial,sans-seri=
+f" align=3D"center">
+<table cellpadding=3D"0" cellspacing=3D"0" border=3D"0" style=3D"width:600p=
+x;font-family:FedEx Sans,Roboto,Arial,sans-serif">
+<tbody style=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif"><tr style=
+=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif">
+<td style=3D"padding-bottom:8px;font-family:FedEx Sans,Roboto,Arial,sans-se=
+rif" align=3D"center">
+<table style=3D"width:280px;height:auto;font-family:FedEx Sans,Roboto,Arial=
+,sans-serif" cellpadding=3D"0" cellspacing=3D"0" border=3D"0">
+<tbody style=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif"><tr style=
+=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif">
+<td style=3D"font-size:16px;font-weight:600;line-height:24px;letter-spacing=
+:-0.001em;text-align:center;padding:0px;font-family:FedEx Sans,Roboto,Arial=
+,sans-serif;color:rgb(51,51,51)">Estimated delivery date</td>
+</tr>
+</tbody></table>
+</td>
+</tr>
+<tr style=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif">
+<td style=3D"width:100%;max-width:600px;height:auto;font-size:24px;line-hei=
+ght:30px;padding:0px;font-family:FedEx Sans,Roboto,Arial,sans-serif" align=
+=3D"center">
+<p style=3D"font-weight:300;letter-spacing:-0.4px;text-align:center;padding=
+:0px;margin:0px;font-family:FedEx Sans,Roboto,Arial,sans-serif;color:rgb(51=
+,51,51)">Tue, 10/27/2026</p>
+</td>
+</tr>
+</tbody></table>
+</td>
+</tr>
+</tbody></table>
+</td>
+</tr>
+</tbody></table>
+<table style=3D"width:auto;height:auto;font-family:FedEx Sans,Roboto,Arial,=
+sans-serif" cellpadding=3D"0" cellspacing=3D"0" border=3D"0">
+<tbody style=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif"><tr style=
+=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif">
+<td style=3D"padding:60px 0px;font-family:FedEx Sans,Roboto,Arial,sans-seri=
+f" align=3D"center">
+<table style=3D"width:600px;height:auto;background:0% 0% repeat rgb(250,250=
+,250);margin:0px auto;font-family:FedEx Sans,Roboto,Arial,sans-serif" borde=
+r=3D"0" cellpadding=3D"0" cellspacing=3D"0">
+<tbody style=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif"><tr style=
+=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif">
+<td style=3D"padding:30px;font-family:FedEx Sans,Roboto,Arial,sans-serif">
+<table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" style=3D"font-famil=
+y:FedEx Sans,Roboto,Arial,sans-serif">
+<tbody style=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif"><tr style=
+=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif">
+<td align=3D"center" style=3D"font-family:FedEx Sans,Roboto,Arial,sans-seri=
+f">
+<table style=3D"max-width:540px;height:auto;font-family:FedEx Sans,Roboto,A=
+rial,sans-serif" border=3D"0" cellpadding=3D"0" cellspacing=3D"0">
+<tbody style=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif"><tr style=
+=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif">
+<td style=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif;font-size:30px;=
+font-weight:300;line-height:40px;letter-spacing:-0.4px;text-align:center;co=
+lor:rgb(51,51,51)">Take more control of your shipments</td>
+</tr>
+</tbody></table>
+</td>
+</tr>
+<tr style=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif">
+<td style=3D"padding-top:16px;font-family:FedEx Sans,Roboto,Arial,sans-seri=
+f" align=3D"center">
+<table style=3D"max-width:540px;height:auto;font-family:FedEx Sans,Roboto,A=
+rial,sans-serif" border=3D"0" cellpadding=3D"0" cellspacing=3D"0">
+<tbody style=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif"><tr style=
+=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif">
+<td style=3D"padding-top:16px;font-family:FedEx Sans,Roboto,Arial,sans-seri=
+f" align=3D"center">
+<a style=3D"display:inline-block;text-decoration:none;padding:16px 24px;bor=
+der-radius:40px;background:0% 0% repeat;border:2px solid rgb(0,122,183);fon=
+t-size:14px;font-weight:700;line-height:24px;letter-spacing:1px;text-align:=
+center;width:auto;height:auto;font-family:FedEx Sans,Roboto,Arial,sans-seri=
+f;color:rgb(0,122,183)" href=3D"https://protect.checkpoint.com/v2/r01/___ht=
+tps://www.fedex.com/apps/fedextrack?trknbr=3D879084219745&amp;manageDeliver=
+y___.YzJ1OmJyYWR5Y29ycDpjOmc6YzQ1Nzg5ZDgwMzdjZWNlNWI0YjVhYTM4MjZhZDdkZTc6Nz=
+o4OWJmOjRiNzcyNTRhMWEwYWIzY2IzYjRhMTlkOGJiNDAwMTlhZWYzMzNjOTcxYjI3NmMzMDU2M=
+zUxYzNiZWM5Mzk3OGI6aDpUOkY" title=3D"Protected by Check Point: https://www.=
+fedex.com/apps/fedextrack?trknbr=3D879084219745&amp;manageDelivery" origina=
+lsrc=3D"https://www.fedex.com/apps/fedextrack?trknbr=3D879084219745&amp;man=
+ageDelivery" target=3D"_blank">
+<strong style=3D"font-weight:700;font-family:FedEx Sans,Roboto,Arial,sans-s=
+erif;color:rgb(0,122,183)">MANAGE DELIVERY</strong>
+</a>
+</td>
+</tr>
+</tbody></table>
+</td>
+</tr>
+<tr style=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif">
+<td style=3D"padding-top:16px;font-family:FedEx Sans,Roboto,Arial,sans-seri=
+f">
+<table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" style=3D"font-famil=
+y:FedEx Sans,Roboto,Arial,sans-serif">
+<tbody style=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif"><tr style=
+=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif">
+<td style=3D"width:550px;height:auto;font-family:FedEx Sans,Roboto,Arial,sa=
+ns-serif;font-size:12px;font-weight:300;line-height:18px;text-align:center;=
+color:rgb(51,51,51)">Some delivery options might not be available on the da=
+y of delivery.</td>
+</tr>
+</tbody></table>
+</td>
+</tr>
+</tbody></table>
+</td>
+</tr>
+</tbody></table>
+</td>
+</tr>
+</tbody></table>
+<table style=3D"border-top:1px solid rgb(227,227,227);width:940px;max-width=
+:100%;height:auto;background-image:none;background-position:0% 0%;backgroun=
+d-size:auto;background-repeat:repeat;background-origin:padding-box;backgrou=
+nd-clip:border-box;margin:0px auto;font-family:FedEx Sans,Roboto,Arial,sans=
+-serif" cellpadding=3D"0" cellspacing=3D"0" border=3D"0">
+<tbody style=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif"><tr style=
+=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif">
+<td align=3D"center" style=3D"font-family:FedEx Sans,Roboto,Arial,sans-seri=
+f">
+<table style=3D"width:600px;height:auto;font-family:FedEx Sans,Roboto,Arial=
+,sans-serif" cellpadding=3D"0" cellspacing=3D"0" border=3D"0">
+<tbody style=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif"><tr style=
+=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif">
+<td style=3D"padding:60px 0px 0px;font-family:FedEx Sans,Roboto,Arial,sans-=
+serif">
+<table style=3D"width:600px;height:auto;font-size:24px;line-height:30px;fon=
+t-family:FedEx Sans,Roboto,Arial,sans-serif" cellpadding=3D"0" cellspacing=
+=3D"0" border=3D"0">
+<tbody style=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif"><tr style=
+=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif">
+<td style=3D"letter-spacing:-0.4px;text-align:left;font-family:FedEx Sans,R=
+oboto,Arial,sans-serif;font-weight:300;color:rgb(51,51,51)">Tracking detail=
+s</td>
+</tr>
+</tbody></table>
+<table style=3D"width:auto;height:auto;font-family:FedEx Sans,Roboto,Arial,=
+sans-serif" cellpadding=3D"0" cellspacing=3D"0" border=3D"0">
+<tbody style=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif"><tr style=
+=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif">
+<td style=3D"padding-top:30px;font-family:FedEx Sans,Roboto,Arial,sans-seri=
+f">
+<table style=3D"width:600px;height:auto;border-bottom:1px solid rgb(227,227=
+,227);font-family:FedEx Sans,Roboto,Arial,sans-serif" cellpadding=3D"0" cel=
+lspacing=3D"0" border=3D"0">
+<tbody style=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif"><tr style=
+=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif">
+<td style=3D"padding-bottom:16px;font-family:FedEx Sans,Roboto,Arial,sans-s=
+erif">
+<table style=3D"max-width:600px;width:100%;height:auto;font-family:FedEx Sa=
+ns,Roboto,Arial,sans-serif" cellpadding=3D"0" cellspacing=3D"0" border=3D"0=
+">
+<tbody style=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif"><tr style=
+=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif">
+<td style=3D"padding:0px;font-family:FedEx Sans,Roboto,Arial,sans-serif">
+<table style=3D"max-width:300px;width:100%;height:24px;padding:0px 24px 0px=
+ 0px;font-family:FedEx Sans,Roboto,Arial,sans-serif" cellpadding=3D"0" cell=
+spacing=3D"0" border=3D"0">
+<tbody style=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif"><tr style=
+=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif">
+<td style=3D"padding:0px;font-family:FedEx Sans,Roboto,Arial,sans-serif">
+<table style=3D"width:288px;max-height:24px;height:100%;font-family:FedEx S=
+ans,Roboto,Arial,sans-serif" cellpadding=3D"0" cellspacing=3D"0" border=3D"=
+0">
+<tbody style=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif"><tr style=
+=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif">
+<td style=3D"padding:0px;font-size:16px;line-height:24px;letter-spacing:-0.=
+001em;text-align:left;font-family:FedEx Sans,Roboto,Arial,sans-serif;font-w=
+eight:600;color:rgb(51,51,51)">Tracking ID</td>
+</tr>
+</tbody></table>
+</td>
+</tr>
+</tbody></table>
+</td>
+<td style=3D"padding:0px;font-family:FedEx Sans,Roboto,Arial,sans-serif">
+<table style=3D"max-width:300px;width:100%;height:auto;padding:0px 8px 0px =
+0px;font-family:FedEx Sans,Roboto,Arial,sans-serif" cellpadding=3D"0" cells=
+pacing=3D"0" border=3D"0">
+<tbody style=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif"><tr style=
+=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif">
+<td style=3D"padding:0px;font-family:FedEx Sans,Roboto,Arial,sans-serif">
+<table style=3D"width:288px;height:auto;font-family:FedEx Sans,Roboto,Arial=
+,sans-serif;color:rgb(0,122,183)" cellpadding=3D"0" cellspacing=3D"0" borde=
+r=3D"0">
+<tbody style=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif"><tr style=
+=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif">
+<td style=3D"padding:0px;font-size:16px;line-height:25px;letter-spacing:-0.=
+1px;text-align:left;text-decoration:none;font-family:FedEx Sans,Roboto,Aria=
+l,sans-serif;font-weight:600;color:rgb(0,122,183)">
+<a style=3D"font-size:16px;line-height:25px;letter-spacing:-0.1px;text-alig=
+n:left;text-decoration:none;font-weight:600;font-family:FedEx Sans,Roboto,A=
+rial,sans-serif;color:rgb(0,122,183)" href=3D"https://protect.checkpoint.co=
+m/v2/r01/___https://www.fedex.com/apps/fedextrack?trknbr=3D879084219745&amp=
+;intcmp=3DnotifType:1064%7CnotifSource:ALL%7CCTA:TRKS___.YzJ1OmJyYWR5Y29ycD=
+pjOmc6YzQ1Nzg5ZDgwMzdjZWNlNWI0YjVhYTM4MjZhZDdkZTc6NzoyYzZhOmU4ODIxYTRhNWQzY=
+zc3MDE2MWRkNzJiMDVkN2UxNzRiZTNjMTBhNDBiYmY1YjU3NDg3OWU4ZDkwY2FjYzRhNGM6aDpU=
+OkY" title=3D"Protected by Check Point: https://www.fedex.com/apps/fedextra=
+ck?trknbr=3D879084219745&amp;intcmp=3DnotifType:1064%7CnotifSource:ALL%7CCT=
+A:TRKS" originalsrc=3D"https://www.fedex.com/apps/fedextrack?trknbr=3D87908=
+4219745&amp;intcmp=3DnotifType:1064%7CnotifSource:ALL%7CCTA:TRKS" target=3D=
+"_blank">
+<strong style=3D"font-weight:600;font-family:FedEx Sans,Roboto,Arial,sans-s=
+erif;color:rgb(0,122,183)">879084219745</strong>
+</a>
+</td>
+</tr>
+</tbody></table>
+</td>
+</tr>
+</tbody></table>
+</td>
+</tr>
+</tbody></table>
+</td>
+</tr>
+</tbody></table>
+<table style=3D"width:600px;height:auto;border-bottom:1px solid rgb(227,227=
+,227);font-family:FedEx Sans,Roboto,Arial,sans-serif" cellpadding=3D"0" cel=
+lspacing=3D"0" border=3D"0">
+<tbody style=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif"><tr style=
+=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif">
+<td style=3D"padding-top:16px;padding-bottom:16px;font-family:FedEx Sans,Ro=
+boto,Arial,sans-serif">
+<table style=3D"max-width:600px;width:100%;height:auto;font-family:FedEx Sa=
+ns,Roboto,Arial,sans-serif" cellpadding=3D"0" cellspacing=3D"0" border=3D"0=
+">
+<tbody style=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif"><tr style=
+=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif">
+<td style=3D"padding:0px;font-family:FedEx Sans,Roboto,Arial,sans-serif" va=
+lign=3D"top">
+<table style=3D"max-width:300px;width:100%;height:24px;padding:0px 24px 0px=
+ 0px;font-family:FedEx Sans,Roboto,Arial,sans-serif" cellpadding=3D"0" cell=
+spacing=3D"0" border=3D"0">
+<tbody style=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif"><tr style=
+=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif">
+<td style=3D"padding:0px;font-family:FedEx Sans,Roboto,Arial,sans-serif">
+<table style=3D"width:288px;max-height:24px;height:100%;font-family:FedEx S=
+ans,Roboto,Arial,sans-serif" cellpadding=3D"0" cellspacing=3D"0" border=3D"=
+0">
+<tbody style=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif"><tr style=
+=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif">
+<td style=3D"font-size:16px;line-height:24px;letter-spacing:-0.001em;text-a=
+lign:left;padding:0px;font-family:FedEx Sans,Roboto,Arial,sans-serif;font-w=
+eight:600;color:rgb(51,51,51)">From</td>
+</tr>
+</tbody></table>
+</td>
+</tr>
+</tbody></table>
+</td>
+<td style=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif">
+<table style=3D"max-width:300px;width:100%;height:auto;padding:0px 8px 0px =
+0px;font-family:FedEx Sans,Roboto,Arial,sans-serif" cellpadding=3D"0" cells=
+pacing=3D"0" border=3D"0">
+<tbody style=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif"><tr style=
+=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif">
+<td style=3D"padding:0px;font-family:FedEx Sans,Roboto,Arial,sans-serif">
+<table style=3D"width:288px;height:auto;font-family:FedEx Sans,Roboto,Arial=
+,sans-serif" cellpadding=3D"0" cellspacing=3D"0" border=3D"0">
+<tbody style=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif"><tr style=
+=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif">
+<td style=3D"font-size:16px;line-height:25px;letter-spacing:-0.1px;text-ali=
+gn:left;padding:0px;font-family:FedEx Sans,Roboto,Arial,sans-serif;font-wei=
+ght:300;color:rgb(51,51,51)">MADISON, WI, US<br>
+</td>
+</tr>
+</tbody></table>
+</td>
+</tr>
+</tbody></table>
+</td>
+</tr>
+</tbody></table>
+</td>
+</tr>
+</tbody></table>
+<table style=3D"width:600px;height:auto;border-bottom:1px solid rgb(227,227=
+,227);font-family:FedEx Sans,Roboto,Arial,sans-serif" cellpadding=3D"0" cel=
+lspacing=3D"0" border=3D"0">
+<tbody style=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif"><tr style=
+=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif">
+<td style=3D"padding-top:16px;padding-bottom:16px;font-family:FedEx Sans,Ro=
+boto,Arial,sans-serif">
+<table style=3D"max-width:600px;width:100%;height:auto;font-family:FedEx Sa=
+ns,Roboto,Arial,sans-serif" cellpadding=3D"0" cellspacing=3D"0" border=3D"0=
+">
+<tbody style=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif"><tr style=
+=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif">
+<td style=3D"padding:0px;font-family:FedEx Sans,Roboto,Arial,sans-serif" va=
+lign=3D"top">
+<table style=3D"max-width:300px;width:100%;height:24px;padding:0px 24px 0px=
+ 0px;font-family:FedEx Sans,Roboto,Arial,sans-serif" cellpadding=3D"0" cell=
+spacing=3D"0" border=3D"0">
+<tbody style=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif"><tr style=
+=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif">
+<td style=3D"padding:0px;font-family:FedEx Sans,Roboto,Arial,sans-serif">
+<table style=3D"width:288px;max-height:24px;height:100%;font-family:FedEx S=
+ans,Roboto,Arial,sans-serif" cellpadding=3D"0" cellspacing=3D"0" border=3D"=
+0">
+<tbody style=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif"><tr style=
+=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif">
+<td style=3D"font-size:16px;line-height:24px;letter-spacing:-0.001em;text-a=
+lign:left;padding:0px;font-family:FedEx Sans,Roboto,Arial,sans-serif;font-w=
+eight:600;color:rgb(51,51,51)">To</td>
+</tr>
+</tbody></table>
+</td>
+</tr>
+</tbody></table>
+</td>
+<td style=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif">
+<table style=3D"max-width:300px;width:100%;height:auto;padding:0px 8px 0px =
+0px;font-family:FedEx Sans,Roboto,Arial,sans-serif" cellpadding=3D"0" cells=
+pacing=3D"0" border=3D"0">
+<tbody style=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif"><tr style=
+=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif">
+<td style=3D"padding:0px;font-family:FedEx Sans,Roboto,Arial,sans-serif">
+<table style=3D"width:288px;height:auto;font-family:FedEx Sans,Roboto,Arial=
+,sans-serif" cellpadding=3D"0" cellspacing=3D"0" border=3D"0">
+<tbody style=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif"><tr style=
+=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif">
+<td style=3D"padding:0px;font-family:FedEx Sans,Roboto,Arial,sans-serif;fon=
+t-weight:300;font-size:16px;line-height:25px;letter-spacing:-0.1px;text-ali=
+gn:left;color:rgb(51,51,51)">CHICAGO, IL, US<br>
+</td>
+</tr>
+</tbody></table>
+</td>
+</tr>
+</tbody></table>
+</td>
+</tr>
+</tbody></table>
+</td>
+</tr>
+</tbody></table>
+<table style=3D"width:600px;height:auto;border-bottom:1px solid rgb(227,227=
+,227);font-family:FedEx Sans,Roboto,Arial,sans-serif" cellpadding=3D"0" cel=
+lspacing=3D"0" border=3D"0">
+<tbody style=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif"><tr style=
+=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif">
+<td style=3D"padding-top:16px;padding-bottom:16px;font-family:FedEx Sans,Ro=
+boto,Arial,sans-serif">
+<table style=3D"max-width:600px;width:100%;height:auto;font-family:FedEx Sa=
+ns,Roboto,Arial,sans-serif" cellpadding=3D"0" cellspacing=3D"0" border=3D"0=
+">
+<tbody style=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif"><tr style=
+=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif">
+<td style=3D"padding:0px;font-family:FedEx Sans,Roboto,Arial,sans-serif">
+<table style=3D"max-width:300px;width:100%;height:24px;padding:0px 24px 0px=
+ 0px;font-family:FedEx Sans,Roboto,Arial,sans-serif" cellpadding=3D"0" cell=
+spacing=3D"0" border=3D"0">
+<tbody style=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif"><tr style=
+=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif">
+<td style=3D"padding:0px;font-family:FedEx Sans,Roboto,Arial,sans-serif">
+<table style=3D"width:288px;max-height:24px;height:100%;font-family:FedEx S=
+ans,Roboto,Arial,sans-serif" cellpadding=3D"0" cellspacing=3D"0" border=3D"=
+0">
+<tbody style=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif"><tr style=
+=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif">
+<td style=3D"font-size:16px;line-height:24px;letter-spacing:-0.001em;text-a=
+lign:left;padding:0px;font-family:FedEx Sans,Roboto,Arial,sans-serif;font-w=
+eight:600;color:rgb(51,51,51)">Ship date</td>
+</tr>
+</tbody></table>
+</td>
+</tr>
+</tbody></table>
+</td>
+<td style=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif">
+<table style=3D"max-width:300px;width:100%;height:auto;padding:0px 8px 0px =
+0px;font-family:FedEx Sans,Roboto,Arial,sans-serif" cellpadding=3D"0" cells=
+pacing=3D"0" border=3D"0">
+<tbody style=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif"><tr style=
+=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif">
+<td style=3D"padding:0px;font-family:FedEx Sans,Roboto,Arial,sans-serif">
+<table style=3D"width:288px;height:auto;font-family:FedEx Sans,Roboto,Arial=
+,sans-serif" cellpadding=3D"0" cellspacing=3D"0" border=3D"0">
+<tbody style=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif"><tr style=
+=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif">
+<td style=3D"padding:0px;font-family:FedEx Sans,Roboto,Arial,sans-serif;fon=
+t-weight:300;font-size:16px;line-height:25px;letter-spacing:-0.1px;text-ali=
+gn:left;color:rgb(51,51,51)">Thu 10/22/2026 03:21 PM</td>
+</tr>
+</tbody></table>
+</td>
+</tr>
+</tbody></table>
+</td>
+</tr>
+</tbody></table>
+</td>
+</tr>
+</tbody></table>
+<table style=3D"width:600px;height:auto;border-bottom:1px solid rgb(227,227=
+,227);font-family:FedEx Sans,Roboto,Arial,sans-serif" cellpadding=3D"0" cel=
+lspacing=3D"0" border=3D"0">
+<tbody style=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif"><tr style=
+=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif">
+<td style=3D"padding-top:16px;padding-bottom:16px;font-family:FedEx Sans,Ro=
+boto,Arial,sans-serif">
+<table style=3D"max-width:600px;width:100%;height:auto;font-family:FedEx Sa=
+ns,Roboto,Arial,sans-serif" cellpadding=3D"0" cellspacing=3D"0" border=3D"0=
+">
+<tbody style=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif"><tr style=
+=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif">
+<td style=3D"padding:0px;font-family:FedEx Sans,Roboto,Arial,sans-serif">
+<table style=3D"max-width:300px;width:100%;height:24px;padding:0px 24px 0px=
+ 0px;font-family:FedEx Sans,Roboto,Arial,sans-serif" cellpadding=3D"0" cell=
+spacing=3D"0" border=3D"0">
+<tbody style=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif"><tr style=
+=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif">
+<td style=3D"padding:0px;font-family:FedEx Sans,Roboto,Arial,sans-serif">
+<table style=3D"width:288px;max-height:24px;height:100%;font-family:FedEx S=
+ans,Roboto,Arial,sans-serif" cellpadding=3D"0" cellspacing=3D"0" border=3D"=
+0">
+<tbody style=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif"><tr style=
+=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif">
+<td style=3D"font-size:16px;line-height:24px;letter-spacing:-0.001em;text-a=
+lign:left;padding:0px;font-family:FedEx Sans,Roboto,Arial,sans-serif;font-w=
+eight:600;color:rgb(51,51,51)">Number of pieces</td>
+</tr>
+</tbody></table>
+</td>
+</tr>
+</tbody></table>
+</td>
+<td style=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif">
+<table style=3D"max-width:300px;width:100%;height:auto;padding:0px 8px 0px =
+0px;font-family:FedEx Sans,Roboto,Arial,sans-serif" cellpadding=3D"0" cells=
+pacing=3D"0" border=3D"0">
+<tbody style=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif"><tr style=
+=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif">
+<td style=3D"padding:0px;font-family:FedEx Sans,Roboto,Arial,sans-serif">
+<table style=3D"width:288px;height:auto;font-family:FedEx Sans,Roboto,Arial=
+,sans-serif" cellpadding=3D"0" cellspacing=3D"0" border=3D"0">
+<tbody style=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif"><tr style=
+=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif">
+<td style=3D"padding:0px;font-family:FedEx Sans,Roboto,Arial,sans-serif;fon=
+t-weight:300;font-size:16px;line-height:25px;letter-spacing:-0.1px;text-ali=
+gn:left;color:rgb(51,51,51)">1</td>
+</tr>
+</tbody></table>
+</td>
+</tr>
+</tbody></table>
+</td>
+</tr>
+</tbody></table>
+</td>
+</tr>
+</tbody></table>
+<table style=3D"width:600px;height:auto;border-bottom:1px solid rgb(227,227=
+,227);font-family:FedEx Sans,Roboto,Arial,sans-serif" cellpadding=3D"0" cel=
+lspacing=3D"0" border=3D"0">
+<tbody style=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif"><tr style=
+=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif">
+<td style=3D"padding-top:16px;padding-bottom:16px;font-family:FedEx Sans,Ro=
+boto,Arial,sans-serif">
+<table style=3D"max-width:600px;width:100%;height:auto;font-family:FedEx Sa=
+ns,Roboto,Arial,sans-serif" cellpadding=3D"0" cellspacing=3D"0" border=3D"0=
+">
+<tbody style=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif"><tr style=
+=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif">
+<td style=3D"padding:0px;font-family:FedEx Sans,Roboto,Arial,sans-serif">
+<table style=3D"max-width:300px;width:100%;height:24px;padding:0px 24px 0px=
+ 0px;font-family:FedEx Sans,Roboto,Arial,sans-serif" cellpadding=3D"0" cell=
+spacing=3D"0" border=3D"0">
+<tbody style=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif"><tr style=
+=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif">
+<td style=3D"padding:0px;font-family:FedEx Sans,Roboto,Arial,sans-serif">
+<table style=3D"width:288px;max-height:24px;height:100%;font-family:FedEx S=
+ans,Roboto,Arial,sans-serif" cellpadding=3D"0" cellspacing=3D"0" border=3D"=
+0">
+<tbody style=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif"><tr style=
+=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif">
+<td style=3D"font-size:16px;line-height:24px;letter-spacing:-0.001em;text-a=
+lign:left;padding:0px;font-family:FedEx Sans,Roboto,Arial,sans-serif;font-w=
+eight:600;color:rgb(51,51,51)">Total shipment weight</td>
+</tr>
+</tbody></table>
+</td>
+</tr>
+</tbody></table>
+</td>
+<td style=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif">
+<table style=3D"max-width:300px;width:100%;height:auto;padding:0px 8px 0px =
+0px;font-family:FedEx Sans,Roboto,Arial,sans-serif" cellpadding=3D"0" cells=
+pacing=3D"0" border=3D"0">
+<tbody style=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif"><tr style=
+=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif">
+<td style=3D"padding:0px;font-family:FedEx Sans,Roboto,Arial,sans-serif">
+<table style=3D"width:288px;height:auto;font-family:FedEx Sans,Roboto,Arial=
+,sans-serif" cellpadding=3D"0" cellspacing=3D"0" border=3D"0">
+<tbody style=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif"><tr style=
+=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif">
+<td style=3D"padding:0px;font-family:FedEx Sans,Roboto,Arial,sans-serif;fon=
+t-weight:300;font-size:16px;line-height:25px;letter-spacing:-0.1px;text-ali=
+gn:left;color:rgb(51,51,51)">0.50	LB</td>
+</tr>
+</tbody></table>
+</td>
+</tr>
+</tbody></table>
+</td>
+</tr>
+</tbody></table>
+</td>
+</tr>
+</tbody></table>
+<table style=3D"width:600px;height:auto;border-bottom:1px solid rgb(227,227=
+,227);font-family:FedEx Sans,Roboto,Arial,sans-serif" cellpadding=3D"0" cel=
+lspacing=3D"0" border=3D"0">
+<tbody style=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif"><tr style=
+=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif">
+<td style=3D"padding-top:16px;padding-bottom:16px;font-family:FedEx Sans,Ro=
+boto,Arial,sans-serif">
+<table style=3D"max-width:600px;width:100%;height:auto;font-family:FedEx Sa=
+ns,Roboto,Arial,sans-serif" cellpadding=3D"0" cellspacing=3D"0" border=3D"0=
+">
+<tbody style=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif"><tr style=
+=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif">
+<td style=3D"padding:0px;font-family:FedEx Sans,Roboto,Arial,sans-serif">
+<table style=3D"max-width:300px;width:100%;height:24px;padding:0px 24px 0px=
+ 0px;font-family:FedEx Sans,Roboto,Arial,sans-serif" cellpadding=3D"0" cell=
+spacing=3D"0" border=3D"0">
+<tbody style=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif"><tr style=
+=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif">
+<td style=3D"padding:0px;font-family:FedEx Sans,Roboto,Arial,sans-serif">
+<table style=3D"width:288px;max-height:24px;height:100%;font-family:FedEx S=
+ans,Roboto,Arial,sans-serif" cellpadding=3D"0" cellspacing=3D"0" border=3D"=
+0">
+<tbody style=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif"><tr style=
+=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif">
+<td style=3D"font-size:16px;line-height:24px;letter-spacing:-0.001em;text-a=
+lign:left;padding:0px;font-family:FedEx Sans,Roboto,Arial,sans-serif;font-w=
+eight:600;color:rgb(51,51,51)">Service</td>
+</tr>
+</tbody></table>
+</td>
+</tr>
+</tbody></table>
+</td>
+<td style=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif">
+<table style=3D"max-width:300px;width:100%;height:auto;padding:0px 8px 0px =
+0px;font-family:FedEx Sans,Roboto,Arial,sans-serif" cellpadding=3D"0" cells=
+pacing=3D"0" border=3D"0">
+<tbody style=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif"><tr style=
+=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif">
+<td style=3D"padding:0px;font-family:FedEx Sans,Roboto,Arial,sans-serif">
+<table style=3D"width:288px;height:auto;font-family:FedEx Sans,Roboto,Arial=
+,sans-serif" cellpadding=3D"0" cellspacing=3D"0" border=3D"0">
+<tbody style=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif"><tr style=
+=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif">
+<td style=3D"font-size:16px;line-height:24px;letter-spacing:-0.001em;text-a=
+lign:left;padding:0px;font-family:FedEx Sans,Roboto,Arial,sans-serif;font-w=
+eight:300;color:rgb(51,51,51)">FedEx Priority Overnight=C2=AE</td>
+</tr>
+</tbody></table>
+</td>
+</tr>
+</tbody></table>
+</td>
+</tr>
+</tbody></table>
+</td>
+</tr>
+</tbody></table>
+</td>
+</tr>
+</tbody></table>
+</td>
+</tr>
+</tbody></table>
+<table cellpadding=3D"0" cellspacing=3D"0" border=3D"0" style=3D"font-famil=
+y:FedEx Sans,Roboto,Arial,sans-serif">
+<tbody style=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif"><tr style=
+=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif">
+<td style=3D"padding-top:30px;padding-bottom:60px;font-family:FedEx Sans,Ro=
+boto,Arial,sans-serif">
+<a style=3D"text-decoration:none;display:inline-block;font-family:FedEx San=
+s,Roboto,Arial,sans-serif;width:auto;height:auto;padding:16px 24px;border-r=
+adius:40px;border:2px solid rgb(0,122,183);font-size:14px;font-weight:700;l=
+ine-height:24px;letter-spacing:1px;text-align:center;background:0% 0% repea=
+t;color:rgb(0,122,183)" href=3D"https://protect.checkpoint.com/v2/r01/___ht=
+tps://www.fedex.com/apps/fedextrack?trknbr=3D879084219745&amp;intcmp=3Dnoti=
+fType:1064%7CnotifSource:ALL%7CCTA:TRKS___.YzJ1OmJyYWR5Y29ycDpjOmc6YzQ1Nzg5=
+ZDgwMzdjZWNlNWI0YjVhYTM4MjZhZDdkZTc6NzpiMjBjOjI5NWIxOTBiNzdkYzA1YTdmODAyMzd=
+mNmNjOTdlZTMzYzNjZWEyM2YyMDkwZjEwZDE5OGI5MmNhYTJjOTlmMjA6aDpUOkY" title=3D"=
+Protected by Check Point: https://www.fedex.com/apps/fedextrack?trknbr=3D87=
+9084219745&amp;intcmp=3DnotifType:1064%7CnotifSource:ALL%7CCTA:TRKS" origin=
+alsrc=3D"https://www.fedex.com/apps/fedextrack?trknbr=3D879084219745&amp;in=
+tcmp=3DnotifType:1064%7CnotifSource:ALL%7CCTA:TRKS" target=3D"_blank">
+<strong style=3D"font-weight:700;font-family:FedEx Sans,Roboto,Arial,sans-s=
+erif;color:rgb(0,122,183)">TRACK SHIPMENT</strong>
+</a>
+</td>
+</tr>
+</tbody></table>
+</td>
+</tr>
+</tbody></table>
+<table style=3D"margin:0px auto;width:600px;height:auto;background:0% 0% re=
+peat rgb(250,250,250);font-family:FedEx Sans,Roboto,Arial,sans-serif" cellp=
+adding=3D"0" cellspacing=3D"0" border=3D"0">
+<tbody style=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif"><tr style=
+=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif">
+<td style=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif">
+<table style=3D"width:288px;max-height:333px;height:100%;font-family:FedEx =
+Sans,Roboto,Arial,sans-serif" cellpadding=3D"0" cellspacing=3D"0" border=3D=
+"0">
+<tbody style=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif"><tr style=
+=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif">
+<td style=3D"padding:0px;font-family:FedEx Sans,Roboto,Arial,sans-serif">
+<img style=3D"display: block; width: 100%; font-family: FedEx Sans, Roboto,=
+ Arial, sans-serif; height: auto !important;" height=3D"auto" width=3D"288"=
+ alt=3D"FedEx" src=3D"https://www.fedex.com/content/dam/fedex-com/ens/nonfd=
+m_anonymous_promotional_banner4.jpg">
+</td>
+</tr>
+</tbody></table>
+</td>
+<td style=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif">
+<table style=3D"max-width:312px;height:auto;font-family:FedEx Sans,Roboto,A=
+rial,sans-serif" cellpadding=3D"0" cellspacing=3D"0" border=3D"0">
+<tbody style=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif"><tr style=
+=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif">
+<td style=3D"padding:20px 50px 20px 20px;font-family:FedEx Sans,Roboto,Aria=
+l,sans-serif">
+<table cellpadding=3D"0" cellspacing=3D"0" border=3D"0" style=3D"font-famil=
+y:FedEx Sans,Roboto,Arial,sans-serif">
+<tbody style=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif"><tr style=
+=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif">
+<td style=3D"padding:0px;font-family:FedEx Sans,Roboto,Arial,sans-serif">
+<table style=3D"width:272px;height:auto;font-size:30px;line-height:40px;tex=
+t-align:left;font-family:FedEx Sans,Roboto,Arial,sans-serif" cellpadding=3D=
+"0" cellspacing=3D"0" border=3D"0">
+<tbody style=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif"><tr style=
+=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif">
+<td style=3D"font-weight:300;letter-spacing:-0.4px;font-family:FedEx Sans,R=
+oboto,Arial,sans-serif;padding:0px;color:rgb(51,51,51)">Won=E2=80=99t be ho=
+me? Have us hold your package.</td>
+</tr>
+</tbody></table>
+</td>
+</tr>
+<tr style=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif">
+<td style=3D"padding-top:16px;font-family:FedEx Sans,Roboto,Arial,sans-seri=
+f">
+<table style=3D"width:272px;height:auto;text-align:left;font-family:FedEx S=
+ans,Roboto,Arial,sans-serif" cellpadding=3D"0" cellspacing=3D"0" border=3D"=
+0">
+<tbody style=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif"><tr style=
+=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif">
+<td style=3D"font-size:16px;font-weight:300;line-height:25px;letter-spacing=
+:-0.1px;font-family:FedEx Sans,Roboto,Arial,sans-serif;padding:0px;color:rg=
+b(51,51,51)">Sign up for FedEx Delivery Manager=C2=AE and request to <a hre=
+f=3D"https://protect.checkpoint.com/v2/r01/___https://www.fedex.com/en-us/s=
+hipping/hold-at-location.html?CMP=3DEMT-1008477-4-7-200-0000100-US-US-EN-G4=
+VARIHAL0NFDM0___.YzJ1OmJyYWR5Y29ycDpjOmc6YzQ1Nzg5ZDgwMzdjZWNlNWI0YjVhYTM4Mj=
+ZhZDdkZTc6Nzo0NmI2OmEyZTNiM2JiNTU3Yjc1ZmM0NGQ3NmVkYTZiNjI3MjEwNTE5NGQ0NTBhM=
+zU4YWYyODc4NzBhYzMxYWM4NzQ0NzY6aDpUOkY" title=3D"Protected by Check Point: =
+https://www.fedex.com/en-us/shipping/hold-at-location.html?CMP=3DEMT-100847=
+7-4-7-200-0000100-US-US-EN-G4VARIHAL0NFDM0" originalsrc=3D"https://www.fede=
+x.com/en-us/shipping/hold-at-location.html?CMP=3DEMT-1008477-4-7-200-000010=
+0-US-US-EN-G4VARIHAL0NFDM0" target=3D"_blank" style=3D"font-family:FedEx Sa=
+ns,Roboto,Arial,sans-serif">redirect your package</a> to one of 10,000+ con=
+venient locations for easy pickup.</td>
+</tr>
+</tbody></table>
+</td>
+</tr>
+<tr style=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif">
+<td style=3D"padding-top:16px;text-align:left;font-family:FedEx Sans,Roboto=
+,Arial,sans-serif">
+<table cellpadding=3D"0" cellspacing=3D"0" border=3D"0" style=3D"font-famil=
+y:FedEx Sans,Roboto,Arial,sans-serif">
+<tbody style=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif"><tr style=
+=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif">
+<td style=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif;padding:0px">
+<a style=3D"display:inline-block;text-decoration:none;font-family:FedEx San=
+s,Roboto,Arial,sans-serif" href=3D"https://protect.checkpoint.com/v2/r01/__=
+_https://www.fedex.com/en-us/delivery-manager.html?CMP=3DEMT-1008477-4-3-20=
+0-0000100-US-US-EN-G4COREENRNFDM00___.YzJ1OmJyYWR5Y29ycDpjOmc6YzQ1Nzg5ZDgwM=
+zdjZWNlNWI0YjVhYTM4MjZhZDdkZTc6NzpkYmMyOjI2NGI3ZTlmNThjZDJhNmMzZmNjOWRkMWVk=
+M2EwOWM2OTI4NWE2MmYwODcyMjk1NzIyNDY2NzZkOTU2MmQ5Yjg6aDpUOkY" title=3D"Prote=
+cted by Check Point: https://www.fedex.com/en-us/delivery-manager.html?CMP=
+=3DEMT-1008477-4-3-200-0000100-US-US-EN-G4COREENRNFDM00" originalsrc=3D"htt=
+ps://www.fedex.com/en-us/delivery-manager.html?CMP=3DEMT-1008477-4-3-200-00=
+00100-US-US-EN-G4COREENRNFDM00" target=3D"_blank">ENROLL FOR FREE</a>
+</td>
+</tr>
+</tbody></table>
+</td>
+</tr>
+</tbody></table>
+</td>
+</tr>
+</tbody></table>
+</td>
+</tr>
+</tbody></table>
+<table style=3D"max-width:100%;width:940px;height:auto;margin:0px auto;font=
+-family:FedEx Sans,Roboto,Arial,sans-serif" cellspacing=3D"0" cellpadding=
+=3D"0" border=3D"0">
+<tbody style=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif"><tr style=
+=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif">
+<td style=3D"padding:100px 16px;font-family:FedEx Sans,Roboto,Arial,sans-se=
+rif" align=3D"center">
+<table cellspacing=3D"0" cellpadding=3D"0" style=3D"font-family:FedEx Sans,=
+Roboto,Arial,sans-serif;border-top:1px solid rgb(227,227,227);max-width:600=
+px;width:100%;height:auto;font-size:14px;font-weight:400;line-height:24px;l=
+etter-spacing:-0.1px;text-align:left;color:rgb(51,51,51)">
+<tbody style=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif"><tr style=
+=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif">
+<td style=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif">
+<table style=3D"margin:0px auto;font-family:FedEx Sans,Roboto,Arial,sans-se=
+rif" border=3D"0" cellspacing=3D"0" cellpadding=3D"0">
+<tbody style=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif"><tr style=
+=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif">
+<td style=3D"line-height:0px;font-size:0px;font-family:FedEx Sans,Roboto,Ar=
+ial,sans-serif" height=3D"30px" width=3D"30px" valign=3D"top">
+<img style=3D"line-height: 0px; font-size: 0px; display: block; font-family=
+: FedEx Sans, Roboto, Arial, sans-serif;" height=3D"30px" width=3D"1px" bor=
+der=3D"0" src=3D"https://www.fedex.com/content/dam/fedex-com/ens/spacer.gif=
+">
+</td>
+</tr>
+</tbody></table>
+</td>
+</tr>
+<tr style=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif">
+<td style=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif">
+<p style=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif">
+<img height=3D"9px" width=3D"15px" src=3D"https://www.fedex.com/content/dam=
+/fedex-com/ens/envelope_icon.jpg" style=3D"font-family: FedEx Sans, Roboto,=
+ Arial, sans-serif;">=C2=A0
+								=09
+Please do not reply to this message. This email was sent from an unattended=
+ mailbox.</p>
+<p style=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif">All weights are=
+ estimated.</p>
+<p style=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif">=C2=A9 2026=C2=
+=A0FedEx. All rights reserved.</p>
+<p style=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif">Scammers can po=
+se as legitimate organizations to seem convincing. We encourage you to stay=
+ cautious of unknown messages =E2=80=93 delete them and visit the FedEx Fra=
+ud &amp; Security page to help keep your information safe.</p>
+<p style=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif">Thank you for y=
+our business.</p>
+<table style=3D"margin:25px 0px;width:100%;max-width:600px;font-family:FedE=
+x Sans,Roboto,Arial,sans-serif" border=3D"0" cellspacing=3D"0" cellpadding=
+=3D"0">
+<tbody style=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif"><tr style=
+=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif">
+<td style=3D"padding:6px 0px;font-family:FedEx Sans,Roboto,Arial,sans-serif=
+" width=3D"100%" valign=3D"top">
+<a style=3D"text-decoration:none;font-weight:bold;font-family:FedEx Sans,Ro=
+boto,Arial,sans-serif;color:rgb(0,122,183)" href=3D"https://protect.checkpo=
+int.com/v2/r01/___https://www.fedex.com/en-us/terms-of-use.html___.YzJ1OmJy=
+YWR5Y29ycDpjOmc6YzQ1Nzg5ZDgwMzdjZWNlNWI0YjVhYTM4MjZhZDdkZTc6NzphZDUxOjQyYzB=
+mZjU4NTFlMTgyM2NkNGU1Y2ZhOTJkZjY0Y2YzM2IxNmM1NjU4MThiMTFkOTcyNWZkODJhOWEzNG=
+I5ZWQ6aDpUOkY" title=3D"Protected by Check Point: https://www.fedex.com/en-=
+us/terms-of-use.html" originalsrc=3D"https://www.fedex.com/en-us/terms-of-u=
+se.html" target=3D"_blank">Terms of Use</a>
+</td>
+</tr>
+<tr style=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif">
+<td style=3D"padding:6px 0px;font-family:FedEx Sans,Roboto,Arial,sans-serif=
+" width=3D"100%" valign=3D"top">
+<a style=3D"text-decoration:none;font-weight:bold;font-family:FedEx Sans,Ro=
+boto,Arial,sans-serif;color:rgb(0,122,183)" href=3D"https://protect.checkpo=
+int.com/v2/r01/___https://www.fedex.com/en-us/trust-center/privacy.html___.=
+YzJ1OmJyYWR5Y29ycDpjOmc6YzQ1Nzg5ZDgwMzdjZWNlNWI0YjVhYTM4MjZhZDdkZTc6NzpkOWQ=
+yOjcxZjM2MmEwYzFiOTBhOGUxNWNlMzMyZjM1ZDYxM2Q5MDM1NzdmNGY5MGVmODkxZGZjODhjMz=
+NiMGMyNjJiOGQ6aDpUOkY" title=3D"Protected by Check Point: https://www.fedex=
+.com/en-us/trust-center/privacy.html" originalsrc=3D"https://www.fedex.com/=
+en-us/trust-center/privacy.html" target=3D"_blank">Privacy notice</a>
+</td>
+</tr>
+<tr style=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif">
+<td style=3D"padding:6px 0px;font-family:FedEx Sans,Roboto,Arial,sans-serif=
+" width=3D"100%" valign=3D"top">
+<a style=3D"text-decoration:none;font-weight:bold;font-family:FedEx Sans,Ro=
+boto,Arial,sans-serif;color:rgb(0,122,183)" href=3D"https://protect.checkpo=
+int.com/v2/r01/___https://www.fedex.com/en-us/customer-support.html___.YzJ1=
+OmJyYWR5Y29ycDpjOmc6YzQ1Nzg5ZDgwMzdjZWNlNWI0YjVhYTM4MjZhZDdkZTc6NzpjNTc5Ojh=
+jYmJkMmQ1M2NlNDdmM2IyYzNkMDg0ZDBkM2I2NzM4OGNjYjczZGRlZTQwNmM4MDJiODdiZjA5ZD=
+UwNDJhOTM6aDpUOkY" title=3D"Protected by Check Point: https://www.fedex.com=
+/en-us/customer-support.html" originalsrc=3D"https://www.fedex.com/en-us/cu=
+stomer-support.html" target=3D"_blank">Support</a>
+</td>
+</tr>
+<tr style=3D"font-family:FedEx Sans,Roboto,Arial,sans-serif">
+<td style=3D"padding:6px 0px;font-family:FedEx Sans,Roboto,Arial,sans-serif=
+" width=3D"100%" valign=3D"top">
+<a style=3D"text-decoration:none;font-weight:bold;font-family:FedEx Sans,Ro=
+boto,Arial,sans-serif;color:rgb(0,122,183)" href=3D"https://protect.checkpo=
+int.com/v2/r01/___https://www.fedex.com/en-us/trust-center/report-fraud.htm=
+l___.YzJ1OmJyYWR5Y29ycDpjOmc6YzQ1Nzg5ZDgwMzdjZWNlNWI0YjVhYTM4MjZhZDdkZTc6Nz=
+phYjRlOjdmZjJhZTZlOTc5NGZkZjQyYjM2M2VjNDM1ZmM4NjM2NTIyMTQ1MDU4MjgyZTljYWEwM=
+jBhZmRjNWQ1NWQyZDk6aDpUOkY" title=3D"Protected by Check Point: https://www.=
+fedex.com/en-us/trust-center/report-fraud.html" originalsrc=3D"https://www.=
+fedex.com/en-us/trust-center/report-fraud.html" target=3D"_blank">Fraud &am=
+p; security</a>
+</td>
+</tr>
+</tbody></table>ID
+=C2=A0
+1064</td>
+</tr>
+</tbody></table>
+</td>
+</tr>
+</tbody></table>
+</td>
+</tr>
+</tbody></table>
+</div>
+
+</div></div>
+
+--00000000000042673b0660b6283d--
+

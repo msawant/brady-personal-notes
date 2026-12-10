@@ -1,0 +1,28 @@
+# Obsidian layout state & internal caches
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache/
+.trash/
+
+# Operating System & temporary files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.temp
+
+# Credentials & secrets
+*.env
+*.key
+*token*
+credentials.json
+
+# Large media files (videos & large archives)
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.wmv
+*.zip
+*.tar.gz
+*.iso
