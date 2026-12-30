@@ -1,0 +1,42 @@
+{
+  "updated_at": "2026-12-30T21:07:19.088131+00:00",
+  "total_scenarios": 2,
+  "scenarios": [
+    {
+      "initiative": "bws-sw-licensing",
+      "file": "10pct-conversion-199-1m-rd.json",
+      "report": "10pct-conversion-199-1m-rd.md",
+      "scenario_name": "10% Conversion ($199/yr, $1M R&D)",
+      "archetype": "software_subscription",
+      "risk_tier": "standard",
+      "discount_rate": 0.11,
+      "horizon": "2027\u20132031",
+      "npv": 2313292.45,
+      "irr": 1.5024,
+      "pi": 4.305,
+      "simple_payback_years": 1.8305,
+      "cum_rev": 7199820.0,
+      "overall_gm_pct": 0.7829,
+      "yr5_run_rate_rev": 2399940.0,
+      "total_rd_spend": 1000000.0
+    },
+    {
+      "initiative": "bws-sw-licensing",
+      "file": "10pct-conversion-199-base.json",
+      "report": "10pct-conversion-199-base.md",
+      "scenario_name": "10% Conversion ($199/yr, $350k R&D)",
+      "archetype": "software_subscription",
+      "risk_tier": "standard",
+      "discount_rate": 0.11,
+      "horizon": "2027\u20132031",
+      "npv": 2768292.45,
+      "irr": null,
+      "pi": 12.299,
+      "simple_payback_years": 0.0,
+      "cum_rev": 7199820.0,
+      "overall_gm_pct": 0.7829,
+      "yr5_run_rate_rev": 2399940.0,
+      "total_rd_spend": 350000.0
+    }
+  ]
+}

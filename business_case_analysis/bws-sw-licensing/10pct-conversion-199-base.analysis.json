@@ -1,0 +1,402 @@
+{
+  "cache_meta": {
+    "engine_version": "2.0.0",
+    "input_sha256": "abfc731e58783773e0c6c303e0ae5edc7e5d3daa89a563618095d5b43dfd8b56",
+    "input_schema_version": "2.0",
+    "computed_at": "2026-12-30T21:07:18.296464+00:00"
+  },
+  "kpi_summary": {
+    "project_name": "BWS SW Licensing",
+    "initiative_slug": "bws-sw-licensing",
+    "scenario_name": "10% Conversion ($199/yr, $350k R&D)",
+    "archetype": "software_subscription",
+    "kickoff_date": "2027-01-01",
+    "horizon_years": 5,
+    "years": [
+      2027,
+      2028,
+      2029,
+      2030,
+      2031
+    ],
+    "risk_tier": "standard",
+    "discount_rate": 0.11,
+    "tax_rate_pct": 0.3,
+    "npv": 2768292.45,
+    "irr": null,
+    "irr_note": "All annual FCFs are positive (self-funding in Year 0); IRR is undefined.",
+    "profitability_index": 12.299,
+    "pv_investment": 245000.0,
+    "simple_payback_years": 0.0,
+    "discounted_payback_years": 0.0,
+    "peak_cash_trough": 0.0,
+    "cumulative_revenue": 7199820.0,
+    "cumulative_gross_profit": 5636844.0,
+    "overall_gm_pct": 0.7829,
+    "systems_gm_pct": null,
+    "consumables_gm_pct": 0.7829,
+    "total_rd_spend": 350000.0,
+    "total_capex": 0.0,
+    "total_gtm_launch": 0.0,
+    "total_fixed_opex_sga": 0.0,
+    "yr3_year": 2029,
+    "yr3_run_rate_rev": 1439964.0,
+    "yr3_gm_pct": 0.7829,
+    "yr3_recurring_mix_pct": 1.0,
+    "yr5_year": 2031,
+    "yr5_run_rate_rev": 2399940.0,
+    "yr5_gm_pct": 0.7829,
+    "yr5_recurring_mix_pct": 1.0,
+    "pull_through_ratio": null,
+    "regions": [
+      "Americas"
+    ]
+  },
+  "consolidated_pnl": [
+    {
+      "year": 2027,
+      "t": 0,
+      "systems_rev": 0.0,
+      "consumables_rev": 479988.0,
+      "cannibalized_rev": 0.0,
+      "total_rev": 479988.0,
+      "total_cogs": 104198.4,
+      "gross_profit": 375789.6,
+      "gm_pct": 0.7829,
+      "rd_spend": 350000.0,
+      "gtm_launch": 0.0,
+      "fixed_opex_sga": 0.0,
+      "depreciation": 0.0,
+      "capex": 0.0,
+      "ebit": 25789.6,
+      "tax": 7736.88,
+      "delta_nwc": 0.0,
+      "fcf": 18052.72,
+      "discount_factor": 1.0,
+      "pv_fcf": 18052.72,
+      "cum_fcf": 18052.72
+    },
+    {
+      "year": 2028,
+      "t": 1,
+      "systems_rev": 0.0,
+      "consumables_rev": 959976.0,
+      "cannibalized_rev": 0.0,
+      "total_rev": 959976.0,
+      "total_cogs": 208396.8,
+      "gross_profit": 751579.2,
+      "gm_pct": 0.7829,
+      "rd_spend": 0.0,
+      "gtm_launch": 0.0,
+      "fixed_opex_sga": 0.0,
+      "depreciation": 0.0,
+      "capex": 0.0,
+      "ebit": 751579.2,
+      "tax": 225473.76,
+      "delta_nwc": 0.0,
+      "fcf": 526105.44,
+      "discount_factor": 0.900901,
+      "pv_fcf": 473968.86,
+      "cum_fcf": 544158.16
+    },
+    {
+      "year": 2029,
+      "t": 2,
+      "systems_rev": 0.0,
+      "consumables_rev": 1439964.0,
+      "cannibalized_rev": 0.0,
+      "total_rev": 1439964.0,
+      "total_cogs": 312595.2,
+      "gross_profit": 1127368.8,
+      "gm_pct": 0.7829,
+      "rd_spend": 0.0,
+      "gtm_launch": 0.0,
+      "fixed_opex_sga": 0.0,
+      "depreciation": 0.0,
+      "capex": 0.0,
+      "ebit": 1127368.8,
+      "tax": 338210.64,
+      "delta_nwc": 0.0,
+      "fcf": 789158.16,
+      "discount_factor": 0.811622,
+      "pv_fcf": 640498.47,
+      "cum_fcf": 1333316.32
+    },
+    {
+      "year": 2030,
+      "t": 3,
+      "systems_rev": 0.0,
+      "consumables_rev": 1919952.0,
+      "cannibalized_rev": 0.0,
+      "total_rev": 1919952.0,
+      "total_cogs": 416793.6,
+      "gross_profit": 1503158.4,
+      "gm_pct": 0.7829,
+      "rd_spend": 0.0,
+      "gtm_launch": 0.0,
+      "fixed_opex_sga": 0.0,
+      "depreciation": 0.0,
+      "capex": 0.0,
+      "ebit": 1503158.4,
+      "tax": 450947.52,
+      "delta_nwc": 0.0,
+      "fcf": 1052210.88,
+      "discount_factor": 0.731191,
+      "pv_fcf": 769367.53,
+      "cum_fcf": 2385527.2
+    },
+    {
+      "year": 2031,
+      "t": 4,
+      "systems_rev": 0.0,
+      "consumables_rev": 2399940.0,
+      "cannibalized_rev": 0.0,
+      "total_rev": 2399940.0,
+      "total_cogs": 520992.0,
+      "gross_profit": 1878948.0,
+      "gm_pct": 0.7829,
+      "rd_spend": 0.0,
+      "gtm_launch": 0.0,
+      "fixed_opex_sga": 0.0,
+      "depreciation": 0.0,
+      "capex": 0.0,
+      "ebit": 1878948.0,
+      "tax": 563684.4,
+      "delta_nwc": 0.0,
+      "fcf": 1315263.6,
+      "discount_factor": 0.658731,
+      "pv_fcf": 866404.87,
+      "cum_fcf": 3700790.8
+    }
+  ],
+  "regional_pnl": {
+    "Americas": {
+      "cum_revenue": 7199820.0,
+      "cum_gross_profit": 5636844.0,
+      "overall_gm_pct": 0.7829,
+      "annual": [
+        {
+          "year": 2027,
+          "systems_rev": 0.0,
+          "consumables_rev": 479988.0,
+          "total_rev": 479988.0,
+          "total_cogs": 104198.4,
+          "gross_profit": 375789.6,
+          "gm_pct": 0.7829,
+          "cannibalized_rev": 0.0
+        },
+        {
+          "year": 2028,
+          "systems_rev": 0.0,
+          "consumables_rev": 959976.0,
+          "total_rev": 959976.0,
+          "total_cogs": 208396.8,
+          "gross_profit": 751579.2,
+          "gm_pct": 0.7829,
+          "cannibalized_rev": 0.0
+        },
+        {
+          "year": 2029,
+          "systems_rev": 0.0,
+          "consumables_rev": 1439964.0,
+          "total_rev": 1439964.0,
+          "total_cogs": 312595.2,
+          "gross_profit": 1127368.8,
+          "gm_pct": 0.7829,
+          "cannibalized_rev": 0.0
+        },
+        {
+          "year": 2030,
+          "systems_rev": 0.0,
+          "consumables_rev": 1919952.0,
+          "total_rev": 1919952.0,
+          "total_cogs": 416793.6,
+          "gross_profit": 1503158.4,
+          "gm_pct": 0.7829,
+          "cannibalized_rev": 0.0
+        },
+        {
+          "year": 2031,
+          "systems_rev": 0.0,
+          "consumables_rev": 2399940.0,
+          "total_rev": 2399940.0,
+          "total_cogs": 520992.0,
+          "gross_profit": 1878948.0,
+          "gm_pct": 0.7829,
+          "cannibalized_rev": 0.0
+        }
+      ]
+    }
+  },
+  "line_items": [
+    {
+      "id": "BWS-LIC-SEAT",
+      "name": "BWS SW License Seat (zero-priced base)",
+      "type": "system",
+      "is_cannibalization": false,
+      "cannibalized_model_ref": null,
+      "cum_units_added": 12060.0,
+      "ending_active_base": 12060.0,
+      "cum_revenue": 0.0,
+      "cum_cogs": 0.0,
+      "cum_gross_profit": 0.0,
+      "gm_pct": null,
+      "annual_revenue": {
+        "2027": 0.0,
+        "2028": 0.0,
+        "2029": 0.0,
+        "2030": 0.0,
+        "2031": 0.0
+      }
+    },
+    {
+      "id": "BWS-LIC-ANNUAL",
+      "name": "BWS Annual SW License ($199/yr)",
+      "type": "consumable (linked_to_systems)",
+      "is_cannibalization": false,
+      "cannibalized_model_ref": null,
+      "cum_units_added": 36180.0,
+      "ending_active_base": null,
+      "cum_revenue": 7199820.0,
+      "cum_cogs": 1562976.0,
+      "cum_gross_profit": 5636844.0,
+      "gm_pct": 0.7829,
+      "annual_revenue": {
+        "2027": 479988.0,
+        "2028": 959976.0,
+        "2029": 1439964.0,
+        "2030": 1919952.0,
+        "2031": 2399940.0
+      }
+    }
+  ],
+  "sensitivity": {
+    "tornado": [
+      {
+        "driver": "Volume (\u00b120%)",
+        "low_npv": 2165633.96,
+        "high_npv": 3370950.94,
+        "swing": 1205316.98,
+        "low_delta": -602658.49,
+        "high_delta": 602658.49
+      },
+      {
+        "driver": "Price / ASP (\u00b110%)",
+        "low_npv": 2383411.07,
+        "high_npv": 3153173.83,
+        "swing": 769762.77,
+        "low_delta": -384881.38,
+        "high_delta": 384881.38
+      },
+      {
+        "driver": "R&D Spend (+100% / -50%)",
+        "low_npv": 2523292.45,
+        "high_npv": 2890792.45,
+        "swing": 367500.0,
+        "low_delta": -245000.0,
+        "high_delta": 122500.0
+      },
+      {
+        "driver": "Churn (+5 pts / -5 pts)",
+        "low_npv": 2586733.19,
+        "high_npv": 2768292.45,
+        "swing": 181559.27,
+        "low_delta": -181559.27,
+        "high_delta": 0.0
+      },
+      {
+        "driver": "COGS (\u00b110%)",
+        "low_npv": 2684740.31,
+        "high_npv": 2851844.59,
+        "swing": 167104.28,
+        "low_delta": -83552.14,
+        "high_delta": 83552.14
+      }
+    ],
+    "matrix_2d": {
+      "vol_labels": [
+        "-19%",
+        "-9%",
+        "Base",
+        "+10%",
+        "+19%"
+      ],
+      "price_labels": [
+        "-9%",
+        "-5%",
+        "Base",
+        "+5%",
+        "+10%"
+      ],
+      "npv_grid": [
+        [
+          1857728.85,
+          2011681.41,
+          2165633.96,
+          2319586.51,
+          2473539.07
+        ],
+        [
+          2120569.96,
+          2293766.58,
+          2466963.21,
+          2640159.83,
+          2813356.45
+        ],
+        [
+          2383411.07,
+          2575851.76,
+          2768292.45,
+          2960733.14,
+          3153173.83
+        ],
+        [
+          2646252.17,
+          2857936.93,
+          3069621.7,
+          3281306.46,
+          3492991.22
+        ],
+        [
+          2909093.28,
+          3140022.11,
+          3370950.94,
+          3601879.77,
+          3832808.6
+        ]
+      ]
+    },
+    "break_even": {
+      "min_volume_mult": 0.0813,
+      "min_price_mult": 0.2807,
+      "max_kickoff_year_rd": 4304703.5
+    }
+  },
+  "assumptions": [
+    {
+      "statement": "Incremental v1 (MVP) development spend is $350k internal in early 2027; ongoing ~$1M/yr maintenance is existing baseline.",
+      "source": "BWS Engineering / PM alignment",
+      "confidence": "medium"
+    },
+    {
+      "statement": "Net new paying users are flat at 2,412/yr (201/mo, ~9.57% of ~2,100 monthly free BWS signups) with zero attrition modeled (100% renewal).",
+      "source": "Executive slide alignment ($7.2M 5-yr cumulative rev)",
+      "confidence": "low"
+    },
+    {
+      "statement": "Converting users are treated as net new paying customers with zero cannibalization of the $319 perpetual BWS license.",
+      "source": "Original sw_licensing_10_conversion.json",
+      "confidence": "low"
+    },
+    {
+      "statement": "Annual COGS per license is $43.20/yr (78.3% gross margin at $199/yr).",
+      "source": "Original sw_licensing_10_conversion.json",
+      "confidence": "medium"
+    },
+    {
+      "statement": "Americas-only launch starting Jan 1, 2027; no EMEA, APAC ex-China, or China expansion modeled.",
+      "source": "Original sw_licensing_10_conversion.json",
+      "confidence": "high"
+    }
+  ]
+}

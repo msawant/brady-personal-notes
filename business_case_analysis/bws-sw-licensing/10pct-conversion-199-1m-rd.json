@@ -1,0 +1,107 @@
+{
+  "schema_version": "2.0",
+  "Project Information": {
+    "project_name": "BWS SW Licensing",
+    "initiative_slug": "bws-sw-licensing",
+    "scenario_name": "10% Conversion ($199/yr, $1M R&D)",
+    "scenario_description": "R&D sensitivity case: identical revenue and unit assumptions to Base ($199/yr, flat 2,412 net new seats/yr, ~$7.2M 5-yr cumulative revenue) with incremental v1 R&D spend raised from $350k to $1.0M in 2027.",
+    "archetype": "software_subscription",
+    "project_kickoff_date": "2027-01-01",
+    "analysis_horizon_years": 5,
+    "risk_tier": "standard",
+    "project_discount_rate": 0.11,
+    "tax_rate_pct": 0.30,
+    "working_capital_pct_of_rev": 0.0,
+    "currency": "USD",
+    "notes": "Sensitivity check requested during leadership review to test impact of allocating the full $1M R&D envelope to the v1 release.",
+    "assumptions": [
+      {
+        "statement": "Incremental v1 development spend increased to $1.0M internal in 2027 (full R&D sensitivity).",
+        "source": "Leadership sensitivity check",
+        "confidence": "medium"
+      },
+      {
+        "statement": "Net new paying users are flat at 2,412/yr (201/mo, ~9.57% of ~2,100 monthly free BWS signups) with zero attrition modeled (100% renewal).",
+        "source": "Executive slide alignment ($7.2M 5-yr cumulative rev)",
+        "confidence": "low"
+      },
+      {
+        "statement": "Converting users are treated as net new paying customers with zero cannibalization of the $319 perpetual BWS license.",
+        "source": "Original sw_licensing_10_conversion.json",
+        "confidence": "low"
+      },
+      {
+        "statement": "Annual COGS per license is $43.20/yr (78.3% gross margin at $199/yr).",
+        "source": "Original sw_licensing_10_conversion.json",
+        "confidence": "medium"
+      }
+    ]
+  },
+  "Project Costs": {
+    "rd_milestones": [
+      {
+        "year": 2027,
+        "date_or_quarter": "FY 2027",
+        "milestone": "BWS license platform build (sensitivity: $1M full allocation)",
+        "internal": 1000000,
+        "external": 0
+      }
+    ],
+    "capex_schedule": [],
+    "gtm_and_launch_costs": [],
+    "fixed_opex_sga_schedule": []
+  },
+  "Systems": [
+    {
+      "system_id": "BWS-LIC-SEAT",
+      "system_name": "BWS SW License Seat (zero-priced base)",
+      "is_cannibalization": false,
+      "cannibalized_model_ref": null,
+      "attrition": {
+        "mode": "none",
+        "annual_churn_pct": null,
+        "lifespan_years": null,
+        "confirmed_by_user": true
+      },
+      "Regions": {
+        "Americas": {
+          "launch_date": "2027-01-01",
+          "units_already_prorated": false,
+          "financials": [
+            { "year": 2027, "list_price": 0, "anticipated_discount": { "type": "pct", "value": 0 }, "number_of_units": 2412, "cost_per_unit": 0 },
+            { "year": 2028, "list_price": 0, "anticipated_discount": { "type": "pct", "value": 0 }, "number_of_units": 2412, "cost_per_unit": 0 },
+            { "year": 2029, "list_price": 0, "anticipated_discount": { "type": "pct", "value": 0 }, "number_of_units": 2412, "cost_per_unit": 0 },
+            { "year": 2030, "list_price": 0, "anticipated_discount": { "type": "pct", "value": 0 }, "number_of_units": 2412, "cost_per_unit": 0 },
+            { "year": 2031, "list_price": 0, "anticipated_discount": { "type": "pct", "value": 0 }, "number_of_units": 2412, "cost_per_unit": 0 }
+          ]
+        }
+      }
+    }
+  ],
+  "Consumables": [
+    {
+      "consumable_id": "BWS-LIC-ANNUAL",
+      "consumable_name": "BWS Annual SW License ($199/yr)",
+      "mode": "linked_to_systems",
+      "linked_system_ids": ["BWS-LIC-SEAT"],
+      "system_links": [
+        { "system_id": "BWS-LIC-SEAT", "attach_rate_pct": 1.0, "units_per_system_per_year": 1, "replenishment_rate": 1.0 }
+      ],
+      "Regions": {
+        "Americas": {
+          "launch_date": "2027-01-01",
+          "units_already_prorated": false,
+          "consumable_units_per_system_per_year": 1,
+          "consumable_replenishment_rate": 1.0,
+          "financials": [
+            { "year": 2027, "average_sales_price": 199, "cost_per_unit": 43.2 },
+            { "year": 2028, "average_sales_price": 199, "cost_per_unit": 43.2 },
+            { "year": 2029, "average_sales_price": 199, "cost_per_unit": 43.2 },
+            { "year": 2030, "average_sales_price": 199, "cost_per_unit": 43.2 },
+            { "year": 2031, "average_sales_price": 199, "cost_per_unit": 43.2 }
+          ]
+        }
+      }
+    }
+  ]
+}
