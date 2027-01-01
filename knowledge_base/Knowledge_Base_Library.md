@@ -43,6 +43,36 @@ Welcome to the central Knowledge Base library. This directory serves as a struct
 | **Datacenter TIA-606-C Compliance Guide** | Comprehensive Reference | Complete TIA-606-C administration guide: Class 1–5 hierarchy, mandatory labeled components (cables, ports, racks, busbars, firestops), label materials (self-lams, flags, heat shrink), printing specs, and MTTR/ROI calculation. | [Open Guide](file:///g:/My%20Drive/personal_notes/notes/datacenter/Datacenter%20Refresh/Datacenter%20TIA-606-C%20Compliance.md) |
 | **Material Requirements (Low Cost Regional Datacenters)** | Markdown MRD | Small diameter (0.8–2.0mm) and Halogen-Free (S-3209, S-3470) self-lam material requirements for Wraptor A6500 targeting AI datacenter client mandates (Quanta/Meta CY27). | [Open MRD](file:///g:/My%20Drive/personal_notes/notes/datacenter/Low%20Cost%20Regional%20Datacenters/2026-09-28%20-%20Material%20Requirements.md) |
 
+### 🖥️ 5. Brady Workstation Software Manuals (`/knowledge_base/bws_manual/`)
+
+| Document / Asset | Format | Summary & Purpose | Direct Link |
+| :--- | :--- | :--- | :--- |
+| **Brady Workstation User Manual Master Index** | Master Index + 30 Extracted Markdown Manuals | Complete offline reference extracted from all 30 local Brady Workstation `en-US` manuals (29 `.chm` help files + BNC 2.0 installation PDF), organized into 30 per-app Markdown files under `bws_manual/apps/` with an Agent Lookup Routing table for verifying official workflows, caveats, and UI terminology. | [Open Master Index](file:///g:/My%20Drive/personal_notes/knowledge_base/bws_manual/BWS_User_Manual_Master_Index.md) |
+
+### 🧠 6. Software Product Strategy & Agentic AI Paradigms (`/notes/ai-app-paradigms/`)
+
+| Document / Asset | Format | Summary & Purpose | Direct Link |
+| :--- | :--- | :--- | :--- |
+| **AI-Native & Agentic Apps vs. Legacy Software Paradigms (SW PM PoV & Research Log)** | Living Markdown PoV & Citation Ledger | Evidence-backed SW PM framework across a 6-branch inquiry map: 3-stage app continuum, **Bimodal Surface** (`Iron Man` high-bandwidth verification/diagnostic GUI + headless `MCP` protocol), **Dual-Core Moat** (`System of Context` + `Deterministic Domain Engine` illustrated on Brady Workstation `Panel DC-04` / EPLAN), post-seat monetization (`CAMP`, hybrid credits, B2A metering, consumables pull-through), and 10 credibility-graded external citations. | [Open PoV & Log](file:///g:/My%20Drive/personal_notes/notes/ai-app-paradigms/2027-01-01%20-%20AI%20Apps%20vs%20Legacy%20App%20Paradigms.md) |
+
+<details>
+<summary><strong>Curated External Reference Links & Credibility Index (10 Sources in PoV)</strong></summary>
+
+| Source & Direct Link | Author / Org | Credibility | Description & Strategic Takeaway |
+| :--- | :--- | :--- | :--- |
+| [Software Is Changing (Again)](https://www.ycombinator.com/library/MW-andrej-karpathy-software-is-changing-again) ([Video](https://www.youtube.com/watch?v=H3J3X7SphLs)) | Andrej Karpathy / YC | `🟢 Tier 1` | Defines Software 1.0/2.0/3.0, LLM "jagged intelligence," "Iron Man suit" high-bandwidth verification GUIs, and the Autonomy Slider. |
+| [AI: First New UI Paradigm in 60 Years](https://www.nngroup.com/articles/ai-paradigm/) | Jakob Nielsen / NN/g | `🟢 Tier 1` | Establishes Computing's 3rd UI Paradigm (*Intent-Based Outcome Specification*) vs. Command-Based GUIs; user flips from operator to supervisor. |
+| [Satya Nadella on BG2 Podcast](https://www.youtube.com/watch?v=9NtsnzRFJ_o) | Satya Nadella / BG2 Pod | `🟢 Tier 1` | Primary thesis that traditional SaaS apps are "CRUD + business logic" and logic is migrating into multi-repo AI agents. |
+| [SaaS Meets AI Agents: TMT Predictions 2026](https://www.deloitte.com/us/en/insights/industry/technology/technology-media-and-telecom-predictions/2026/saas-ai-agents.html) | Deloitte Center for TMT | `🔵 Tier 2` | Institutional benchmarks: ~75% of firms investing in agentic AI in 2026 (\$700M avg AI automation spend at \$13B firms); 5+ yr core SaaS horizon vs. Gartner's 35% point-SaaS replacement & 40% usage/outcome spend by 2030; Maxio 83% AI-SaaS usage pricing; Diagnostic UI & zero-cost code DIY threat. |
+| [Will AI Agents Eat the SaaS Market?](https://www.cio.com/article/4028997/will-ai-agents-eat-the-saas-market-experts-are-split.html) | CIO.com | `🔵 Tier 2` | Enterprise CIO counter-analysis on where Nadella's SaaS collapse holds vs. where deterministic systems of record endure. |
+| [Bret Taylor on Service-as-a-Software](https://sequoiacap.com/podcast/training-data-bret-taylor) | Bret Taylor / Sequoia | `🟢 Tier 1` | Commercial thesis for shifting from seat-based productivity tools (IT budget) to outcome-priced autonomous labor (operations budget). |
+| [Fin AI Agent Outcomes & Pricing Rules](https://www.intercom.com/help/en/articles/8205718-fin-ai-agent-outcomes) | Intercom | `🟢 Tier 1` | First-party contract mechanics for \$0.99/resolution (\$1.99 voice) outcome pricing, resolution criteria, and per-conversation caps. |
+| [Get Started with the Figma MCP Server](https://help.figma.com/hc/en-us/articles/32132100833559-Get-started-with-the-Figma-MCP-server) | Figma | `🟢 Tier 1` | Production Bimodal Surface archetype: spatial canvas for humans + Dev Mode `MCP` server turning design tokens/components into agent contracts. |
+| [Stripe Model Context Protocol (MCP)](https://docs.stripe.com/mcp) ([GitHub](https://github.com/mcp/com.stripe/mcp)) | Stripe | `🟢 Tier 1` | Production headless B2A commerce & usage metering (`https://mcp.stripe.com` with OAuth + Stripe Billing Meters). |
+| [SaaS & AI Pricing Models Breakdown (CAMP)](https://userpilot.com/blog/saas-pricing-models/) | Userpilot (Kyle Poyar data) | `🟡 Tier 3` | Synthesizes the "Seat Apocalypse," rise of Hybrid base + credit tiers (Salesforce Agentforce), and Poyar's CAMP test for outcome pricing. |
+
+</details>
+
 ---
 
-*Last Updated: 2026-12-10*
+*Last Updated: 2027-01-01*
